@@ -1,3 +1,4 @@
+import test_grounding
 import test_proof
 import test_sampling
 import test_hybrid
@@ -15,3 +16,4 @@ def run(execute):
     test_hybrid.run(execute)
     test_sampling.run(execute)
     test_proof.run(execute)
+    test_grounding.run(execute)
