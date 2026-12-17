@@ -171,3 +171,35 @@ def run(execute):
         verify(ok,f'{k}: {observed} expected {v}')
     print(f'PASS {len(expr)} graph, timing, provenance and numerical checks')
     print('  event:',actual['event'],' next trial:',actual['future'],' mixed variance:',actual['mixedVar'])
+
+    # Two parallel factors form a cycle. Each fixed-point message is the
+    # Perron eigenvector of [[3,1],[1,1]]. The belief squares its entries.
+    edge = '(Factor ((A 2) (B 2)) ((3 1) (1 1)))'
+    loop = f'({edge} {edge})'
+    tree = ('((Factor ((A 2) (B 3) (C 2)) (((1 0) (0 2) (1 1)) ((0 3) (0 0) (4 0)))) '
+            '(Factor ((A 2)) (0 1)) (Factor ((D 2)) (3 1)))')
+    cases = {
+        'cycle': f'(BP.run {loop} 100 0.0000000001 0.7)',
+        'limit': f'(BP.run {loop} 1 0.01 0.1)',
+        'tree': f'(BP.run {tree} 8 0.000000001 1)',
+        'conflict': '(BP.run ((Factor ((A 2)) (1 0)) (Factor ((A 2)) (0 1))) 5 0 1)',
+        'badShape': '(BP.run ((Factor ((A 2)) (1 2 3))) 5 0 1)',
+        'duplicate': '(BP.run ((Factor ((A 2) (A 2)) ((1 2) (3 4)))) 5 0 1)',
+        'negative': '(BP.run ((Factor ((A 2)) (-1 2))) 5 0 1)',
+        'domain': '(BP.run ((Factor ((A 2)) (1 1)) (Factor ((A 3)) (1 1 1))) 5 0 1)',
+    }
+    bp = probe(execute, 'bp', cases, True)
+    for k in ('conflict', 'badShape', 'duplicate', 'negative', 'domain'):
+        verify(bp[k] == '()', bp[k])
+    verify(bp['limit'].startswith('((Result Limit 1 '), bp['limit'])
+    verify(isclose(float(bp['limit'].split()[3]), 1/3), bp['limit'])
+    p = (2 - 2**0.5)/4
+    for k, expected in [('cycle', dict(A=[1-p,p], B=[1-p,p])),
+                        ('tree', dict(A=[0,1], B=[3/7,0,4/7], C=[4/7,3/7], D=[.75,.25]))]:
+        verify(bp[k].startswith('((Result Converged '), bp[k])
+        beliefs = dict(re.findall(r'\(Belief (\w+) \(([^)]+)\)\)', bp[k]))
+        verify(beliefs.keys() == expected.keys(), bp[k])
+        for x, vector in expected.items():
+            got = list(map(float, beliefs[x].split()))
+            verify(len(got) == len(vector) and all(abs(a-b)<1e-9 for a,b in zip(got, vector)), bp[k])
+    print(f'PASS {len(cases)} BP checks including analytic cycle and finite-domain tree')
