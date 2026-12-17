@@ -18,3 +18,11 @@ def batch(graphs, limit, tolerance, rate):
         except Unsupported:
             results.append(['Unsupported'])
     return results
+
+
+def asynchronous(factors, budget, tolerance, rate, fair_every):
+    from .residual import Residual
+    try:
+        return Residual(factors).run(budget,tolerance,rate,fair_every)
+    except Unsupported:
+        return ['Unsupported']
