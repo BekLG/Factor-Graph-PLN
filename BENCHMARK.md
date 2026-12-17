@@ -79,3 +79,15 @@ Holding A's prior and A → B → C fixed gives the following estimates for C.
 | 0.80 | 0.40981354 | 0.18788457 | 120 |
 
 At 0.02 the rows are identical. The edge still reweights A but no longer couples it to C. The gap vanishes both here and when the edge is removed. On the original ring both solvers converge to the same inaccurate BP fixed point for the specified product model. Native strength 0.359808 comes from evidence IDs 1, 2 and 3. The proof excludes edge 4, so its proximity to the ring marginal does not demonstrate exact cyclic inference.
+
+## Diamond model sensitivity
+
+The frozen benchmark normalizes the entire product once. For the alternative model, multiply the two incoming rows for D and normalize over D separately for each (B,C) pair. This explicit conditional table preserves the upstream distribution. The original product also reweights B and C by the sum of each row product. Both mappings use only strengths and the 0.02 fallback.
+
+| Seed | Exact edge product | Exact conditional table | BP on conditional table |
+|---|---:|---:|---:|
+| 11 | 0.20619729 | 0.26440534 | 0.17156445 |
+| 23 | 0.03875236 | 0.06166043 | 0.03978584 |
+| 47 | 0.08279036 | 0.11285459 | 0.07264233 |
+
+The first two columns isolate the change of model. Comparing the last two isolates BP error within that alternative. The original benchmark keeps its original reference distribution.

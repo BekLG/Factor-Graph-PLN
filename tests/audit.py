@@ -48,5 +48,48 @@ def feedback(execute=None):
             compare(round(estimate, 8), ring['bp'], 'ring fixed point')
 
 
+def potentials(query):
+    """Read only strengths from the native KB. Confidence remains proof metadata."""
+    _, kb, _, _ = query
+    result = []
+    for _, (term, (_, strength, confidence)), ids in kb:
+        row = [1-strength, strength]
+        if isinstance(term, str):
+            result.append(['Factor', [[term, 2]], row])
+        else:
+            _, x, y = term
+            result.append(['Factor', [[x, 2], [y, 2]], [[.98, .02], row]])
+    return result
+
+
+def mapping(execute=None):
+    print('diamond, edge product, conditional table, conditional BP')
+    for name, case in CASES.items():
+        query = parse(case['query'])
+        factors = parse(case['factors'])
+        compare(potentials(query), factors, name)
+        for sentence in query[1]:
+            sentence[1][1][2] = .123
+        compare(potentials(query), factors, 'confidence independence')
+        compare(marginal(factors, case['target']), case['exact'], name)
+        if not name.startswith('diamond'):
+            continue
+        # Normalize D separately for each B,C pair. This preserves the upstream law.
+        rows = []
+        for b in factors[-2][2]:
+            rows.append([])
+            for c in factors[-1][2]:
+                weights = [u*v for u, v in zip(b, c)]
+                rows[-1].append([w/sum(weights) for w in weights])
+        model = factors[:-2] + [['Factor', [['B', 2], ['C', 2], ['D', 2]], rows]]
+        compare(marginal(model, 'A'), factors[0][2][1], 'upstream prior')
+        exact = marginal(model, 'D')
+        result = (validate(execute, name, render(model))
+                  if execute else solve(model, 150, 1e-9, .8)[1])
+        bp = {x: v for _, x, v in result[-1]}['D'][1]
+        print(name, f"{case['exact']:.8f} {exact:.8f} {bp:.8f}")
+
+
 if __name__ == '__main__':
     feedback()
+    mapping()

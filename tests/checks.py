@@ -208,3 +208,4 @@ def run(execute):
     validation.run(execute)
     import audit
     audit.feedback(execute)
+    audit.mapping(execute)
