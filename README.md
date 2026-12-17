@@ -1,6 +1,6 @@
 # Temporal PLN in MeTTa
 
-This package implements the temporal proof rules, Beta factor messages and binary time-chain examples from *Factor Graphs for Probabilistic Logic Networks*, revision 02. The inference code lives in [src/temporal.metta](src/temporal.metta). PeTTa evaluates the MeTTa. Python launches isolated processes, builds tests and supplies independent arithmetic checks.
+This package implements the temporal proof rules, Beta factor messages and binary time-chain examples from *Factor Graphs for Probabilistic Logic Networks*, revision 02. The inference code lives in [src/temporal.metta](src/temporal.metta) and [src/bp.metta](src/bp.metta). PeTTa evaluates the MeTTa. Python launches isolated processes, builds tests and supplies independent arithmetic checks.
 
 ## Run locally
 
@@ -17,7 +17,7 @@ python3 run.py test
 For your own single-file MeTTa program, run `python3 run.py run my_program.metta`. The launcher loads the pinned PLN file, the extension and the supplied file into one program in a temporary directory. Omit duplicate imports. The program should be self-contained. You can also load the files directly using a PeTTa checkout.
 
 ```sh
-cat vendor/PLN/lib_pln.metta src/temporal.metta examples/fetch.metta > fetch-all.metta
+cat vendor/PLN/lib_pln.metta src/temporal.metta src/bp.metta examples/fetch.metta > fetch-all.metta
 sh vendor/PeTTa/run.sh fetch-all.metta -s
 ```
 
@@ -49,7 +49,28 @@ The trace contains three eligible trials. The resulting rule has strength 2/3 an
 
 For likelihood (L0,L1), define D(x)=(1-x)L0+xL1. A trial sends the affine likelihood (1-p)D(base)+pD(theta) to its shared rule. FG.in represents this by its endpoint values. FG.split multiplies each Beta component by the likelihood, splits it into success and failure branches and merges adjacent counts. FG.update normalizes the merged weights and shifts the common shape on hard evidence. A cavity mean computes the message back to the outcome. A fresh applicable event has probability E[theta]. This remains separate from the proof strength even when the prior changes it.
 
-This is an exact sum-product implementation for an independent-trial star per grounded rule and a separate fixed-transition binary chain, subject to floating-point precision. It does not implement arbitrary loopy graphs, joint inference over a hidden trajectory and shared parameters, automatic causal discovery or a persistent distributed AtomSpace. Do not apply the independent-trial update to correlated frames. A mixture of m noisy trials needs at most m+1 components and quadratic arithmetic in m. Lists and cavity recomputation favor small graphs. Long traces may underflow the reported evidence Z or backward messages. No speedup is claimed.
+The temporal module implements exact sum-product for an independent-trial star per grounded rule and a separate fixed-transition binary chain, subject to floating-point precision. It does not implement joint inference over a hidden trajectory and shared parameters, automatic causal discovery or a persistent distributed AtomSpace. Do not apply the independent-trial update to correlated frames. A mixture of m noisy trials needs at most m+1 components and quadratic arithmetic in m. Lists and cavity recomputation favor small graphs. Long traces may underflow the reported evidence Z or backward messages. No speedup is claimed.
+
+## Finite factor graphs
+
+Run `python3 run.py run examples/loop.metta` for a [three-node cycle](examples/loop.metta) with a native proof and separate beliefs. Use `(BP.run factors maxSweeps tolerance rate)` for arbitrary finite discrete topologies, including disconnected components and parallel factors.
+
+Each `(Factor ((A 2) (B 3)) ((1 2 0) (0 3 1)))` is a dense nonnegative potential. The outer index selects A, the inner index selects B. Use one axis per variable in scope order, distinct symbolic names within a scope and consistent positive integer cardinalities throughout. Every occurrence of a factor contributes to the product. Represent observations with unary factors such as `(Factor ((A 2)) (0 1))` for A=1. Rebuild the list and rerun after changing evidence.
+
+Messages start uniform. Each synchronous sweep multiplies incoming messages except the recipient's, sums out other axes and normalizes. The rate in (0,1] weights the new message, with 1 giving undamped updates. The returned `(Result status sweeps residual ((Belief A (p0 p1)) ...))` reports the largest L1 change before damping. Use a positive integer sweep budget and nonnegative tolerance. `Limit` returns the last iterate. `Converged` indicates a small residual, with no guarantee of exactness on cycles. A zero normalization gives no solution. Damping can retain mass on impossible states and local consistency cannot establish global feasibility. Dense tables grow exponentially with arity, message lookups scan lists and products can underflow.
+
+## PeTTa benchmark
+
+Run `python3 run.py benchmark` to reproduce the [per-case measurements](benchmark-results.txt). The default PeTTa runtime ran three fixed seeds per topology on SWI-Prolog 9.2.9 for x86_64-darwin. Times are medians across seeds of five warm timings per seed after one warmup. PeTTa's clock excludes process startup, program loading and final printing. Native agenda tracing is included. PLN.Query uses 12 steps and default queues for one target. BP computes all marginals with rate 0.8, tolerance 1e-9 and at most 150 sweeps.
+
+| Graph | PLN ms | BP ms | PLN mean absolute error | BP mean absolute error |
+|---|---:|---:|---:|---:|
+| Chain | 0.255 | 1.092 | 0.00000 | 0.00000 |
+| Diamond | 0.531 | 5.536 | 0.12737 | 0.05342 |
+| Ring | 0.403 | 4.746 | 0.01346 | 0.14262 |
+| Two loops | 0.658 | 5.971 | 0.07078 | 0.10239 |
+
+The [benchmark](tests/benchmark.py) enumerates every binary assignment and normalizes the product of the source prior and edge potentials. Each implication of strength s contributes rows (0.98, 0.02) and (1-s, s), following native MP's fallback. With multiple parents or cycles this defines a particular joint model. Error measures distance from its target marginal for both proof strength and BP probability. The model does not encode proof confidence. All 12 queries answered, all BP runs converged, and every native strength, confidence and stamp matched with the extension loaded. These small examples measure different workloads and cannot establish general speed or accuracy rankings.
 
 ## Verification
 
