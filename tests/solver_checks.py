@@ -1,3 +1,4 @@
+import scale_workers
 import scale_stream
 import scale_atomspace
 import scale_residual
@@ -45,3 +46,4 @@ def run(execute):
     scale_residual.run(execute)
     scale_atomspace.run(execute)
     scale_stream.run(execute)
+    scale_workers.run(execute)

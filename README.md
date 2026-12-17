@@ -1,10 +1,10 @@
 # Temporal PLN in MeTTa
 
-This package implements the temporal proof rules, Beta factor messages and binary time-chain examples from *Factor Graphs for Probabilistic Logic Networks*, revision 02. The inference code lives in [src/temporal.metta](src/temporal.metta) and [src/bp.metta](src/bp.metta). PeTTa evaluates the MeTTa. Python launches isolated processes, builds tests and supplies independent arithmetic checks.
+This package implements the temporal proof rules, Beta factor messages and binary time-chain examples from *Factor Graphs for Probabilistic Logic Networks*, revision 02. The inference code lives in [src/temporal.metta](src/temporal.metta) and [src/bp.metta](src/bp.metta). PeTTa evaluates the MeTTa. Python launches isolated processes, builds tests and supplies independent arithmetic checks. The [scaling guide](SCALING.md) covers optional indexed inference, streaming and parallel workers.
 
 ## Run locally
 
-Use a POSIX shell, Python 3.9+ and SWI-Prolog with PCRE, SHA and Janus support. Tested on Linux with SWI-Prolog 10.0.1. The SWI executable must be on PATH. The two PeTTa source distributions and vanilla PLN are included, so there is no network checkout at run time. No Python packages are needed.
+Use a POSIX shell, Python 3.9+ and SWI-Prolog with PCRE, SHA and Janus support. Tested on Linux with SWI-Prolog 10.0.1. The SWI executable must be on PATH. The two PeTTa source distributions and vanilla PLN are included, so there is no network checkout at run time. The core solver needs no third-party Python packages. The Hyperon adapter and its integration test use the optional `hyperon` package.
 
 From the extracted TemporalPLN directory run
 
