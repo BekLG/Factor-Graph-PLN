@@ -210,3 +210,4 @@ def run(execute):
     audit.feedback(execute)
     audit.mapping(execute)
     audit.stress(execute)
+    validation.proofs(execute)

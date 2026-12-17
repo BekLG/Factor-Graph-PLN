@@ -74,6 +74,10 @@ The [benchmark](tests/benchmark.py) enumerates every binary assignment and norma
 
 ## Verification
 
+Both `check` and `test` replay the [frozen benchmark](tests/frozen.json) against vanilla PLN and the temporal extension. They verify each two-step MP proof, including its intermediate sentence, final STV and evidence IDs. They also distinguish empty revision results from overlapping evidence and compare all BP sweeps with an independent Python solver. See the [ring and diamond experiments](BENCHMARK.md#follow-up-validation-of-ring-seed-11).
+
+For a small graph, replace `BP.run` with `BP.trace` to print an update per edge and a belief summary per sweep. An edge record contains the sweep, factor occurrence (counting from the end starting at 1), variable, cavity normalizer and vector, factor normalizer and undamped vector, L1 residual and damped vector. Vector positions are states starting at zero. A converged trace can still describe impossible evidence, as the odd cycle in [the enumeration checks](tests/audit.py) demonstrates.
+
 `python3 run.py check` runs exact comparisons of the printed MeTTa results, including empty answers, in separate vanilla and extended processes. Seeded cases cover MP, revision, negation, deduction, boundary values, a two-link path and a native query with its stamp. Independent rational enumeration checks the mixed graph and temporal chain to 1e-12 tolerance. The known answers are in [tests/checks.py](tests/checks.py).
 
 `python3 run.py upstream` runs all 16 upstream example/rule files in both configurations and compares their 21 assertion lines. The default run is strict. RavenInduction uses PeTTa's own lib_pln as written upstream. The differential suite always loads trueagi-io/PLN directly.
