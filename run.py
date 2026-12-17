@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 PLN = ROOT/'vendor/PLN'
 NATIVE = (PLN/'lib_pln.metta').read_text()
 MODULES = ('temporal', 'bp', 'elimination', 'tree', 'planning', 'junction', 'hybrid',
-           'regions', 'importance', 'gibbs', 'proof', 'grounding', 'scenarios', 'deduction', 'ledger', 'replay', 'schedule', 'learning', 'proof_law', 'policy', 'profiling', 'indexed')
+           'regions', 'importance', 'gibbs', 'proof', 'grounding', 'scenarios', 'deduction', 'ledger', 'replay', 'schedule', 'learning', 'proof_law', 'policy', 'profiling', 'indexed', 'sparse')
 EXT = '\n'.join((ROOT / 'src' / (name + '.metta')).read_text() for name in MODULES)
 DEMO = (ROOT/'examples/fetch.metta').read_text()
 PIN = '8aaed955dd1e840f04e7c3ac2d7ff8b9a831654b1fdcc513615d12bbd76c572e'
@@ -77,7 +77,7 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
@@ -95,7 +95,7 @@ def main():
         shutil.copytree(PLN,home/'repos/PLN')
         if args.mode in ('upstream','test'):
             upstream(home,args.compat_direct)
-        if args.mode in ('check','test','benchmark','profile'):
+        if args.mode in ('check','test','benchmark','profile','batch'):
             sys.path.insert(0,str(ROOT/'tests'))
             if args.mode == 'benchmark':
                 import benchmark as checks
@@ -103,6 +103,10 @@ def main():
                 import checks
             def probe(name, source, extended):
                 return evaluate(home, name, NATIVE+'\n'+(EXT if extended else '')+'\n'+source)
+            if args.mode == 'batch':
+                import scale_sparse
+                scale_sparse.benchmark(probe)
+                return
             if args.mode == 'profile':
                 import scale_profiling
                 scale_profiling.report(probe)

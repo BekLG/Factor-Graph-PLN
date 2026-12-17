@@ -1,3 +1,4 @@
+import scale_sparse
 import scale_indexed
 import scale_profiling
 import test_policy
@@ -37,3 +38,4 @@ def run(execute):
     test_policy.run(execute)
     scale_profiling.run(execute)
     scale_indexed.run(execute)
+    scale_sparse.run(execute)

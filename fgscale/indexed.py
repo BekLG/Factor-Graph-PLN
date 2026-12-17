@@ -13,17 +13,17 @@ def normalize(row):
     return [v / total for v in row]
 
 
-def exclusions(values):
+def exclusions(values, log_space=False):
     """Products with one operand omitted, including zero-valued operands."""
     result = []
-    prefix = 1.0
+    prefix = 0.0 if log_space else 1.0
     for value in values:
         result.append(prefix)
-        prefix *= value
-    suffix = 1.0
+        prefix = prefix + value if log_space else prefix * value
+    suffix = 0.0 if log_space else 1.0
     for i in reversed(range(len(values))):
-        result[i] *= suffix
-        suffix *= values[i]
+        result[i] = result[i] + suffix if log_space else result[i] * suffix
+        suffix = suffix + values[i] if log_space else suffix * values[i]
     return result
 
 
@@ -45,7 +45,7 @@ class Graph:
         self.groups, self.tables, self.messages = [], [], []
         self.reads = 0
         for fid, (tag, axes, table) in enumerate(factors):
-            if tag != 'Factor' or not axes or len(dict(axes)) != len(axes):
+            if not axes or len(dict(axes)) != len(axes):
                 raise ValueError('invalid scope')
             edges = []
             for x, size in axes:
@@ -58,7 +58,13 @@ class Graph:
                 edges.append(edge)
                 self.messages.append([1/n]*n)
             self.groups.append(edges)
-            self.tables.append(list(dense(table, [int(n) for _, n in axes])))
+            self.tables.append(self.compile(tag, table, [int(n) for _, n in axes]))
+
+    @staticmethod
+    def compile(tag, table, shape):
+        if tag != 'Factor':
+            raise ValueError('expected dense factor')
+        return list(dense(table, shape))
 
     def inputs(self):
         cavities = {}
