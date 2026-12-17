@@ -1,3 +1,4 @@
+import test_scenarios
 import test_grounding
 import test_proof
 import test_sampling
@@ -17,3 +18,4 @@ def run(execute):
     test_sampling.run(execute)
     test_proof.run(execute)
     test_grounding.run(execute)
+    test_scenarios.run(execute)
