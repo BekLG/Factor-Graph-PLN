@@ -1,0 +1,205 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,margin=.84in,headheight=13pt]{geometry}
+\usepackage{graphicx,booktabs,xcolor,hyperref}
+\definecolor{marine}{HTML}{006D66}
+\hypersetup{colorlinks=true,linkcolor=marine,citecolor=marine,urlcolor=marine,
+pdftitle={Proof-preserving factor graph inference for Probabilistic Logic Networks},pdfauthor={Nahom Senay}}
+\setlength{\columnsep}{.28in}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\sffamily\color{marine}N. Senay \quad / \quad Factor graph inference for PLN}
+\newcommand{\fig}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}
+\includegraphics[width=\linewidth]{plots/#1.pdf}\par
+\small\raggedright\refstepcounter{figure}\textbf{Figure \thefigure.} #2\end{minipage}\par\medskip}
+\newcommand{\tabhead}[1]{\par\medskip\noindent\refstepcounter{table}\textbf{Table \thetable.} #1\par\smallskip}
+\newcommand{\sub}[1]{\par\medskip\noindent{\sffamily\bfseries\color{marine}#1}\par\nobreak\noindent}
+\begin{document}
+\twocolumn[{\centering
+{\LARGE\bfseries Proof-preserving factor graph inference for\\[3pt] Probabilistic Logic Networks\par}
+\medskip{\large Nahom Senay\par}
+iCog Labs and singularityNet\par\medskip
+\begin{minipage}{.96\textwidth}\small
+\textbf{Abstract.}
+A proof and a prediction can concern the same event while using different evidence.
+We implement a MeTTa interface that retains native Probabilistic Logic Networks (PLN) truth values alongside factor graph marginals and uncertainty about temporal rules.
+Across 14,400 synthetic solves, a hybrid solver had lower median latency than forward PLN on seven of eight comparable all-target designs. On a six-node chain the advantage disappeared for one target. Replay preserved all 11,340 returned proofs by strength, confidence and evidence stamp. On a strongly coupled ring, residual belief propagation converged yet incurred mean absolute error 0.291. On a 48-node chain, reusing messages cut mean update latency by 67\%. Forecast ablations left the benefit of sharing historical trials uncertain. These results support choosing inference by query scope and graph structure.
+\end{minipage}\par\bigskip}]
+\thispagestyle{plain}
+\section{Introduction}
+A robot asked to fetch a ball may infer that the ball will be visible in two ticks. A camera then supplies a new frame. What did the original proof establish? How likely is visibility now? How reliable is the predictive rule?
+
+PLN combines uncertain premises through local rules \cite{pln}. Temporal PLN adds predictive relations with explicit delays \cite{time}. Writing a posterior back as a fresh premise can silently reuse evidence. We instead record the proof, the state estimate and the reliability distribution separately.
+
+We ask when a graph reproduces native inference, how query scope changes the speed and accuracy of competing solvers, and how much a forecast gains from temporal dependence and historical trials.
+
+\sub{Relation to prior work}
+Markov logic assigns weights to formulas and defines a distribution through grounded features \cite{mln}. Our construction requires an explicit table for each selected relation. Confidence alone supplies neither a potential nor a sample size. Sum-product gives exact marginals on trees \cite{sum}. Clique propagation extends exact computation to graphs whose intermediate tables fit in memory \cite{jt}. We study how these methods complement proof search on PeTTa.
+
+\sub{Contribution}
+We connect these calculations through shared identifiers for observations. The interface distinguishes an unsupported proof from a state with low posterior probability. We test this distinction on a fork with an unreachable premise and measure how reusing computations affects a changing graph.
+\newpage
+\section{Proof semantics}
+For a fixed proof $d$, we store ordered premise references, rule, simple truth value (STV) $T_d=(s_d,c_d)$ and set $S_d$ of primitive evidence identifiers. Leaves refer to assertions in a context at a tick. Each internal node applies the native truth function after checking evidence eligibility.
+
+\sub{Native arithmetic}
+For premise $(a,c_A)$ and predictive link $(u,c_R)$ the implementation of modus ponens returns
+\[
+ T_{\rm MP}=(au+0.02(1-a),\,au c_Ac_R).
+\]
+For example, $(0.6,0.5)$ and $(0.8,0.75)$ give $(0.488,0.18)$. A delay of two maps a premise at tick one to a conclusion at tick three. Chaining requires matching intermediate assertions, contexts and time units.
+
+For disjoint evidence and $0\leq c_i<1$, let $w_i=c_i/(1-c_i)$ and $W=w_1+w_2>0$. Revision returns
+\[
+ \left((w_1s_1+w_2s_2)/W,\,W/(1+W)\right).
+\]
+The evidence ledger tracks the owner of each observation so a correction can replace an earlier record. Repeated evidence IDs invalidate the disjoint-source formula.
+
+\sub{What replay guarantees}
+Identical leaves and deterministic application of the same guarded rules imply equality at each successive proof node by induction. This argument fixes the proof. A changed agenda can select another derivation or exhaust its budget. We therefore measure replay agreement and proof availability separately.
+\newpage
+\section{From rules to factors}
+Grounding starts at the query and follows incident factors within a context, time window and expansion budget. Unfinished frontiers remain open. For nonnegative potentials with finite positive normalizer $Z$, the state model is
+\[
+ P(x\mid e)=Z^{-1}\prod_f\psi_f(x_f;e).
+\]
+Here $x_f$ indexes the variables of factor $f$, $e$ denotes observations and $Z$ sums the product over assignments. We use a Bernoulli source prior and the following binary potential for an implication of strength $u$.
+\[
+ \begin{array}{c|cc}
+ &Y=0&Y=1\\ \hline
+ X=0&0.98&0.02\\
+ X=1&1-u&u
+ \end{array}
+\]
+\sub{Agreement and its boundary}
+If $P(X=1)=a$, summation gives $au+0.02(1-a)$. On an unobserved directed chain the downstream rows sum to one. Induction recovers each native modus ponens strength. Confidence still comes from the proof.
+
+When two paths meet at $D$, let $g_d$ be the product of incoming entries for $D=d$ given parents $B,C$. Global normalization weights each parent pair by $g_0+g_1$. A locally normalized conditional $g_d/(g_0+g_1)$ preserves the upstream distribution. In a diamond at seed 23, enumeration gave 0.03875 under the product and 0.06166 under the conditional. This difference arises before approximate inference begins.
+
+\sub{Message passing}
+For neighbors $N(i)$ the variable message to $f$ is proportional to $\prod_{g\in N(i)\setminus\{f\}}m_{g\to i}(x_i)$. The reverse update is
+\[
+ m_{f\to i}(x_i)\propto\sum_{x_{f\setminus i}}\psi_f(x_f)
+ \prod_{j\in f\setminus i}m_{j\to f}(x_j).
+\]
+Normalizing the product of incoming messages gives the belief. The hybrid planner uses two passes on trees. For cyclic graphs it attempts variable elimination for one target or junction-tree calibration for multiple targets. A largest-table budget of 72 bytes admits a binary three-variable clique but excludes a four-variable clique requiring 128 bytes. The fallback is loopy belief propagation (BP).
+
+\sub{Scheduling}
+Synchronous BP updates messages in sweeps. Residual BP prioritizes large pending changes \cite{rbp}. Our implementation gives every eighth turn to the oldest eligible message. Reusing unaffected messages can save work after a prior change. Hard support changes require a reset.
+\newpage
+\section{Temporal uncertainty}
+Let $\theta$ denote the success probability when the antecedent holds. Under a $\mathrm{Beta}(a,b)$ prior, conditionally independent trials with $h$ successes and $f$ failures yield $\mathrm{Beta}(a+h,b+f)$. If an STV explicitly summarizes counts with $c=n/(n+k)$ for known $k>0$, then $n=kc/(1-c)$ for $c<1$. This inversion has no such justification for an arbitrary derived proof.
+
+\sub{Noisy evidence}
+Suppose a sensor reading has likelihoods $\ell_1,\ell_0$ given success and failure. Its likelihood as a function of reliability is
+\[
+ L(\theta)=\ell_1\theta+\ell_0(1-\theta).
+\]
+Multiplication by the Beta density gives two Beta components with shapes $(a+1,b)$ and $(a,b+1)$ and weights proportional to $a\ell_1$ and $b\ell_0$. With distinct conditionally independent trials one can group components by latent success count. Multiple frames of one trial require a joint observation model to avoid counting the same outcome repeatedly.
+
+If two actions use the same reliability independently conditional on $\theta$, their joint success probability is
+\[
+ E[\theta^2]=\frac{a(a+1)}{(a+b)(a+b+1)}.
+\]
+Under a uniform prior this gives $1/3$, whereas replacing both uses by the mean gives $1/4$.
+
+\sub{Forecasting a hidden state}
+Let $q$ be filtered visibility. With visibility independent of reliability given the data, the prediction and parameter variance are
+\[
+ p=q E[\theta]+0.02(1-q),\quad
+ v=q^2{\rm Var}(\theta).
+\]
+The remainder $p(1-p)-v$ includes hidden-state and outcome variation. Neither term changes the confidence attached to the original proof.
+
+We simulate ten ticks starting with visibility probability 0.5. The binary state persists with probability 0.85 and a frame reports its state correctly with probability 0.9. Prediction advances $q$ to $0.15+0.70q$. For a positive frame the update maps this prediction $r$ to
+\[
+ q'=\frac{0.9r}{0.9r+0.1(1-r)}.
+\]
+A negative frame exchanges the likelihoods. A delay of $d$ ticks withholds the last $d$ frames while prediction continues to the final tick. This isolates the cost of stale observations.
+\newpage
+\section{Experimental design}
+\sub{Single-proof baseline}
+We first ran native PLN and synchronous MeTTa BP on a chain, diamond, ring and two-loop graph with seeds 11, 23 and 47. Source strengths ranged from 0.30 to 0.70 and link strengths from 0.35 to 0.85. Source and link confidences were 0.5 and 0.75. PLN sought one proof. BP computed all beliefs and we scored the requested target.
+
+\tabhead{Initial experiment. Median latency (ms) and mean absolute error (MAE) over three seeds.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Latency}&\multicolumn{2}{c}{MAE}\\
+Design&PLN&BP&PLN&BP\\\midrule
+Chain&0.255&1.092&0.000&0.000\\
+Diamond&0.531&5.536&0.127&0.053\\
+Ring&0.403&4.746&0.014&0.143\\
+Two loops&0.658&5.971&0.071&0.102\\
+\bottomrule
+\end{tabular*}\par}
+PLN was faster in all 12 cases. Across nine loopy cases the mean errors were 0.0705 for PLN and 0.0995 for BP. BP was closer on all three diamonds. The unequal requests motivated a second experiment.
+
+\sub{Matched target sets}
+We used 30 common seeds across 14 designs including chains, rings, a fork, dense and chorded graphs, hard observations, ternary factors and three-state variables. Strong ring strengths ranged from 0.90 to 0.98. Each workload requested one or all nodes in a loaded runtime, first fresh, then repeated, then after increasing the source prior by 0.15. Only residual BP reused messages across requests. The archive contains 480 groups of 30 solves.
+
+For eight binary implication designs through six nodes we issued one native query per goal. Forward selection used the whole knowledge base. Two alternatives filtered it to goal ancestors or to ancestors reachable from the source. All used the same agenda with 12 steps, 10 task slots and 100 belief slots. A post-run 100\,ms acceptance threshold rejected no request.
+
+BP used tolerance $10^{-9}$, update rate 0.8 and 150 sweeps or 150 times the incidence count in residual updates. We retained final estimates at the limit. Importance sampling used 256 independent uniform proposals. Native and hybrid timing used PeTTa on SWI-Prolog 9.2.9. Indexed BP and sampling used Python. Batching and implementation costs therefore contribute to the observed differences.
+\newpage
+\section{Results}
+We averaged absolute errors for state 1 over answered targets within each solve, then over seeds. References came from enumeration through eight variables or forward recursion on longer chains. For native strength, MAE quantifies agreement with the chosen model. It cannot establish validity of a proof.
+
+\fig{native}{Fresh requests for all nodes. Bar lengths show median latency and mean error. The fork has unequal answer coverage.}
+On the six-node chain, native and hybrid medians were 0.700 and 0.737\,ms for one target, versus 4.206 and 0.703\,ms for all targets. The tree pass computes all marginals together. Native search repeats work across goals. On the dense graph, planning followed by fallback took 6.76\,ms versus 3.37\,ms for PLN and 2.81\,ms for synchronous BP. Both graph methods had MAE 0.0276.
+
+Of 11,610 native target requests, 270 abstained on the unsupported fork premise. All 11,340 proofs matched replay. The fork was added after initial runs to test irrelevant branches. Its single-goal median fell from 0.585 to 0.262\,ms with both filters applied. This result is exploratory.
+
+\sub{Stability and accuracy}
+On the strong ring, synchronous BP hit its limit in 18 of 30 fresh all-target runs. Residual BP converged throughout but had the same large error. This agrees with the known distinction between fixed points and true marginals on loops \cite{weiss}.
+
+\tabhead{Strong ring, fresh all-target queries. Median and 95th percentile latency in milliseconds.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Method&Median&p95&MAE\\\midrule
+Junction tree&0.59&0.61&$<10^{-12}$\\
+Forward PLN&1.14&1.17&0.0204\\
+Importance sampling&0.90&0.93&0.0470\\
+Synchronous BP&10.10&10.55&0.2906\\
+Residual BP&13.11&22.05&0.2906\\\bottomrule
+\end{tabular*}\par}
+Exact inference cut MAE by 0.291 relative to synchronous BP (paired 95\% interval $[0.263,0.312]$).
+\newpage
+\section{Scaling and ablations}
+\fig{chains}{Median time to return all beliefs on fresh chains. Each plotted solver achieved MAE below $10^{-8}$ at 48 nodes.}
+Exact tree time rose from 5.04 to 18.05\,ms between 24 and 48 nodes. Uniform sampling took 10.21\,ms at 48 nodes but its median effective sample size was 1.57 of 256 and MAE reached 0.3972. A fast answer can carry little information when most proposal weights concentrate. A 256-entry input cap excluded the 382-entry 96-node chain.
+
+\sub{One change at a time}
+We randomized solver order within seed for 1,260 paired comparisons. We report mean differences with percentile intervals from 1,000 bootstrap resamples of paired seeds. Repeated queries and outcomes within a seed do not increase the number of independent replicates.
+
+\fig{interventions}{Mean change in milliseconds with 95\% intervals. Negative values favor the intervention. Reuse applies to updates, the other comparisons to fresh solves.}
+On 48-node updates, reuse cut mean time from 24.12 to 7.94\,ms and mean message writes from 1,046 to 350. The paired time difference was $-16.18$\,ms, with interval $[-16.52,-15.87]$. Priority scheduling helped on long chains but cost 7.96\,ms on dense four-node graphs. On the strong ring, reducing the update rate from 1 to 0.8 increased limit hits from 11 to 18 and added 1.59\,ms without appreciable accuracy gain.
+
+\sub{Forecast protocol}
+Each seed supplied 12 historical trials with reliability drawn from $\mathrm{Beta}(2,2)$. Reliability persisted or was redrawn for 32 held-out outcomes sharing the final state. We scored 540 forecasts using mean squared probability error (Brier loss) and negative log likelihood, both proper scores \cite{score}. Removing temporal dependence reset visibility to 0.5 before each frame. Removing sharing discarded historical trials.
+\newpage
+\fig{forecast}{Mean held-out losses for the full model. Lower is better. The two reliability regimes use different simulated outcomes.}
+With persistent reliability, Brier loss rose from 0.141 to 0.205 over seven ticks of delay. At zero delay, enabling temporal dependence changed loss by $-0.0089$ with interval $[-0.0275,0.0046]$. Sharing changed it by $-0.0097$ with interval $[-0.0359,0.0142]$. Neither comparison resolves a benefit. With redrawn reliability and immediate frames, temporal dependence increased loss by 0.0097 $[0.0028,0.0168]$. These contrasts are exploratory and unadjusted for multiple testing.
+
+\section{Limitations and conclusion}
+Larger native workloads, independent real episodes and matched implementations remain necessary to assess generality.
+
+For a proof request, retain the native derivation. For many marginals, use exact passes when tables fit. For repeated updates, test cached messages against a fresh reference. Residual convergence alone cannot certify accuracy.
+
+\begingroup\footnotesize\raggedright\setlength{\parskip}{0pt}
+\renewcommand{\refname}{References}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\bibitem{pln} B. Goertzel, M. Iklé, I. F. Goertzel and A. Heljakka. \href{https://doi.org/10.1007/978-0-387-76872-4}{Probabilistic Logic Networks: A Comprehensive Framework for Uncertain Inference}. Springer, 2009.
+\bibitem{time} N. Geisweiller and H. Yusuf. \href{https://doi.org/10.1007/978-3-031-33469-6_9}{Probabilistic Logic Networks for Temporal and Procedural Reasoning}. AGI, LNCS 13921, 2023.
+\bibitem{mln} M. Richardson and P. Domingos. \href{https://doi.org/10.1007/s10994-006-5833-1}{Markov logic networks}. Machine Learning 62, 107--136, 2006.
+\bibitem{sum} F. R. Kschischang, B. J. Frey and H.-A. Loeliger. \href{https://doi.org/10.1109/18.910572}{Factor graphs and the sum-product algorithm}. IEEE Trans. Inf. Theory 47, 498--519, 2001.
+\bibitem{jt} S. L. Lauritzen and D. J. Spiegelhalter. \href{https://doi.org/10.1111/j.2517-6161.1988.tb01721.x}{Local computations with probabilities on graphical structures and their application to expert systems}. JRSS B 50, 157--194, 1988.
+\bibitem{rbp} G. Elidan, I. McGraw and D. Koller. \href{https://ai.stanford.edu/~koller/Papers/Elidan+al:UAI06.pdf}{Residual belief propagation: Informed scheduling for asynchronous message passing}. UAI, 2006.
+\bibitem{weiss} Y. Weiss. \href{https://doi.org/10.1162/089976600300015880}{Correctness of local probability in graphical models with loops}. Neural Computation 12, 1--41, 2000.
+\bibitem{score} T. Gneiting and A. E. Raftery. \href{https://doi.org/10.1198/016214506000001437}{Strictly proper scoring rules, prediction, and estimation}. JASA 102, 359--378, 2007.
+\end{thebibliography}
+\endgroup
+\end{document}
