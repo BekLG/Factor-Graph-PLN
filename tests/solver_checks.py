@@ -1,3 +1,4 @@
+import test_hybrid
 import test_junction
 import test_planning
 import test_tree
@@ -9,3 +10,4 @@ def run(execute):
     test_tree.run(execute)
     test_planning.run(execute)
     test_junction.run(execute)
+    test_hybrid.run(execute)
