@@ -1,3 +1,4 @@
+import test_learning
 import test_schedule
 import test_replay
 import test_ledger
@@ -27,3 +28,4 @@ def run(execute):
     test_ledger.run(execute)
     test_replay.run(execute)
     test_schedule.run(execute)
+    test_learning.run(execute)
