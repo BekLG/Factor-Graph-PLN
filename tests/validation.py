@@ -17,7 +17,7 @@ def compare(actual, expected, path):
         for i, (a, e) in enumerate(zip(actual, expected)):
             compare(a, e, f'{path}[{i}]')
     elif isinstance(expected, (int, float)) and isinstance(actual, (int, float)):
-        if not isclose(actual, expected, abs_tol=1e-12, rel_tol=1e-12):
+        if not isclose(actual, expected, abs_tol=0 if ' Z' in path else 1e-12, rel_tol=1e-12):
             raise AssertionError(f'{path}: {actual} vs {expected}')
     elif actual != expected:
         raise AssertionError(f'{path}: {actual} vs {expected}')

@@ -209,3 +209,4 @@ def run(execute):
     import audit
     audit.feedback(execute)
     audit.mapping(execute)
+    audit.stress(execute)
