@@ -1,3 +1,4 @@
+import test_proof
 import test_sampling
 import test_hybrid
 import test_junction
@@ -13,3 +14,4 @@ def run(execute):
     test_junction.run(execute)
     test_hybrid.run(execute)
     test_sampling.run(execute)
+    test_proof.run(execute)
