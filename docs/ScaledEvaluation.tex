@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.93in,headheight=15pt]{geometry}
+\usepackage{graphicx,xcolor,booktabs,hyperref}
+\definecolor{ink}{HTML}{19334A}
+\definecolor{sea}{HTML}{00796F}
+\hypersetup{pdftitle={Factor Graph PLN on PeTTa: Speed, accuracy and proof preservation},pdfauthor={Nahom Senay}}
+\author{Nahom Senay\\iCog Labs and singularityNet}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\pagestyle{myheadings}
+\markright{\sffamily\small\color{sea}FACTOR GRAPH PLN \quad / \quad SCALED EVALUATION}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\bfseries\large\color{sea}#1\par}}
+\newcommand{\plot}[3]{\par\smallskip\begin{minipage}{\linewidth}
+\centering\includegraphics[width=#1\linewidth]{plots/#2.pdf}\par
+\raggedright\small\textbf{\sffamily\color{sea}#3}\end{minipage}\par}
+\begin{document}
+\color{ink}
+\thispagestyle{plain}
+{\sffamily\bfseries\LARGE Factor Graph PLN on PeTTa\par}
+{\sffamily\Large Speed, accuracy and proof preservation\par}
+\makeatletter{\sffamily\begin{tabular}{@{}l@{}}\@author\end{tabular}}\makeatother
+
+\heading{When does hybrid inference help?}
+For fresh queries requesting every node, the hybrid solver was faster than forward
+Probabilistic Logic Networks (PLN) on seven of eight comparable designs. On a
+six-node chain it took 0.70\,ms versus 4.21\,ms. On a dense four-node graph
+it took 6.76\,ms versus 3.37\,ms. The difference depends on whether the solver
+can afford exact inference and how many answers it can compute together.
+
+\plot{.94}{native}{Figure 1. Fresh all-target requests across 30 seeds per design.
+Numbers in graph names count nodes. Zero-length bars indicate negligible error.}
+
+\heading{What counts as an accurate answer?}
+We compared the probability of state 1 with the normalized product of graph
+factors. For each run we averaged absolute differences over answered targets,
+then averaged over seeds. Scoring a PLN strength against this reference measures
+agreement with the graph model. A native simple truth value (STV) also records
+confidence and has its own proof semantics.
+
+We therefore checked proof preservation separately. Across three premise-selection
+policies, 11,340 of 11,610 requested native targets returned proofs. Replaying
+those proofs with the extension loaded preserved strength, confidence and
+evidence stamps in every case. All 270 abstentions concerned one unsupported
+fork premise. They contribute no error term, so the fork scores cover different
+sets of answered targets.
+
+\heading{Experimental design}
+{\small The archive contains 14,400 solves across 14 designs, 1,260 paired
+interventions and 540 forecast evaluations. Exact references use enumeration
+or forward propagation on larger chains. Trials within a seed share latent
+variables. Paired intervals use 1,000 seed resamples.
+
+PeTTa timed native and hybrid calls in a loaded runtime. Python timed indexed
+BP and sampling. Native PLN queried each goal separately. Timings therefore
+include implementation and batching effects.}
+\newpage
+{\sffamily\bfseries\LARGE Choosing a solver by graph structure\par}
+\heading{Convergence can conceal a large error}
+On the strongly coupled three-node ring, residual belief propagation (BP)
+converged on every seed. Its mean absolute error (MAE) still reached 0.291.
+Synchronous BP reached its iteration limit on 18 of 30 fresh all-target runs.
+We retained its final estimates. Exact junction-tree calibration reduced MAE
+by 0.291 relative to synchronous BP (paired 95\% bootstrap interval
+$[0.263,0.312]$).
+
+\begin{center}
+\small
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Strong ring, all targets & Median (ms) & 95th percentile (ms) & MAE\\
+\midrule
+Hybrid, junction tree & 0.59 & 0.61 & $<10^{-12}$\\
+Vanilla PLN & 1.14 & 1.17 & 0.0204\\
+Importance sampling & 0.90 & 0.93 & 0.0470\\
+Synchronous BP & 10.10 & 10.55 & 0.2906\\
+Residual BP & 13.11 & 22.05 & 0.2906\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The hybrid planner allowed 72 bytes for its largest numerical table. The ring
+fit. The dense four-node clique required 128 bytes, so the planner fell back to
+loopy BP. It paid planning costs and matched synchronous BP's MAE of 0.0276.
+
+\heading{Exact tree inference stayed fastest among the accurate methods}
+\plot{.94}{chains}{Figure 2. Fresh all-target chain solves. Each method shown achieved
+MAE below $10^{-8}$ at 48 nodes. End labels give median milliseconds.}
+
+The exact tree pass took 5.04\,ms at 24 nodes and 18.05\,ms at 48.
+This increase warrants profiling before extrapolating to larger graphs.
+Uniform importance sampling took only 10.21\,ms at 48 nodes but produced
+MAE 0.3972. Of 256 proposals, the median effective sample size was just 1.57.
+
+The planned 96-node chain required 382 input entries, exceeding the
+configured cap of 256. The experiment establishes performance through
+48 nodes. Native comparisons end at six nodes.
+
+\newpage
+{\sffamily\bfseries\LARGE Updating beliefs and forecasting\par}
+\heading{Reusing messages cut update time by two thirds}
+After increasing the source prior by 0.15 on a 48-node chain, message reuse
+reduced mean residual BP time from 24.12 to 7.94\,ms and mean message
+writes from 1,046 to 350. Priority scheduling helped on chains but added
+queue overhead on dense graphs.
+
+\plot{.89}{interventions}{Figure 3. Paired mean change with 95\% bootstrap intervals.
+Negative values indicate faster solves. Only the reuse comparison uses updates.}
+
+\heading{Forecast scores worsened with observation delay}
+Each simulated episode supplied 12 training trials, ten noisy frames and 32
+held-out outcomes sharing a final hidden state. Reliability persisted or was
+redrawn after training. With persistent reliability, mean Brier loss rose from
+0.141 to 0.205 as the delay increased from zero to seven ticks.
+
+\plot{.86}{forecast}{Figure 4. Mean held-out losses across 30 seeds with temporal
+dependence and history sharing enabled. Lower scores are better.}
+
+With immediate observations and persistent reliability, the paired Brier
+changes for temporal dependence and history sharing were $-0.0089$ and
+$-0.0097$. Both 95\% intervals included zero. Their benefits remain uncertain.
+
+\heading{Reproducing the figures}
+{\small Install \texttt{docs/requirements.txt} in a virtual environment. From the repository root run\\
+\texttt{python docs/plot\_results.py} to plot the archived \texttt{results/scale/} data, then\\
+\texttt{tectonic docs/ScaledEvaluation.tex} to build this report.}
+\end{document}

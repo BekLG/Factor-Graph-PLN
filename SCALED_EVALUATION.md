@@ -1,5 +1,7 @@
 # Scaled evaluation of factor graph PLN
 
+
+[Read the illustrated report](docs/ScaledEvaluation.pdf) · [LaTeX source](docs/ScaledEvaluation.tex) · [Vector plots](docs/plots/)
 **Choose the solver by workload.** For a fresh 48-node chain, the hybrid solver's exact tree pass took 18.05 ms to return all marginals. After a change to the source prior, residual BP with cached messages took 8.58 ms and stayed within 1e-8 mean absolute error. On a strongly coupled three-node ring, exact elimination or junction calibration was faster and much more accurate than either BP schedule.
 
 These results cover **14,400 measured solves**, 30 independent seeds per design, 14 admitted graph designs and 480 combinations of design, workload, phase and method. There were also 1,260 paired solver interventions and 540 synthetic forecast evaluations. See the [full results](results/scale/summary.csv), [designs and seeds](results/scale/manifest.json) and [individual runs](results/scale/).
@@ -25,7 +27,7 @@ Each row covers 30 seeds with all nodes requested. Latencies are in milliseconds
 
 The hybrid solver took 1,440 tree paths, 450 elimination paths, 450 junction paths and 180 approximate paths. Its largest per-run MAE on the exact paths was 2.36e-16. A 72-byte largest-table budget admits the three-state pair and binary three-variable cliques. The dense four-variable clique needs 128 bytes, so the hybrid solver fell back to loopy BP. That choice added planning overhead while reproducing synchronous BP's error.
 
-The strong ring illustrates two risks. First, 100 synchronous runs hit the iteration limit across all phases and target sets, all on that design. We retained their last estimates. Second, residual BP converged in every run but had nearly the same large error. For fresh all-target queries on this ring the mean hybrid advantage over synchronous BP was 0.2906 MAE (paired 95% bootstrap interval 0.2690–0.3122).
+The strong ring illustrates two risks. First, 100 synchronous runs hit the iteration limit across all phases and target sets, all on that design. We retained their last estimates. Second, residual BP converged in every run but had nearly the same large error. For fresh all-target queries on this ring the mean hybrid advantage over synchronous BP was 0.2906 MAE (paired 95% bootstrap interval 0.2630–0.3122).
 
 Sampling used 256 independent uniform proposals. On the 48-node chain the median effective sample size was only 1.57 on fresh all-target runs. Its short runtime came with unreliable estimates. For a single target on the same chain the tree solver still computed all beliefs, taking 18.58 ms. On the three-node ring the hybrid solver switched from junction calibration for all targets (0.64 ms) to elimination for one (0.35 ms).
 
