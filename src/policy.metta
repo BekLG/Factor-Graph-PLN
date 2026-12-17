@@ -1,0 +1,32 @@
+; A calibrated classifier posterior divided by its training odds.
+(= (Policy.sensor $p $prior)
+   (if (and (FG.unit $p) (and (> $prior 0) (< $prior 1)))
+       (if (== $p 1) (Pair 0 1)
+         (Pair 1 (/ (* $p (- 1 $prior)) (* (- 1 $p) $prior)))) Invalid))
+(= (Policy.repeat $a $b)
+   (/ (* $a (+ $a 1)) (* (+ $a $b) (+ (+ $a $b) 1))))
+(= (Policy.plan $joint)
+   (let* (($ws (BP.norm (collapse (let ($w $a $b) (superpose $joint) $w))))
+          ($xs (collapse (let ($w $a $b) (superpose $joint) $a)))
+          ($ys (collapse (let ($w $a $b) (superpose $joint) $b)))
+          ($success (Infer.sum $ws (BP.mul $xs $ys))))
+     (Plan $success (- $success (* (Infer.sum $ws $xs) (Infer.sum $ws $ys))))))
+; Integrate a common Beta persistence parameter by predictive updates per path.
+; Evaluate joint sensor potentials only once at the end of each trajectory.
+(= (Policy.paths $a $b $prev $onset $ticks $obs $path $mass)
+   (if (<= $mass 0) ()
+     (if (== $ticks ())
+       (let $w (* $mass (VE.product $obs $path))
+         (if (> $w 0) ((Point (VE.log $w) $prev)) ()))
+       (let* (($t (car-atom $ticks)) ($rest (cdr-atom $ticks))
+              ($p (if (== $prev 1) (/ $a (+ $a $b)) $onset)))
+         (append (Policy.paths $a (+ $b $prev) 0 $onset $rest $obs
+                    (cons-atom ($t 0) $path) (* $mass (- 1 $p)))
+                 (Policy.paths (+ $a $prev) $b 1 $onset $rest $obs
+                    (cons-atom ($t 1) $path) (* $mass $p)))))))
+(= (Policy.sequence $a $b $prior $onset $ticks $obs)
+   (if (and (and (> $a 0) (> $b 0)) (and (FG.unit $prior) (FG.unit $onset)))
+     (Infer.moments (let* (($t (car-atom $ticks)) ($rest (cdr-atom $ticks)))
+       (append (Policy.paths $a $b 0 $onset $rest $obs (($t 0)) (- 1 $prior))
+               (Policy.paths $a $b 1 $onset $rest $obs (($t 1)) $prior))))
+     Invalid))

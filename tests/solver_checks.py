@@ -1,3 +1,4 @@
+import test_policy
 import test_proof_law
 import test_learning
 import test_schedule
@@ -31,3 +32,4 @@ def run(execute):
     test_schedule.run(execute)
     test_learning.run(execute)
     test_proof_law.run(execute)
+    test_policy.run(execute)
