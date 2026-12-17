@@ -1,3 +1,4 @@
+import eval_workloads
 import scale_workers
 import scale_stream
 import scale_atomspace
@@ -47,3 +48,4 @@ def run(execute):
     scale_atomspace.run(execute)
     scale_stream.run(execute)
     scale_workers.run(execute)
+    eval_workloads.run(execute)
