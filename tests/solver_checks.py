@@ -1,3 +1,4 @@
+import eval_forecast
 import eval_metrics
 import eval_methods
 import eval_cases
@@ -55,3 +56,4 @@ def run(execute):
     eval_cases.run(execute)
     eval_methods.run(execute)
     eval_metrics.run(execute)
+    eval_forecast.run(execute)
