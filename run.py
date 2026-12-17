@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline launcher. All inference and baseline evaluations run in PeTTa."""
-import argparse, hashlib, shutil, subprocess, sys, tempfile
+import argparse, hashlib, os, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 PLN = ROOT/'vendor/PLN'
 NATIVE = (PLN/'lib_pln.metta').read_text()
 MODULES = ('temporal', 'bp', 'elimination', 'tree', 'planning', 'junction', 'hybrid',
-           'regions', 'importance', 'gibbs', 'proof', 'grounding', 'scenarios', 'deduction', 'ledger', 'replay', 'schedule', 'learning', 'proof_law', 'policy', 'profiling')
+           'regions', 'importance', 'gibbs', 'proof', 'grounding', 'scenarios', 'deduction', 'ledger', 'replay', 'schedule', 'learning', 'proof_law', 'policy', 'profiling', 'indexed')
 EXT = '\n'.join((ROOT / 'src' / (name + '.metta')).read_text() for name in MODULES)
 DEMO = (ROOT/'examples/fetch.metta').read_text()
 PIN = '8aaed955dd1e840f04e7c3ac2d7ff8b9a831654b1fdcc513615d12bbd76c572e'
@@ -18,6 +18,7 @@ def require(ok, reason):
 
 def execute(home, rel):
     p = subprocess.run(['sh','run.sh',str(rel),'-s'], cwd=home, text=True,
+                       env=dict(os.environ, PYTHONPATH=str(ROOT) + os.pathsep + os.environ.get("PYTHONPATH", "")),
                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=180)
     require(not p.returncode and 'ERROR:' not in p.stdout and '❌' not in p.stdout,
             f'{rel} failed\n{p.stdout[-1800:]}')

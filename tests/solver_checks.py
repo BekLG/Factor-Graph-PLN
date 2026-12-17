@@ -1,3 +1,4 @@
+import scale_indexed
 import scale_profiling
 import test_policy
 import test_proof_law
@@ -35,3 +36,4 @@ def run(execute):
     test_proof_law.run(execute)
     test_policy.run(execute)
     scale_profiling.run(execute)
+    scale_indexed.run(execute)
