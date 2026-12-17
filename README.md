@@ -1,1 +1,72 @@
-# Factor Graph PLN
+# Temporal PLN in MeTTa
+
+This package implements the temporal proof rules, Beta factor messages and binary time-chain examples from *Factor Graphs for Probabilistic Logic Networks*, revision 02. The inference code lives in [src/temporal.metta](src/temporal.metta). PeTTa evaluates the MeTTa. Python launches isolated processes, builds tests and supplies independent arithmetic checks.
+
+## Run locally
+
+Use a POSIX shell, Python 3.9+ and SWI-Prolog with PCRE, SHA and Janus support. Tested on Linux with SWI-Prolog 10.0.1. The SWI executable must be on PATH. The two PeTTa source distributions and vanilla PLN are included, so there is no network checkout at run time. No Python packages are needed.
+
+From the extracted TemporalPLN directory run
+
+```sh
+swipl --version
+python3 run.py demo
+python3 run.py test
+```
+
+For your own single-file MeTTa program, run `python3 run.py run my_program.metta`. The launcher loads the pinned PLN file, the extension and the supplied file into one program in a temporary directory. Omit duplicate imports. The program should be self-contained. You can also load the files directly using a PeTTa checkout.
+
+```sh
+cat vendor/PLN/lib_pln.metta src/temporal.metta examples/fetch.metta > fetch-all.metta
+sh vendor/PeTTa/run.sh fetch-all.metta -s
+```
+
+## Example
+
+```metta
+(= (G) (FG.trace (FG.new (Predict Lab Turn Visible 2) 0.5 0.5 0.02)
+   ((Row 1 0 1 2 Hit) (Row 2 1 0 3 Hit) (Row 3 2 1 4 Miss)
+    (Row 4 3 1 5 Hit) (Row 5 4 1 6 Pending))))
+!(println! (FG.direct (G) 1))
+!(println! (FG.answer (G) 1 (Sentence ((At Lab 7 Turn) (stv 0.6 0.5)) (10))))
+```
+
+The trace contains three eligible trials. The resulting rule has strength 2/3 and confidence 3/4. Applying it at tick 7 gives a visibility proof at tick 9 with STV (0.408, 0.15) and stamp (1 3 4 10). The graph separately estimates the rule parameter with a Beta(2.5,1.5) posterior. See [examples/fetch.metta](examples/fetch.metta) for a noisy observation, a native PLN.Query and filtering.
+
+## Records and operations
+
+- `(Predict ctx X Y d)` represents X at integer tick t predicting Y at t+d. Use a distinct ctx for every population, grounded entity binding, time unit and model version. Use nonnegative integer delays. `FG.ground` and `FG.lift` convert between a timed native implication and a predictive link. `FG.shift`, `FG.lead` and `FG.lag` change indices.
+- A native `(Sentence (term (stv s c)) (ids ...))` carries a proof. Use globally unique primitive evidence IDs. `FG.mp`, `FG.td`, `FG.neg` and `FG.revise` call the vendor truth functions. Binary steps require disjoint stamps. `FG.td` takes two matching predictive sentences followed by the three aligned marginal STVs in antecedent, middle and consequent order. It adds delays. `FG.path` instead applies MP repeatedly. The two operations have different semantics.
+- `FG.query facts anchors target steps` grounds each `(Anchor tick predictiveSentence)` and calls the native agenda. For native syllogistic deductions supply STV lookup definitions on the relevant timed atoms just as vanilla requires. `FG.answer graph k fact` returns a direct-rule MP proof and separate parameter moments. Its input must have disjoint evidence from the direct rule.
+- `FG.new rule a b base` declares one shared Beta(a,b) with positive shapes and the background probability of Y when X is false. Use 0.5, 0.5 for Jeffreys' prior. The graph's background is configurable. The native MP fallback remains 0.02 regardless of that setting.
+- `FG.ingest graph (Row id t p u obs)` checks u=t+d. p is the incoming probability of X. obs is Hit, Miss, Pending or `(Sensor L0 L1)` with nonnegative likelihoods for Y=0,1. `FG.put` additionally checks explicit context and predicates. `FG.trace` consumes a list in arrival order. All graph operations return immutable values. Reusing an ID replaces that trial. Use `FG.remove graph id` for retraction. The caller must assign the same ID to corrections and avoid aliasing the same observation under different IDs.
+- `FG.direct graph k` uses only verified outcomes with p=1. For h hits in n eligible trials it stores s=h/n and calls native Truth_w2c(n/k). Pass k=1 for unit weights. A pending outcome or a false trigger supplies no count. An uncertain trigger can still inform the graph. Do not submit the same data as both prior counts and trial factors.
+- `FG.posterior graph` returns `(Mix a b (weights ...) Z)`. For m+1 weights, entry j represents Beta(a+j,b+m-j) for j=0,...,m. Z is the product of conditional evidence normalizers for the supplied likelihood scale. `FG.mean` and `FG.variance` take this mixture. `FG.cavity graph id` excludes the named trial. `FG.out graph id p` predicts Y before that trial's reading. `FG.event graph id` and `FG.trigger graph id` condition Y and X on the reading. Never turn their results into fresh STVs.
+- `FG.filter q steps` updates a binary state from prior q through ordered `(Step persistence onset L0 L1)` records. `FG.smooth q future` uses backward messages to revise the initial state, conditional on the future steps. Supply valid probabilities and likelihoods. To replay a late measurement rebuild the affected suffix from a stored filtered state.
+- Nonmatching bindings, incompatible times, overlapping binary evidence, missing direct support, native empty results and impossible sensor evidence can give no solution. Use `(collapse ...)` to observe this as (). A native deduction guard can instead yield (stv 1 0), which is preserved.
+
+## Message calculation and limits
+
+For likelihood (L0,L1), define D(x)=(1-x)L0+xL1. A trial sends the affine likelihood (1-p)D(base)+pD(theta) to its shared rule. FG.in represents this by its endpoint values. FG.split multiplies each Beta component by the likelihood, splits it into success and failure branches and merges adjacent counts. FG.update normalizes the merged weights and shifts the common shape on hard evidence. A cavity mean computes the message back to the outcome. A fresh applicable event has probability E[theta]. This remains separate from the proof strength even when the prior changes it.
+
+This is an exact sum-product implementation for an independent-trial star per grounded rule and a separate fixed-transition binary chain, subject to floating-point precision. It does not implement arbitrary loopy graphs, joint inference over a hidden trajectory and shared parameters, automatic causal discovery or a persistent distributed AtomSpace. Do not apply the independent-trial update to correlated frames. A mixture of m noisy trials needs at most m+1 components and quadratic arithmetic in m. Lists and cavity recomputation favor small graphs. Long traces may underflow the reported evidence Z or backward messages. No speedup is claimed.
+
+## Verification
+
+`python3 run.py check` runs exact comparisons of the printed MeTTa results, including empty answers, in separate vanilla and extended processes. Seeded cases cover MP, revision, negation, deduction, boundary values, a two-link path and a native query with its stamp. Independent rational enumeration checks the mixed graph and temporal chain to 1e-12 tolerance. The known answers are in [tests/checks.py](tests/checks.py).
+
+`python3 run.py upstream` runs all 16 upstream example/rule files in both configurations and compares their 21 assertion lines. The default run is strict. RavenInduction uses PeTTa's own lib_pln as written upstream. The differential suite always loads trueagi-io/PLN directly.
+
+The October PeTTa snapshot reports an unknown father/3 in the unmodified Direct.metta example in both configurations. To reproduce the compatibility run use
+
+```sh
+python3 run.py test --petta vendor/PeTTa-October --compat-direct
+```
+
+Only after observing the same failure twice, the optional flag updates two type signatures in temporary copies of Direct.metta. It changes no truth functions, test bodies or expected values. See [test-results.txt](test-results.txt), [october-results.txt](october-results.txt) and [example-output.txt](example-output.txt).
+
+## Provenance
+
+- [trueagi-io/PLN](https://github.com/trueagi-io/PLN/tree/ab458c96c8c5500175545cca4960216bf4bbe43c), MIT. The original source, tests and license are under vendor/PLN.
+- [PeTTa default](https://github.com/trueagi-io/PeTTa/tree/700707a68053640846dc5e36e38d54a6b5503869) and [PeTTa October](https://github.com/trueagi-io/PeTTa/tree/ee5cacb6a6ecdd554a1c773aaf47e9a0f8a5af0f), MIT. Each runtime subset includes src, lib, run.sh, README and LICENSE. SWI-Prolog itself is external.
+- N. Geisweiller and H. Yusuf, [Probabilistic Logic Networks for Temporal and Procedural Reasoning](https://doi.org/10.1007/978-3-031-33469-6_9), 2023. The factor-graph implementation is an extension of their temporal formulation.
