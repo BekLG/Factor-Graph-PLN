@@ -62,3 +62,20 @@ python3 run.py benchmark
 ```
 
 The next benchmark should time one target and all targets separately on the same graphs. It should also vary graph size and coupling strength across more seeds, retaining exact enumeration wherever feasible. The ring at seed 11 is a useful regression case because a convergence check alone would miss its large marginal error.
+
+## Follow-up validation of ring seed 11
+
+The independent Python solver and PeTTa agree on both message directions, normalizers, residuals and all beliefs across 437 sweeps of the frozen cases (absolute and relative tolerance 1e-12). The trace uses one-based factor IDs counted from the end and zero-based states in vector order. Run `python3 run.py check` for the comparison or `python3 -B tests/audit.py` for the Python calculations.
+
+Holding A's prior and A → B → C fixed gives the following estimates for C.
+
+| C → A strength | Enumeration | BP | Sweeps |
+|---|---:|---:|---:|
+| Edge removed | 0.35980800 | 0.35980800 | 18 |
+| 0.02 | 0.05168393 | 0.05168393 | 19 |
+| 0.20 | 0.16816752 | 0.06422539 | 43 |
+| 0.40 | 0.26806240 | 0.08559905 | 63 |
+| 0.64 (original) | 0.36025489 | 0.13175346 | 93 |
+| 0.80 | 0.40981354 | 0.18788457 | 120 |
+
+At 0.02 the rows are identical. The edge still reweights A but no longer couples it to C. The gap vanishes both here and when the edge is removed. On the original ring both solvers converge to the same inaccurate BP fixed point for the specified product model. Native strength 0.359808 comes from evidence IDs 1, 2 and 3. The proof excludes edge 4, so its proximity to the ring marginal does not demonstrate exact cyclic inference.
