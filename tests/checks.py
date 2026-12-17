@@ -203,3 +203,6 @@ def run(execute):
             got = list(map(float, beliefs[x].split()))
             verify(len(got) == len(vector) and all(abs(a-b)<1e-9 for a,b in zip(got, vector)), bp[k])
     print(f'PASS {len(cases)} BP checks including analytic cycle and finite-domain tree')
+
+    import validation
+    validation.run(execute)
