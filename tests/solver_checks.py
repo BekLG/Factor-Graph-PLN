@@ -1,3 +1,4 @@
+import eval_methods
 import eval_cases
 import eval_workloads
 import scale_workers
@@ -51,3 +52,4 @@ def run(execute):
     scale_workers.run(execute)
     eval_workloads.run(execute)
     eval_cases.run(execute)
+    eval_methods.run(execute)
