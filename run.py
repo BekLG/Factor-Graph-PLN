@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Offline launcher. All inference and baseline evaluations run in PeTTa."""
+import argparse, hashlib, shutil, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+PLN = ROOT/'vendor/PLN'
+NATIVE = (PLN/'lib_pln.metta').read_text()
+EXT = (ROOT/'src/temporal.metta').read_text()
+DEMO = (ROOT/'examples/fetch.metta').read_text()
+PIN = '8aaed955dd1e840f04e7c3ac2d7ff8b9a831654b1fdcc513615d12bbd76c572e'
+def require(ok, reason):
+    if not ok:
+        raise RuntimeError(reason)
+
+def execute(home, rel):
+    p = subprocess.run(['sh','run.sh',str(rel),'-s'], cwd=home, text=True,
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=180)
+    require(not p.returncode and 'ERROR:' not in p.stdout and '❌' not in p.stdout,
+            f'{rel} failed\n{p.stdout[-1800:]}')
+    return p.stdout
+
+def evaluate(home, name, program):
+    file = home/(name+'.metta')
+    file.write_text(program+'\n')
+    return execute(home,file.name)
+
+def upstream(home,compat):
+    files = sorted((home/'repos/PLN').glob('*/*.metta'))
+    require(len(files)==16,'unexpected upstream inventory')
+    def check(file):
+        rel = file.relative_to(home)
+        # Keep the original imports, including RavenInduction's PeTTa library.
+        lines = file.read_text().splitlines()
+        cut = max(i for i,x in enumerate(lines) if x.startswith('!(import!'))+1
+        def extended():
+            return evaluate(home,'with_'+file.stem,'\n'.join(lines[:cut]+[EXT]+lines[cut:]))
+        adapted=False
+        try:
+            plain=execute(home,rel)
+        except RuntimeError as err:
+            signature='Unknown procedure: father/3'
+            if not compat or file.name!='Direct.metta' or signature not in str(err):
+                raise
+            try:
+                extended()
+            except RuntimeError as other:
+                require(signature in str(other),'different extension failure')
+            else:
+                raise RuntimeError('baseline and extension failed differently')
+            # Only these declarations change. No changes to code or expected values.
+            adapted=True
+            lines=[x.replace('(: => (-> Expression Expression Atom Atom))',
+                             '(: => (-> Atom Atom Atom %Undefined%))')
+                   .replace('(: ? (-> Expression Atom))','(: ? (-> Atom %Undefined%))')
+                   for x in lines]
+            plain=evaluate(home,'compat_Direct','\n'.join(lines))
+        both=extended()
+        def answers(s):
+            return [x.strip() for x in s.splitlines() if '✅' in x and 'should' in x]
+        result = answers(plain)
+        require(result and result==answers(both), f'{file.name}: upstream assertion mismatch')
+        return file.name,len(result),adapted
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results=list(pool.map(check,files))
+    for name,n,adapted in results:
+        if adapted:
+            print('KNOWN baseline issue: Direct.metta father/3 failed in both runs. Retest with two type declarations adapted.')
+        print(f'PASS upstream {name}: {n} matching assertion(s)')
+    count=sum(n for _,n,_ in results)
+    require(count==21,'upstream assertions missing')
+    print(f'PASS {len(files)} upstream files, {count} assertions per configuration')
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run'])
+    parser.add_argument('file',nargs='?',type=Path)
+    parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
+    parser.add_argument('--compat-direct',action='store_true',
+                        help='allow two Direct.metta signature fixes only on matching father/3 errors')
+    args=parser.parse_args()
+    require(shutil.which('swipl'),'Install SWI-Prolog with Janus and PCRE first.')
+    require(hashlib.sha256((PLN/'lib_pln.metta').read_bytes()).hexdigest()==PIN,'PLN source differs from pin')
+    print('PeTTa:',args.petta.name,'| PLN SHA256:',PIN)
+    print(subprocess.check_output(['swipl','--version'],text=True).strip(),flush=True)
+    with tempfile.TemporaryDirectory(prefix='tpln-') as d:
+        home=Path(d)
+        for folder in ('src','lib'):
+            shutil.copytree(args.petta/folder,home/folder)
+        shutil.copy2(args.petta/'run.sh',home/'run.sh')
+        shutil.copytree(PLN,home/'repos/PLN')
+        if args.mode in ('upstream','test'):
+            upstream(home,args.compat_direct)
+        if args.mode in ('check','test'):
+            sys.path.insert(0,str(ROOT/'tests'))
+            import checks
+            checks.run(lambda name,source,extended: evaluate(home,name,
+                       NATIVE+'\n'+(EXT if extended else '')+'\n'+source))
+        if args.mode in ('run','demo'):
+            if args.mode=='run' and not args.file:
+                parser.error('run requires a MeTTa file')
+            src=DEMO if args.mode=='demo' else args.file.read_text()
+            print(evaluate(home,'user_program',NATIVE+'\n'+EXT+'\n'+src),end='')
+if __name__=='__main__':
+    main()
