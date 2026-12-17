@@ -59,6 +59,45 @@ Each `(Factor ((A 2) (B 3)) ((1 2 0) (0 3 1)))` is a dense nonnegative potential
 
 Messages start uniform. Each synchronous sweep multiplies incoming messages except the recipient's, sums out other axes and normalizes. The rate in (0,1] weights the new message, with 1 giving undamped updates. The returned `(Result status sweeps residual ((Belief A (p0 p1)) ...))` reports the largest L1 change before damping. Use a positive integer sweep budget and nonnegative tolerance. `Limit` returns the last iterate. `Converged` indicates a small residual, with no guarantee of exactness on cycles. A zero normalization gives no solution. Damping can retain mass on impossible states and local consistency cannot establish global feasibility. Dense tables grow exponentially with arity, message lookups scan lists and products can underflow.
 
+## Choosing a solver
+
+The launcher loads all solver modules. Save these expressions in a file and use `python3 run.py run file.metta`.
+
+```metta
+(= (Model) ((Factor ((A 2)) (0.4 0.6))
+            (Factor ((A 2) (B 2)) ((0.98 0.02) (0.2 0.8)))))
+!(println! (VE.run (Model) B ((A 1)) (A)))
+!(println! (Tree.run (Model)))
+!(println! (Hybrid.run (Model) (A B) 64 150))
+```
+
+The conditional probability of B being true given A is 0.8. Without the observation the probability is 0.488. Solver outputs remain separate from native STVs.
+
+| Entry point | Behavior |
+|---|---|
+| [VE.run](src/elimination.metta) `fs target evidence order` | Eliminate in the supplied order, appending omitted non-target variables. Use pairs of variable name and zero-based state for evidence. Returns natural logs of the original and restricted partition functions and a normalized target vector. |
+| [Tree.run](src/tree.metta) `fs` | Collect then distribute messages once per forest. Returns log Z and all beliefs, or `Cyclic` for a factor graph with loops. |
+| [Plan.run](src/planning.metta) `fs mode bytes` | Choose `MinFill` or `Weighted` for cardinality-weighted fill. Returns induced width, peak table bytes and order. `OverBudget` reports the same estimates. |
+| [JT.build](src/junction.metta) `fs evidence bytes` | Build a calibrated junction forest. Reuse its value with `(JT.ask $jt A)` for each target. Rebuild when evidence changes. |
+| [Hybrid.run](src/hybrid.metta) `fs targets bytes sweeps` | Process queried components independently. Use tree BP on forests, elimination for one cyclic target or junction calibration for several. If the exact plan exceeds the budget, use damped BP with rate 0.8 and tolerance 1e-9. Reject oversized input tables. |
+
+The budget estimates the largest dense table at eight bytes per cell. Interpreter overhead, concurrent tables and total memory are outside that estimate. Direct VE and tree calls have no allocation guard. The exact algorithms work in ordinary floating point and take logs after summation, so severe underflow can resemble zero support (`Unsupported`). Use valid finite inputs. Supply unary factors for observations when the solver has no evidence argument.
+
+### Cycle regions and sampling
+
+[Region.run](src/regions.metta) takes a list of groups of factors, a byte budget and a sweep limit. Put each factor occurrence in exactly one group. This two-level form of generalized BP multiplies each group's factors into a dense outer region and exchanges messages through singleton variables. It can absorb a small cycle exactly. It does not implement arbitrary overlapping region hierarchies.
+
+[IS.run](src/importance.metta) takes factors, target, seed and draw count. It samples uniformly and returns `(Draw weight state)` records. Normalize by total weight and reject all-zero batches. [Gibbs.run](src/gibbs.metta) takes factors, target, blocks, initial assignment, seed and sweep count. For example, use `((A B) (C))` and `((A 0) (B 0) (C 0))` for a three-variable graph. Partition all variables into small blocks and start from a supported assignment. Each sweep returns a unit-weight draw. Use integer seeds from 1 through 2147483646.
+
+The [sampling checks](tests/test_sampling.py) compare estimates of P(C=1) against enumeration. Each sampler uses four fixed seeds and 1,344 joint weight evaluations per seed. Gibbs evaluates six assignments per sweep, discards 32 sweeps and retains 192. This matches density evaluations only. Exact enumeration needs just eight assignments here. Grouping all three edges into a single region reproduced both exact answers within 1e-12.
+
+| Ring | Exact | Importance estimate ± SE | Importance ESS | Gibbs estimate ± SE | Gibbs ESS | R-hat |
+|---|---:|---:|---:|---:|---:|---:|
+| 11 | 0.360255 | 0.353498 ± 0.01215 | 1299 | 0.347656 ± 0.06129 | 50 | 1.135 |
+| 47 | 0.173276 | 0.168985 ± 0.00722 | 1001 | 0.186198 ± 0.04684 | 68 | 1.015 |
+
+SE denotes estimated Monte Carlo standard error. Effective sample size (ESS) uses normalized weights for importance sampling and 16-sweep batch means for Gibbs. The unsplit R-hat of 1.135 on ring 11 indicates substantial between-chain disagreement. The short runs serve as regression tests and give limited precision.
+
 ## PeTTa benchmark
 
 Run `python3 run.py benchmark` to reproduce the [per-case measurements](benchmark-results.txt). The default PeTTa runtime ran three fixed seeds per topology on SWI-Prolog 9.2.9 for x86_64-darwin. Times are medians across seeds of five warm timings per seed after one warmup. PeTTa's clock excludes process startup, program loading and final printing. Native agenda tracing is included. PLN.Query uses 12 steps and default queues for one target. BP computes all marginals with rate 0.8, tolerance 1e-9 and at most 150 sweeps.

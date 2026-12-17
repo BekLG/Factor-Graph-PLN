@@ -1,3 +1,4 @@
+import test_sampling
 import test_hybrid
 import test_junction
 import test_planning
@@ -11,3 +12,4 @@ def run(execute):
     test_planning.run(execute)
     test_junction.run(execute)
     test_hybrid.run(execute)
+    test_sampling.run(execute)
