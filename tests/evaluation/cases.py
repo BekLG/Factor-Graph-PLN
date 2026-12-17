@@ -25,6 +25,10 @@ def designs():
     yield design('three_state4',4,states=3)
     yield design('observed4',4,hard=True)
     yield design('ring6',6,[(5,0)],6)
+    # Retrieval stress case: X2-X3 distracts, and X4 has no native source.
+    fork = design('fork6',6)
+    fork['arcs'] = [(0,1),(1,5),(0,2),(2,3),(4,5)]
+    yield fork
     for n in (6,12,24,48,96):
         yield design(f'chain{n}',n)
 

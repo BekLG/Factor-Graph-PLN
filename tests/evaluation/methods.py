@@ -31,10 +31,12 @@ def importance(data, goals, seed):
     rng = Random(seed)
     graph = LogGraph(data['fs'])
     samples = []
+    reads = 0
     for _ in range(DRAWS):
         state = {x:rng.randrange(n) for x,n in graph.sizes.items()}
         weight = 0.
         for _,axes,table in data['fs']:
+            reads += 1
             for x,_ in axes:
                 table = table[state[x]]
             if not table:
@@ -44,13 +46,13 @@ def importance(data, goals, seed):
         if weight != float('-inf'):
             samples.append((state,weight))
     if not samples:
-        return dict(status='Abstain',p=[None]*len(goals),ess=0)
+        return dict(status='Abstain',p=[None]*len(goals),ess=0,reads=reads)
     peak = max(w for _,w in samples)
     ws = [exp(w-peak) for _,w in samples]
     total = fsum(ws)
     p = [fsum(w for (s,_),w in zip(samples,ws) if s[x]==1)/total for x in goals]
     logz = peak+log(total/DRAWS)+fsum(log(n) for n in graph.sizes.values())
-    return dict(status='Estimate',p=p,logz=logz,ess=total**2/fsum(w*w for w in ws))
+    return dict(status='Estimate',p=p,logz=logz,reads=reads,ess=total**2/fsum(w*w for w in ws))
 
 
 def numerical(config, seed, workload, variants=None):
