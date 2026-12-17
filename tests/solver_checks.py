@@ -1,3 +1,4 @@
+import test_schedule
 import test_replay
 import test_ledger
 import test_deduction
@@ -25,3 +26,4 @@ def run(execute):
     test_deduction.run(execute)
     test_ledger.run(execute)
     test_replay.run(execute)
+    test_schedule.run(execute)
