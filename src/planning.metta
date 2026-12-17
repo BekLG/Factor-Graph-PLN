@@ -1,0 +1,36 @@
+; Simulate elimination on scopes only. Count each missing neighbor pair once.
+(= (Plan.cells $xs)
+   (if (== $xs ()) 1
+     (let ($x $n) (car-atom $xs) (* $n (Plan.cells (cdr-atom $xs))))))
+(= (Plan.cost $xs $n $mode)
+   (if (== $xs ()) 0
+     (let ($y $m) (car-atom $xs)
+       (+ (if (== $mode Weighted) (* $n $m) 1) (Plan.cost (cdr-atom $xs) $n $mode)))))
+(= (Plan.fill $fs $xs $mode)
+   (if (== $xs ()) 0
+     (let* ((($x $n) (car-atom $xs)) ($tail (cdr-atom $xs))
+            ($known (VE.axes (VE.bucket $fs $x))))
+       (+ (Plan.cost (subtraction-atom $tail $known) $n $mode) (Plan.fill $fs $tail $mode)))))
+(= (Plan.best $fs $xs $mode $best $score)
+   (if (== $xs ()) $best
+     (let* (($axis (car-atom $xs)) (($x $n) $axis)
+            ($neighbors (exclude-item $axis (VE.axes (VE.bucket $fs $x))))
+            ($cost (Plan.fill $fs $neighbors $mode)))
+       (if (or (< $score 0) (< $cost $score))
+         (Plan.best $fs (cdr-atom $xs) $mode $axis $cost)
+         (Plan.best $fs (cdr-atom $xs) $mode $best $score)))))
+(= (Plan.steps $fs $xs $mode $budget $width $peak $order)
+   (if (== $xs ())
+     (if (> $peak $budget) (OverBudget $width $peak (reverse $order))
+                           (Plan $width $peak (reverse $order)))
+     (let* (($axis (Plan.best $fs $xs $mode () -1)) (($x $n) $axis)
+            ($part (VE.bucket $fs $x)) ($scope (VE.axes $part))
+            ($sep (exclude-item $axis $scope))
+            ($next (cons-atom (Factor $sep ScopeOnly) (subtraction-atom $fs $part))))
+       (Plan.steps $next (exclude-item $axis $xs) $mode $budget
+         (max $width (size-atom $sep)) (max $peak (* 8 (Plan.cells $scope)))
+         (cons-atom $x $order)))))
+(= (Plan.run $fs $mode $budget)
+   (if (and (and (BP.valid $fs) (BP.distinct (VE.names (VE.axes $fs))))
+            (or (== $mode MinFill) (== $mode Weighted)))
+       (Plan.steps $fs (VE.axes $fs) $mode $budget 0 0 ()) Invalid))
