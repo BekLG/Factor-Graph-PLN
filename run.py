@@ -77,12 +77,17 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
                         help='allow two Direct.metta signature fixes only on matching father/3 errors')
     args=parser.parse_args()
+    if args.mode == 'ablate':
+        sys.path.insert(0,str(ROOT/'tests'))
+        from evaluation.ablation import report
+        report(args.file or ROOT/'results'/'scale')
+        return
     require(shutil.which('swipl'),'Install SWI-Prolog with Janus and PCRE first.')
     require(hashlib.sha256((PLN/'lib_pln.metta').read_bytes()).hexdigest()==PIN,'PLN source differs from pin')
     print('PeTTa:',args.petta.name,'| PLN SHA256:',PIN)
