@@ -1,3 +1,4 @@
+import scale_atomspace
 import scale_residual
 import scale_sparse
 import scale_indexed
@@ -41,3 +42,4 @@ def run(execute):
     scale_indexed.run(execute)
     scale_sparse.run(execute)
     scale_residual.run(execute)
+    scale_atomspace.run(execute)
