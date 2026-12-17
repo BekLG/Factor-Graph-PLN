@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent
 PLN = ROOT/'vendor/PLN'
 NATIVE = (PLN/'lib_pln.metta').read_text()
 EXT = (ROOT/'src/temporal.metta').read_text()
+EXT += '\n' + (ROOT/'src/bp.metta').read_text()
 DEMO = (ROOT/'examples/fetch.metta').read_text()
 PIN = '8aaed955dd1e840f04e7c3ac2d7ff8b9a831654b1fdcc513615d12bbd76c572e'
 def require(ok, reason):
