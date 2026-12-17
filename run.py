@@ -75,7 +75,7 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
@@ -93,9 +93,12 @@ def main():
         shutil.copytree(PLN,home/'repos/PLN')
         if args.mode in ('upstream','test'):
             upstream(home,args.compat_direct)
-        if args.mode in ('check','test'):
+        if args.mode in ('check','test','benchmark'):
             sys.path.insert(0,str(ROOT/'tests'))
-            import checks
+            if args.mode == 'benchmark':
+                import benchmark as checks
+            else:
+                import checks
             checks.run(lambda name,source,extended: evaluate(home,name,
                        NATIVE+'\n'+(EXT if extended else '')+'\n'+source))
         if args.mode in ('run','demo'):
