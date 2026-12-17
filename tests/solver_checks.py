@@ -1,3 +1,4 @@
+import scale_stream
 import scale_atomspace
 import scale_residual
 import scale_sparse
@@ -43,3 +44,4 @@ def run(execute):
     scale_sparse.run(execute)
     scale_residual.run(execute)
     scale_atomspace.run(execute)
+    scale_stream.run(execute)
