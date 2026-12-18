@@ -77,7 +77,7 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
@@ -100,7 +100,7 @@ def main():
         shutil.copytree(PLN,home/'repos/PLN')
         if args.mode in ('upstream','test'):
             upstream(home,args.compat_direct)
-        if args.mode in ('check','test','benchmark','profile','batch','scale','score'):
+        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv'):
             sys.path.insert(0,str(ROOT/'tests'))
             if args.mode == 'benchmark':
                 import benchmark as checks
@@ -115,6 +115,10 @@ def main():
             if args.mode == 'scale':
                 from evaluation.metrics import collect
                 collect(probe, args.file or ROOT/'results'/'scale')
+                return
+            if args.mode == 'stv':
+                from evaluation.stv import collect
+                collect(probe, args.file or ROOT/'results'/'stv')
                 return
             if args.mode == 'batch':
                 import scale_sparse
