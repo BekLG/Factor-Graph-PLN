@@ -77,11 +77,12 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv','inbox'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
                         help='allow two Direct.metta signature fixes only on matching father/3 errors')
+    parser.add_argument('--rev',help='inbox: git revision of the old src/bp.metta (default d464aa8)')
     args=parser.parse_args()
     if args.mode == 'ablate':
         sys.path.insert(0,str(ROOT/'tests'))
@@ -100,7 +101,7 @@ def main():
         shutil.copytree(PLN,home/'repos/PLN')
         if args.mode in ('upstream','test'):
             upstream(home,args.compat_direct)
-        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv'):
+        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv','inbox'):
             sys.path.insert(0,str(ROOT/'tests'))
             if args.mode == 'benchmark':
                 import benchmark as checks
@@ -111,6 +112,10 @@ def main():
             if args.mode == 'score':
                 from evaluation.forecast import simulate
                 simulate(probe, args.file or ROOT/'results'/'scale')
+                return
+            if args.mode == 'inbox':
+                from evaluation.inbox import compare
+                compare(probe, args.file or ROOT/'results'/'inbox', args.rev)
                 return
             if args.mode == 'scale':
                 from evaluation.metrics import collect
