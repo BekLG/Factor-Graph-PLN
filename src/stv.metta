@@ -71,6 +71,20 @@
                   (Truth_w2c (max 0 (- (/ (* $p (- 1 $p)) $var) 1)))
                   1)))
      (Belief $x (stv $p $c))))
+;; Read c on the logit scale: inverse-logit(logit(p) -/+ z*sd) with
+;; sd = 1/sqrt(p(1-p)(n_eff + 1)) and n_eff = c/(1-c), so sd = sqrt((1-c)/(p(1-p))).
+;; Edge cases: c = 1 gives (p, p). p = 0 or 1 with c < 1 has no finite logit,
+;; so it gives the limit (0, 1). c = 0 uses the formula (Var[p] = p(1-p)).
+;; Both bounds use e^-d with d = z*sd >= 0, so a large d cannot overflow.
+(= (STV.interval (Belief $x (stv $p $c)) $z)
+   (if (>= $c 1)
+       (Interval $x $p $p)
+       (if (or (<= $p 0) (>= $p 1))
+           (Interval $x 0 1)
+           (let $e (pow-math 2.718281828459045
+                             (- 0 (* $z (sqrt-math (/ (- 1 $c) (* $p (- 1 $p)))))))
+             (Interval $x (/ (* $p $e) (+ (- 1 $p) (* $p $e)))
+                          (/ $p (+ $p (* (- 1 $p) $e))))))))
 ;; Central difference with h = 1e-4 and a re-solve, cut at 0 and 1.
 (= (STV.spread $params $x (Param $term $theta $var))
    (let* (($hi (min 1 (+ $theta 0.0001)))

@@ -1,7 +1,7 @@
 """STV layer: confidence-aware rows, revision merge and delta-method confidence."""
 from fractions import Fraction as F
 from itertools import product
-from math import isclose
+from math import exp, isclose, log, sqrt
 import re
 
 from benchmark import CASES, problem
@@ -63,6 +63,22 @@ def delta(sentences, target, mode):
     return float(p), float(eff/(eff+1))
 
 
+# Hand cases: ordinary, c = 0, z = 0, then the edge cases c = 1 and p = 0 or 1.
+INTERVALS = [(.2, .75, 1.96), (.5, 0, 1.96), (.3, .6, 0), (.3, 1, 1.96), (0, 1, 1.96),
+             (0, .5, 1.96), (1, .2, 1.96)]
+
+
+def interval(p, c, z):
+    """inverse-logit(logit(p) -/+ z*sd), sd = 1/sqrt(p(1-p)(n_eff+1)), n_eff = c/(1-c)."""
+    if c >= 1:
+        return [p, p]
+    if p <= 0 or p >= 1:
+        return [0, 1]
+    sd = 1/sqrt(p*(1-p)*(c/(1-c) + 1))
+    expit = lambda x: 1/(1 + exp(-x))
+    return [expit(log(p/(1-p)) - z*sd), expit(log(p/(1-p)) + z*sd)]
+
+
 def kb(sentences, stamps=None):
     rows = []
     for i, (term, s, c) in enumerate(sentences, 1):
@@ -96,7 +112,9 @@ def run(execute):
         f'(STV.beliefs {kb(chain)} (C B) Jeffreys)',
         f'(STV.beliefs {kb(chain)} (C) Plugin)',
         f'(STV.beliefs {kb(bound)} (C) Plugin)',
-        f'(STV.beliefs {kb(ring)} (C) Jeffreys)']
+        f'(STV.beliefs {kb(ring)} (C) Jeffreys)',
+        *[f'(STV.interval (Belief X (stv {p} {c})) {z})' for p, c, z in INTERVALS],
+        f'(let $b (STV.beliefs {kb(ring)} (C) Jeffreys) (STV.interval (car-atom $b) 1.96))']
     rows = evaluate(execute, *tests)
     plugin, rows = rows[:len(queries)], rows[len(queries):]
     from reference import parse
@@ -128,6 +146,12 @@ def run(execute):
             want_p, want_c = delta(sentences, target, mode)
             close([x, p], [target, want_p], f'{mode} {target} p')
             close(c, want_c, f'{mode} {target} c', 1e-6)
+    # Logit-scale interval: hand cases, edge cases and one STV.beliefs output.
+    close(interval(.2, .75, 1.96), [1/(1+exp(3.8362943611198906)), 1/(1+exp(-1.0637056388801094))], 'hand')
+    for row, (p, c, z) in zip(rows[9:], INTERVALS):
+        close(row, ['Interval', 'X', *interval(p, c, z)], f'interval {p} {c} {z}')
+    want_p, want_c = delta(ring, 'C', 'Jeffreys')
+    close(rows[-1], ['Interval', 'C', *interval(want_p, want_c, 1.96)], 'beliefs interval', 1e-6)
     _, x, (_, p, c) = rows[5][0]
     print(f'PASS {len(queries)} Plugin benchmark mappings, Jeffreys rows, revision merge and '
-          f'delta-method confidence (chain C: stv {p:.6f} {c:.6f})')
+          f'delta-method confidence with {len(INTERVALS) + 1} logit intervals (chain C: stv {p:.6f} {c:.6f})')
