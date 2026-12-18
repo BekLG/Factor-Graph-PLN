@@ -7,18 +7,42 @@
    (if (== $a ()) ()
        (cons-atom (* (car-atom $a) (car-atom $b))
                   (BP.mul (cdr-atom $a) (cdr-atom $b)))))
-; Exclude the recipient explicitly, so hard zeros require no division.
-(= (BP.product $x $skip $ms $v) (BP.norm (BP.weights $x $skip $ms $v)))
-(= (BP.weights $x $skip $ms $v)
-   (if (== $ms ()) $v
-       (let (Msg $id $y $p) (car-atom $ms)
-         (BP.weights $x $skip (cdr-atom $ms)
-           (if (and (== $x $y) (if (== $skip $id) False True)) (BP.mul $v $p) $v)))))
-(= (BP.inputs $scope $id $ms)
-   (if (== $scope ()) ()
-       (let ($name $n) (car-atom $scope)
-         (cons-atom (BP.product ($name $n) $id $ms (BP.ones $n))
-                    (BP.inputs (cdr-atom $scope) $id $ms)))))
+;; Cavity inputs of all edges from one pass over the messages, which are in edge
+;; order as in BP.sweep. A sort puts the messages to each variable into one inbox.
+;; Prefix and suffix products exclude each recipient, so hard zeros need no
+;; division. Each edge gets (Input z in): z is the unnormalized total of its own
+;; cavity, in holds the normalized cavities of its factor's scope in scope order.
+(= (BP.inputs $edges $ms)
+   (BP.share $edges (sort-atom (BP.inboxes (sort-atom (BP.tag $ms 0)))) ()))
+;; (Box name position vector) sorts by variable name, then by edge position.
+(= (BP.tag () $i) ())
+(= (BP.tag (cons (Msg $id ($name $n) $p) $ms) $i)
+   (cons-atom (Box $name $i $p) (BP.tag $ms (+ $i 1))))
+(= (BP.inboxes ()) ())
+(= (BP.inboxes (cons (Box $name $i $p) $boxes))
+   (let (Inbox $suffix $cavities $rest)
+        (BP.exclude $name (BP.ones (size-atom $p)) (cons-atom (Box $name $i $p) $boxes))
+     (append $cavities (BP.inboxes $rest))))
+;; One inbox: $pre multiplies the earlier messages on the way down, the suffix
+;; multiplies the later ones on the way back. The rest starts at the next variable.
+(= (BP.exclude $name $pre ()) (Inbox (BP.ones (size-atom $pre)) () ()))
+(= (BP.exclude $name $pre (cons (Box $y $i $p) $boxes))
+   (if (== $name $y)
+       (let* (((Inbox $suffix $cavities $rest) (BP.exclude $name (BP.mul $pre $p) $boxes))
+              ($cavity (BP.mul $pre $suffix)))
+         (Inbox (BP.mul $p $suffix)
+                (cons-atom (Cavity $i (FG.total $cavity) (BP.norm $cavity)) $cavities) $rest))
+       (Inbox (BP.ones (size-atom $pre)) () (cons-atom (Box $y $i $p) $boxes))))
+;; The edges of a factor are adjacent and start at its first scope variable.
+;; There the next cavities, one per scope variable, become the factor's inputs.
+(= (BP.share () () $in) ())
+(= (BP.share (cons (Edge $id $x $scope $t) $edges) (cons (Cavity $i $z $p) $cavities) $in)
+   (let $next (if (== $x (car-atom $scope))
+                  (BP.take $scope (cons-atom (Cavity $i $z $p) $cavities)) $in)
+     (cons-atom (Input $z $next) (BP.share $edges $cavities $next))))
+(= (BP.take () $cavities) ())
+(= (BP.take (cons $y $scope) (cons (Cavity $i $z $p) $cavities))
+   (cons-atom $p (BP.take $scope $cavities)))
 ; Fix the target axis to state i and sum over every other axis.
 (= (BP.contract $t $scope $in $x $i)
    (if (== $scope ()) $t
@@ -46,25 +70,31 @@
    (if (== $x (car-atom $scope)) (car-atom $in)
        (BP.select $x (cdr-atom $scope) (cdr-atom $in))))
 (= (BP.sweep $edges $old $ms $rate $r $acc $trace $k)
+   (BP.update $edges $old (BP.inputs $edges $ms) $rate $r $acc $trace $k))
+(= (BP.update $edges $old $inputs $rate $r $acc $trace $k)
    (if (== $edges ()) (Sweep $r (reverse $acc))
        (let* (((Edge $id $x $scope $t) (car-atom $edges))
               (($name $n) $x)
               ((Msg $key $var $p) (car-atom $old))
-              ($in (BP.inputs $scope $id $ms))
+              ((Input $z $in) (car-atom $inputs))
               ($weights (BP.states $t $scope $in $x 0 $n))
               ($raw (BP.norm $weights))
               ((Delta $d $q) (BP.mix $p $raw $rate))
               ($printed (if $trace
-                (println! (Trace $k $id $name
-                    (FG.total (BP.weights $x $id $ms (BP.ones $n)))
+                (println! (Trace $k $id $name $z
                     (BP.select $x $scope $in) (FG.total $weights) $raw $d $q)) True)))
-         (BP.sweep (cdr-atom $edges) (cdr-atom $old) $ms $rate (max $r $d)
-                   (cons-atom (Msg $id $x $q) $acc) $trace $k))))
+         (BP.update (cdr-atom $edges) (cdr-atom $old) (cdr-atom $inputs) $rate (max $r $d)
+                    (cons-atom (Msg $id $x $q) $acc) $trace $k))))
+;; A belief multiplies every message to the variable, in list order.
 (= (BP.read $xs $ms)
    (if (== $xs ()) ()
        (let ($name $n) (car-atom $xs)
-         (cons-atom (Belief $name (BP.product ($name $n) All $ms (BP.ones $n)))
+         (cons-atom (Belief $name (BP.norm (BP.weights ($name $n) $ms (BP.ones $n))))
                     (BP.read (cdr-atom $xs) $ms)))))
+(= (BP.weights $x $ms $v)
+   (if (== $ms ()) $v
+       (let (Msg $id $y $p) (car-atom $ms)
+         (BP.weights $x (cdr-atom $ms) (if (== $x $y) (BP.mul $v $p) $v)))))
 (= (BP.loop $edges $xs $ms $rate $tol $limit $k $trace)
    (let* (((Sweep $r $next) (BP.sweep $edges $ms $ms $rate 0 () $trace $k))
           ($log (if $trace (println! (Trace $k summary $r (BP.read $xs $next))) True)))
