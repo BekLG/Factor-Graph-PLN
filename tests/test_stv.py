@@ -103,6 +103,19 @@ def run(execute):
     bound = [('A', .6, .5), (pair, 0, .5), (('Implication', 'B', 'C'), 1, .75)]
     ring = [('A', .45, .5), (pair, .7, .8), (('Implication', 'B', 'C'), .55, .9),
             (('Implication', 'C', 'A'), .64, .6)]
+    # Duplicates with c = 1 or c = 0, and roots without a source sentence.
+    edges_ = [[('A', .6, 1), ('A', .4, .5)], [('A', .6, 1), ('A', .4, 1)],
+              [('A', .6, 0), ('A', .4, 0)], [('A', .6, 0), ('A', .4, .5)]]
+    certain = [('A', .6, 1), ('A', .4, .5), (pair, .8, 1)]
+    roots = [('A', .6, .5), (('Implication', 'A', 'C'), .8, .5), (('Implication', 'D', 'C'), .7, .75),
+             (('Implication', 'C', 'E'), .6, .6)]
+    bare = [(pair, .8, .5), (('Implication', 'B', 'C'), .7, .75)]
+    fixes = [*[f'(STV.merge {kb(e)})' for e in edges_],
+             f'(STV.beliefs {kb(certain)} (B) Jeffreys)',
+             f'(STV.compile {kb(roots)} Jeffreys)', f'(STV.compile {kb(roots + [("D", .5, 0)])} Jeffreys)',
+             f'(STV.compile {kb(bare)} Plugin)', f'(STV.compile {kb(bare + [("A", .5, 0)])} Plugin)',
+             f'(STV.beliefs {kb(roots)} (D C E) Jeffreys)',
+             f'(let $b (STV.beliefs {kb(bare)} (A) Jeffreys) (STV.interval (car-atom $b) 1.96))']
     tests = [f'(STV.compile {q} Plugin)' for q in queries] + [
         f'(STV.compile {kb(edges)} Jeffreys)',
         f'(STV.compile {kb(dup)} Plugin)',
@@ -115,8 +128,8 @@ def run(execute):
         f'(STV.beliefs {kb(ring)} (C) Jeffreys)',
         *[f'(STV.interval (Belief X (stv {p} {c})) {z})' for p, c, z in INTERVALS],
         f'(let $b (STV.beliefs {kb(ring)} (C) Jeffreys) (STV.interval (car-atom $b) 1.96))']
-    rows = evaluate(execute, *tests)
-    plugin, rows = rows[:len(queries)], rows[len(queries):]
+    rows = evaluate(execute, *tests, *fixes)
+    plugin, rows, fixed = rows[:len(queries)], rows[len(queries):len(tests)], rows[len(tests):]
     from reference import parse
     for i, (got, want) in enumerate(zip(plugin, expected)):
         if got != parse(want):
@@ -152,6 +165,22 @@ def run(execute):
         close(row, ['Interval', 'X', *interval(p, c, z)], f'interval {p} {c} {z}')
     want_p, want_c = delta(ring, 'C', 'Jeffreys')
     close(rows[-1], ['Interval', 'C', *interval(want_p, want_c, 1.96)], 'beliefs interval', 1e-6)
+    # Revision weights c1(1-c2) and c2(1-c1): a certain sentence wins. Two certain
+    # or two empty sentences have no weight ratio, so they get equal weights.
+    for row, (s, c) in zip(fixed, [(.6, 1), (.5, 1), (.5, 0), (.4, .5)]):
+        close(row, [['Sentence', ['A', ['stv', s, c]], [1, 2]]], f'merge {s} {c}')
+    # Zero variance with certain inputs gives c = 1.
+    close(fixed[4], [['Belief', 'B', ['stv', .6*.8 + .4*.02, 1]]], 'certain belief')
+    # A root without a source gets the factor and the confidence of (stv 0.5 0).
+    if fixed[5] != fixed[6] or fixed[7] != fixed[8]:
+        raise AssertionError(f'zero-evidence root: {fixed[5:9]}')
+    for (_, x, (_, p, c)), target in zip(fixed[9], 'DCE'):
+        want_p, want_c = delta(roots + [('D', .5, 0)], target, 'Jeffreys')
+        close([x, p], [target, want_p], f'root {target} p')
+        close(c, want_c, f'root {target} c', 1e-6)
+    want_p, want_c = delta(bare + [('A', .5, 0)], 'A', 'Jeffreys')
+    close(fixed[10], ['Interval', 'A', *interval(want_p, want_c, 1.96)], 'root interval', 1e-6)
     _, x, (_, p, c) = rows[5][0]
     print(f'PASS {len(queries)} Plugin benchmark mappings, Jeffreys rows, revision merge and '
-          f'delta-method confidence with {len(INTERVALS) + 1} logit intervals (chain C: stv {p:.6f} {c:.6f})')
+          f'delta-method confidence with {len(INTERVALS) + 1} logit intervals (chain C: stv {p:.6f} {c:.6f}), '
+          f'certain and empty duplicates, zero-evidence roots')

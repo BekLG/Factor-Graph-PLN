@@ -15,7 +15,7 @@
      (map-atom $targets $x (STV.belief $params $x))))
 
 (= (STV.params $kb $mode)
-   (map-atom (STV.merge $kb) $sentence (STV.param $mode $sentence)))
+   (map-atom (STV.complete (STV.merge $kb)) $sentence (STV.param $mode $sentence)))
 
 ;; The first sentence on a term fixes the position of its factor.
 (= (STV.merge $kb)
@@ -32,11 +32,42 @@
 (= (STV.absorb (Sentence ($term (stv $s1 $c1)) $i) (Sentence ($other (stv $s2 $c2)) $j))
    (if (== $term $other)
        (if (StampDisjoint $i $j)
-           (FG.revise (Sentence ($term (stv $s1 $c1)) $i) (Sentence ($term (stv $s2 $c2)) $j))
+           (STV.revise (Sentence ($term (stv $s1 $c1)) $i) (Sentence ($term (stv $s2 $c2)) $j))
            (if (< $c1 $c2)
                (Sentence ($term (stv $s2 $c2)) $j)
                (Sentence ($term (stv $s1 $c1)) $i)))
        (Sentence ($term (stv $s1 $c1)) $i)))
+
+;; PLN revision with the weights c/(1-c) multiplied by (1-c1)(1-c2), so c = 1
+;; needs no division: s = (a*s1 + b*s2)/(a + b) and c = (a + b)/(1 - c1*c2).
+;; A certain sentence wins. Two certain or two empty sentences have no weight
+;; ratio, so they get equal weights and keep their confidence.
+(= (STV.revise (Sentence ($term (stv $s1 $c1)) $i) (Sentence ($term (stv $s2 $c2)) $j))
+   (let* (($a (* $c1 (- 1 $c2)))
+          ($b (* $c2 (- 1 $c1)))
+          ($w (+ $a $b))
+          ($tv (if (> $w 0)
+                   (stv (/ (+ (* $a $s1) (* $b $s2)) $w) (/ $w (- 1 (* $c1 $c2))))
+                   (stv (/ (+ $s1 $s2) 2) $c1))))
+     (Sentence ($term $tv) (StampConcat $i $j))))
+
+;; A root (no incoming arc) with no source sentence gets the zero-evidence
+;; source (stv 0.5 0). Its factor is uniform, so no marginal changes, but the
+;; uncertainty of its prior reaches its confidence and the confidence of its children.
+(= (STV.complete $sentences)
+   (append $sentences
+           (map-atom (STV.roots (map-atom $sentences $sentence (STV.key $sentence))) $x
+                     (Sentence ($x (stv 0.5 0)) ()))))
+;; unique-atom keeps is-member to one answer.
+(= (STV.roots $terms)
+   (let* (($arcs (filter-atom $terms $term (STV.isArc $term)))
+          ($covered (unique-atom (append (filter-atom $terms $term (not (STV.isArc $term)))
+                                         (map-atom $arcs $arc (STV.consequent $arc))))))
+     (unique-atom (filter-atom (map-atom $arcs $arc (STV.antecedent $arc)) $x
+                               (not (is-member $x $covered))))))
+(= (STV.isArc $term) (case $term (((Implication $x $y) True) ($other False))))
+(= (STV.antecedent (Implication $x $y)) $x)
+(= (STV.consequent (Implication $x $y)) $y)
 
 ;; (Param term weight variance). Beta(a, b) has a = s*n + 0.5,
 ;; b = (1-s)*n + 0.5 and n = c/(1-c). Its mean (s*n + 0.5)/(n + 1) is
