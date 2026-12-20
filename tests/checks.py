@@ -211,3 +211,6 @@ def run(execute):
     audit.mapping(execute)
     audit.stress(execute)
     validation.proofs(execute)
+    import example_checks
+    example_checks.fetch(execute)
+    example_checks.loop(execute)
