@@ -102,6 +102,8 @@ SE denotes estimated Monte Carlo standard error. Effective sample size (ESS) use
 
 The [scaled evaluation](SCALED_EVALUATION.md) compares 14 graph designs across 30 seeds each, including fresh solves, repeated requests, changed evidence, held-out forecasts and solver ablations. See the [per-configuration summary](results/scale/summary.csv) for timings and paired intervals.
 
+The [standard benchmark protocol](docs/EXPERIMENTAL_SETUP.md) defines the proposed external evaluation on Bayesian networks, UAI competition tasks, probabilistic programs and real occupancy measurements.
+
 Run `python3 run.py benchmark` to reproduce the [per-case measurements](benchmark-results.txt). The default PeTTa runtime ran three fixed seeds per topology on SWI-Prolog 9.2.9 for x86_64-darwin. Times are medians across seeds of five warm timings per seed after one warmup. PeTTa's clock excludes process startup, program loading and final printing. Native agenda tracing is included. PLN.Query uses 12 steps and default queues for one target. BP computes all marginals with rate 0.8, tolerance 1e-9 and at most 150 sweeps.
 
 | Graph | PLN ms | BP ms | PLN mean absolute error | BP mean absolute error |
