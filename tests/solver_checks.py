@@ -1,4 +1,5 @@
 import eval_ablation
+import eval_stv
 import eval_forecast
 import eval_metrics
 import eval_methods
@@ -27,6 +28,7 @@ import test_junction
 import test_planning
 import test_tree
 import test_elimination
+import test_stv
 
 
 def run(execute):
@@ -59,3 +61,5 @@ def run(execute):
     eval_metrics.run(execute)
     eval_forecast.run(execute)
     eval_ablation.run(execute)
+    eval_stv.run(execute)
+    test_stv.run(execute)
