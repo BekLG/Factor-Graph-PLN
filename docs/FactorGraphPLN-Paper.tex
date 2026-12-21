@@ -3,13 +3,13 @@
 \usepackage{graphicx,booktabs,xcolor,hyperref}
 \definecolor{marine}{HTML}{006D66}
 \hypersetup{colorlinks=true,linkcolor=marine,citecolor=marine,urlcolor=marine,
-pdftitle={Proof-preserving factor graph inference for Probabilistic Logic Networks},pdfauthor={Nahom Senay}}
+pdftitle={Proof-preserving factor graph inference for Probabilistic Logic Networks},pdfauthor={Nahom Senay and Yeabsera Derese}}
 \setlength{\columnsep}{.28in}
 \setlength{\parskip}{2pt}
 \setlength{\emergencystretch}{1.5em}
 \raggedbottom
 \pagestyle{myheadings}
-\markright{\small\sffamily\color{marine}N. Senay \quad / \quad Factor graph inference for PLN}
+\markright{\small\sffamily\color{marine}N. Senay and Y. Derese \quad / \quad Factor graph inference for PLN}
 \newcommand{\fig}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}
 \includegraphics[width=\linewidth]{plots/#1.pdf}\par
 \small\raggedright\refstepcounter{figure}\textbf{Figure \thefigure.} #2\end{minipage}\par\medskip}
@@ -18,13 +18,13 @@ pdftitle={Proof-preserving factor graph inference for Probabilistic Logic Networ
 \begin{document}
 \twocolumn[{\centering
 {\LARGE\bfseries Proof-preserving factor graph inference for\\[3pt] Probabilistic Logic Networks\par}
-\medskip{\large Nahom Senay\par}
+\medskip{\large Nahom Senay \quad and \quad Yeabsera Derese\par}
 iCog Labs and singularityNet\par\medskip
 \begin{minipage}{.96\textwidth}\small
 \textbf{Abstract.}
 A proof and a prediction can concern the same event while using different evidence.
 We implement a MeTTa interface that retains native Probabilistic Logic Networks (PLN) truth values alongside factor graph marginals and uncertainty about temporal rules.
-Across 14,400 synthetic solves, a hybrid solver had lower median latency than forward PLN on seven of eight comparable all-target designs. On a six-node chain the advantage disappeared for one target. Replay preserved all 11,340 returned proofs by strength, confidence and evidence stamp. On a strongly coupled ring, residual belief propagation converged yet incurred mean absolute error 0.291. On a 48-node chain, reusing messages cut mean update latency by 67\%. Forecast ablations left the benefit of sharing historical trials uncertain. These results support choosing inference by query scope and graph structure.
+In 14,400 synthetic solves, a hybrid solver had lower median latency than forward PLN on seven of eight comparable all-target designs. Replay preserved the strength, confidence and evidence stamp of all 11,340 returned proofs. Pooling reports and applying a Jeffreys prior reduced mean absolute marginal error by about 52\% for both elimination and belief propagation (BP) on simulated count data. Nominal 95\% intervals covered 94.1\% of true marginals. In a separate timing study, sorting incoming BP messages gave a median speedup of $5.13\times$ across 24 larger graphs. Timing controls exceeded the planned noise tolerance. These experiments isolate the effects of evidence modeling, solver choice and implementation.
 \end{minipage}\par\bigskip}]
 \thispagestyle{plain}
 \section{Introduction}
@@ -38,7 +38,7 @@ We ask when a graph reproduces native inference, how query scope changes the spe
 Markov logic assigns weights to formulas and defines a distribution through grounded features \cite{mln}. Our construction requires an explicit table for each selected relation. Confidence alone supplies neither a potential nor a sample size. Sum-product gives exact marginals on trees \cite{sum}. Clique propagation extends exact computation to graphs whose intermediate tables fit in memory \cite{jt}. We study how these methods complement proof search on PeTTa.
 
 \sub{Contribution}
-We connect these calculations through shared identifiers for observations. The interface distinguishes an unsupported proof from a state with low posterior probability. We test this distinction on a fork with an unreachable premise and measure how reusing computations affects a changing graph.
+We connect these calculations through shared identifiers for observations. The interface distinguishes an unsupported proof from a state with low posterior probability. We test this distinction on a fork with an unreachable premise. Separate experiments examine finite evidence, the cost of collecting messages and the value of reusing them after an update.
 \newpage
 \section{Proof semantics}
 For a fixed proof $d$, we store ordered premise references, rule, simple truth value (STV) $T_d=(s_d,c_d)$ and set $S_d$ of primitive evidence identifiers. Leaves refer to assertions in a context at a tick. Each internal node applies the native truth function after checking evidence eligibility.
@@ -167,9 +167,63 @@ Residual BP&13.11&22.05&0.2906\\\bottomrule
 \end{tabular*}\par}
 Exact inference cut MAE by 0.291 relative to synchronous BP (paired 95\% interval $[0.263,0.312]$).
 \newpage
+\section{Learning from finite evidence}
+The first experiments took factor entries as given. Here we ask how well a graph recovers the true marginals when each entry is estimated from a finite sample. We drew each source and link probability independently from $U(0.05,0.95)$ and enumerated the resulting product model. From $k$ successes in $n$ Bernoulli trials we formed $s=k/n$ and $c=n/(n+1)$. We used 1--5 trials, 50--200 trials, or mixed counts drawn from $\{1,2,5,10,20,50,200\}$.
+
+\sub{Combining reports of one relation}
+The baseline creates one factor per sentence. The merge first revises reports with disjoint stamps into one STV per term. For overlapping stamps it keeps the more confident report, breaking ties by input order. The experiment splits trials into distinct batches, so it tests pooling disjoint reports. The final mapping uses the posterior mean under a Jeffreys prior,
+\[
+ t=cs+(1-c)/2=\frac{k+1/2}{n+1}.
+\]
+Thus one success in one trial gives 0.75 instead of certainty. This identity depends on the count convention. It does not justify interpreting every proof confidence as a sample size.
+
+\tabhead{Mean marginal error on the same complete problems across all three mappings per solver.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Mapping & Elimination & BP\\\midrule
+One factor per report & 0.0711 & 0.0784\\
+Merge only & 0.0608 & 0.0661\\
+Merge and Jeffreys & 0.0340 & 0.0376\\\midrule
+Paired problems & 1,187 & 1,203\\
+\bottomrule
+\end{tabular*}\par}
+Across 1,323 problems we ran 10,584 pipelines. The primary set comprised the four initial shapes, longer chains, directed acyclic graphs, cyclic graphs and split reports. We analyzed 120 additional problems lacking a source sentence separately. On 16 primary problems the baseline had zero total mass under elimination. The revised mapping answered all. Assigning 0.5 to missing answers increased the estimated elimination gain from 0.0371 to 0.0398. BP reached its sweep limit nine times at baseline and never with the revised mapping. We retained the last estimates.
+
+Resampling paired problems 2,000 times gave 95\% intervals for the reduction in MAE of $[0.0325,0.0418]$ for elimination and $[0.0356,0.0461]$ for BP. Pooling helped most with split reports. Shrinkage helped most with few trials. Since the generator and estimator share a factor form, the results measure estimation error under a matched model.
+\newpage
+\sub{Uncertainty calibration}
+We propagated independent parameter variances by the first-order delta method. For a marginal $p$ with estimated variance $v$, we set $c_p=\max(0,1-v/[p(1-p)])$ and used a logit interval centered at $\log(p/(1-p))$ with half-width
+\[
+ 1.96\sqrt{(1-c_p)/(p(1-p))}.
+\]
+After inversion, nominal 95\% intervals covered 94.1\% of 9,018 variable estimates (problem-level bootstrap interval 93.4--94.8\%). Mean squared standardized error was 1.179 versus the calibrated target of one. Coverage fell to 91.4\% for short evidence histories on chains. Computing confidence required $1+2K$ exact solves per target for $K$ merged inputs including added priors.
+
+\section{Accelerating MeTTa BP}
+A separate experiment held the factor tables fixed and changed how each sweep computes incoming products. The original code scanned every message for each requested product. We sort messages by destination and edge position. For incoming messages $m_1,\ldots,m_d$, the product excluding edge $i$ is
+\[
+ \left(\prod_{j<i}m_j\right)\left(\prod_{j>i}m_j\right).
+\]
+Two passes supply all prefixes and suffixes without division, including at zero entries. Sorting back to edge order gives $O(E\log E)$ preparation time for $E$ incidences at bounded scope and cardinality. This bound excludes factor contraction.
+
+\tabhead{Chain timings in milliseconds. Speedup is the median of six paired ratios per graph.}
+{\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+Nodes & Scan & Sorted & Speedup\\\midrule
+24 & 129.42 & 35.38 & $3.64\times$\\
+48 & 581.27 & 89.99 & $6.28\times$\\
+96 & 2,077.88 & 206.73 & $9.95\times$\\
+192 & 9,050.44 & 539.37 & $15.97\times$\\
+\bottomrule
+\end{tabular*}\par}
+After warmup we alternated execution order within PeTTa on Linux with SWI-Prolog 11.0.0. Median speedup was $1.49\times$ on 12 original cases and $5.13\times$ across 24 larger binary pairwise graphs (range $2.19$--$15.97\times$). Across 702 samples including controls, statuses and sweep counts agreed within each comparison. Beliefs differed by at most $1.12\times10^{-16}$.
+
+Two of six comparisons of identical code fell outside the prespecified ratio range 0.95--1.05. The timing check failed. Exact speedups remain uncertain, especially on the larger graphs.
+\newpage
 \section{Scaling and ablations}
 \fig{chains}{Median time to return all beliefs on fresh chains. Each plotted solver achieved MAE below $10^{-8}$ at 48 nodes.}
-Exact tree time rose from 5.04 to 18.05\,ms between 24 and 48 nodes. Uniform sampling took 10.21\,ms at 48 nodes but its median effective sample size was 1.57 of 256 and MAE reached 0.3972. A fast answer can carry little information when most proposal weights concentrate. A 256-entry input cap excluded the 382-entry 96-node chain.
+Exact tree time rose from 5.04 to 18.05\,ms between 24 and 48 nodes. Uniform sampling took 10.21\,ms at 48 nodes but its median effective sample size was 1.57 of 256 and MAE reached 0.3972. A few samples dominated the estimate. In this separate scaling study a 256-entry input cap excluded the 382-entry 96-node chain.
 
 \sub{One change at a time}
 We randomized solver order within seed for 1,260 paired comparisons. We report mean differences with percentile intervals from 1,000 bootstrap resamples of paired seeds. Repeated queries and outcomes within a seed do not increase the number of independent replicates.
@@ -184,9 +238,9 @@ Each seed supplied 12 historical trials with reliability drawn from $\mathrm{Bet
 With persistent reliability, Brier loss rose from 0.141 to 0.205 over seven ticks of delay. At zero delay, enabling temporal dependence changed loss by $-0.0089$ with interval $[-0.0275,0.0046]$. Sharing changed it by $-0.0097$ with interval $[-0.0359,0.0142]$. Neither comparison resolves a benefit. With redrawn reliability and immediate frames, temporal dependence increased loss by 0.0097 $[0.0028,0.0168]$. These contrasts are exploratory and unadjusted for multiple testing.
 
 \section{Limitations and conclusion}
-Larger native workloads, independent real episodes and matched implementations remain necessary to assess generality.
+We measured evidence pooling and sorted message updates separately. Their joint effect on real observations remains unknown.
 
-For a proof request, retain the native derivation. For many marginals, use exact passes when tables fit. For repeated updates, test cached messages against a fresh reference. Residual convergence alone cannot certify accuracy.
+Retain the native proof, pool disjoint counts before compiling factors and prefer exact passes when tables fit. Faster message updates cannot correct an inaccurate fixed point.
 
 \begingroup\footnotesize\raggedright\setlength{\parskip}{0pt}
 \renewcommand{\refname}{References}
