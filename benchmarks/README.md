@@ -152,3 +152,24 @@ The command reads only development inputs. It uses unobserved ASIA and ALARM and
 - A separate pgmpy worker constructs a discrete Markov network and queries individual marginals with VariableElimination. It supplies no partition value. The development pilot limits repeated queries to networks with at most 100 variables that pass the local dense plan.
 - A separate libDAI executable reverses the input axes to match its first-coordinate-fastest convention and runs sum-product junction tree calibration. Its planning estimate is capped at 512 MiB. This pilot limit controls the planning estimate only. Each external process has a 30-minute timeout. A rejected plan or numerical failure leaves that source unavailable.
 - Both external adapters add evidence as unary indicator factors, preserve isolated variables with unit factors and handle positive scalar factors outside the graph. A failed normalization cannot by itself prove that evidence is impossible.
+
+### Reference selection and pilot coverage
+
+[Input coverage](reference-coverage.json) summarizes availability for a candidate independent of all four sources. For actual scoring use `evaluation.reference_policy.for_input(input_id, candidate)` with the solver's implementation family, for example `libdai:jtree` or `pgmpy:ve`. The part before the colon is the canonical family ID. Use the same family for wrappers and variants. Reselect with `select(answers, task, candidate)` on freshly computed answers for changed evidence. The BIF file IDs cover the unobserved networks only.
+
+The selector checks each quantity separately. Absolute discrepancies above 10⁻⁸ in any state probability or 10⁻⁶ in natural log Z quarantine that quantity. It removes the candidate's own family before selecting an answer. A verified exact result requires rational enumeration or agreement between at least two remaining exact implementations. A single other exact implementation is labeled separately. Approximate, unknown, impossible and quarantined outcomes supply no numerical value for exact scoring. Report impossible evidence separately.
+
+| Development input | Verified exact | Single exact | Unknown | Total |
+|---|---:|---:|---:|---:|
+| BIF, unobserved | 2 | 0 | 0 | 2 |
+| UAI MAR | 17 | 9 | 94 | 120 |
+| UAI PR | 17 | 9 | 94 | 120 |
+| Total | 36 | 18 | 188 | 242 |
+
+The 242 input records cover 122 distinct model and evidence pairs. Across 30 pairwise marginal comparisons the maximum absolute difference was 1.04 × 10⁻¹⁴. Across 21 log Z comparisons it was 1.61 × 10⁻¹¹. No comparison crossed its tolerance. libDAI supplied the nine additional UAI model answers beyond the dense tuning check. Its planning limit excluded 94 models. This pilot leaves those references unresolved. These figures measure reference availability and agreement. Solver accuracy and speed are evaluated separately.
+
+Run the integration cases with both external solvers installed using the following command. The standard suite skips an optional engine when its dependencies are absent.
+
+```sh
+PYTHONPATH=tests .venv/import-check/bin/python -B -c 'import test_oracles; test_oracles.run()'
+```

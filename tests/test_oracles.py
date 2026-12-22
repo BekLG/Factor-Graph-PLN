@@ -68,3 +68,39 @@ def run():
     from fgscale.importers import bif
     named = bif('variable A { type discrete [2] { y, n }; } probability (A) { table .3,.7; }', 'named')
     check.assertAlmostEqual(solve(named)[1]['A'][0], .3)
+    from evaluation.reference_policy import select, for_input
+    assert select([a,b], 'MAR', 'bp')['status'] == 'verified-exact'
+    assert select([a,b], 'MAR', 'a')['status'] == 'single-exact'
+    assert select([a,b], 'MAR', 'a')['source'] == 'b'
+    assert select([a,c], 'MAR', 'bp')['status'] == 'quarantined'
+    assert select([a,c], 'PR', 'bp')['status'] == 'single-exact'
+    for status in ('approximate','unknown'):
+        decision = select([dict(a,status=status)],'MAR','bp')
+        assert decision['status'] == status and 'value' not in decision
+    for candidate in ('libdai','libDAI:jtree',' LIBDAI '):
+        decision = select([dict(a,source='libdai')], 'PR', candidate)
+        assert decision['status']=='unknown' and 'value' not in decision
+    with check.assertRaises(ValueError):
+        select([a], 'PR', '')
+    assert select([a,a],'MAR','bp')['status'] == 'single-exact'
+    assert select([dict(a,ln_z=float('nan'))], 'PR', 'bp')['status']=='unknown'
+    assert select([dict(a,rows={'x':[.8,.9]})], 'MAR', 'bp')['status']=='unknown'
+    asia = for_input('asia.bif.gz','bp')
+    assert asia['source']=='enumeration' and asia['status']=='verified-exact'
+    check.assertAlmostEqual(asia['value']['dysp'][0],.4359706)
+    assert for_input('asia.bif.gz','enumeration')['source']!='enumeration'
+    assert for_input('nonexistent','bp')['status']=='unknown'
+    print('PASS reference provenance, quarantine and self-scoring policy')
+    from evaluation.catalog import ROOT
+    from evaluation.reference_policy import decisions
+    import json
+    folder = ROOT/'benchmarks'
+    inputs = json.loads((folder/'splits.json').read_text())['models']
+    expected = {r['id'] for r in inputs if r['split']=='development'
+                and r['status']=='include' and r['task'] in ('BIF','MAR','PR')}
+    for engine in ('enumeration','pgmpy','libdai','numpy-ve'):
+        mapped = dict(decisions(folder,engine+':variant'))
+        assert set(mapped)==expected
+        assert all(engine not in d.get('contributors',[]) and d.get('source')!=engine
+                   for d in mapped.values())
+    print('PASS candidate-specific exclusion on the full reference inventory')

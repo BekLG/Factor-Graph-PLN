@@ -77,3 +77,5 @@ def prepare(cache, output):
     write(output,'references.json',report)
     data = json.dumps(answers,sort_keys=True,allow_nan=False,separators=(',',':')).encode()
     (output/'reference-answers.json.gz').write_bytes(gzip.compress(data,mtime=0))
+    from .reference_policy import coverage
+    coverage(output)
