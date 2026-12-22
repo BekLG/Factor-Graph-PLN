@@ -80,3 +80,23 @@ python3.11 -m venv .venv/import-check
 For BIF we compare ordered state labels and reindex reference tensors by variable name. Structural zeros must agree exactly and the absolute tolerance is 10⁻⁶. For UAI we compare evidence assignments and require exact equality after aligning scope axes. We selected pyGMs because pyAgrum 3.5.1 returned a different assignment of weights for factor 10 (zero-based) of tuning MAR Pedigree_11. The file declares scope (9, 8, 10). For states (0, 0, 1) the file and pyGMs give zero, while the pyAgrum tensor indexed by name gives 0.5.
 
 For the development logic fixture we enumerate upstream switch assignments independently for each compiled query and compare against ProbLog with absolute tolerance 10⁻¹². These checks measure import fidelity. They include no held-out inference or solver accuracy measurements.
+
+## Bayesian network workloads
+
+Use the pinned environment above to regenerate the [BIF draws](bif.jsonl) and [network summary and ASIA controls](bif.json) after fetching the sources.
+
+```sh
+.venv/import-check/bin/python datasets.py bif --output /tmp/bif-run
+cmp benchmarks/bif.jsonl /tmp/bif-run/bif.jsonl
+cmp benchmarks/bif.json /tmp/bif-run/bif.json
+```
+
+Use `--split development` or `--split held-out` to generate only that group. The command appends the split to both filenames. The manifest contains 30 replicates per network. Each line stores the source ID, model hash, split, replicate, seeds, complete sampled states in BIF declaration order, a permutation of zero-based variable indices and nested observation counts. Keep the complete assignment inside the workload generator. Only the selected evidence and requested targets go to a solver.
+
+The [experimental protocol](../docs/EXPERIMENTAL_SETUP.md) defines the seed derivation. Here the track is `BIF`, the model ID is the filename including `.bif.gz`, and the purposes are `assignment` and `permutation`. NumPy 2.4.6 PCG64 supplies independent streams. Sampling follows a stable topological order with source order for simultaneously ready variables. Draws use the actual mass of the selected CPT row to accommodate rounding. Stored factor weights are unchanged.
+
+For each replicate, reveal the first floor of 0%, 10% and 30% of the permutation. ASIA collapses the first two counts to zero. The 240 draws give 690 evidence settings and **1,380 sequences** across the two target modes. There are 300 development and 1,080 held-out sequences. Sequences from the same replicate share a sampled assignment.
+
+- `evaluation.bif_requests.requests(model, record, count, mode)` takes a parsed model and one decoded line. Use `single` to reserve the last variable or `all` to request unobserved variables in declaration order.
+- Run the returned fresh, warm, add and retract steps in one process. The addition reveals the next unused variable. Retraction restores the original targets and evidence. Run `step.fresh()` separately for an uncached comparison with identical inputs. The workload generator does no timing or held-out scoring.
+- ASIA enumeration visits all 256 assignments. The joint mass is 1. All eight marginals agree with analytical values to 12 decimal places. Three separate controls cover a missing lung observation given smoking, conflicting smoking reports and lung cancer with the deterministic OR set to false. Missing values remain queryable. Conflicting reports fail before inference. The last case has zero mass. Both invalid cases have undefined posteriors and stay outside probability-error averages.

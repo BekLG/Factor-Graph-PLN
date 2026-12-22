@@ -6,6 +6,7 @@ import json
 from math import fsum
 
 from .bayes import joint, networks
+from .bif_cases import asia_cases
 from .splits import write
 
 
@@ -95,6 +96,7 @@ def prepare(cache, output, split):
         info = dict(split=row['split'], variables=len(model.variables))
         if model.source == 'asia.bif.gz':
             info['mass'], info['marginals'] = joint(model)
+            info["cases"] = asia_cases(model)
         summary['networks'][model.source] = info
     stem = 'bif' if split is None else 'bif-' + split
     write(output, stem + '.json', summary)

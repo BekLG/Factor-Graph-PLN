@@ -1,4 +1,5 @@
 """Offline BIF workload regressions, plus pinned inputs when cached."""
+import json
 from unittest import TestCase
 
 from evaluation.catalog import ROOT
@@ -49,7 +50,6 @@ def run():
         assert actual == held
     print('PASS held-out BIF roster and split isolation')
     from evaluation.bif_requests import requests, generate
-    import json
     path = ROOT / 'benchmarks/bif.jsonl'
     rows = [json.loads(line) for line in path.read_text().splitlines()]
     assert len(rows) == 240
@@ -94,3 +94,34 @@ def run():
                         assert retract.fresh().problem == base.problem
                     previous = obs
     print('PASS BIF seeded evidence, paired targets, additions and retractions')
+    from evaluation.bif_cases import observe, asia_cases
+    # Offline control with a known update and retraction, even without the BIF cache.
+    tiny_record = dict(id='tiny', states=[2,1], order=[1,0], counts=[0])
+    base, warm, add, retract = requests(tiny, tiny_record, 0, 'all')
+    answers = [observe(tiny, req.evidence) for req in (base, warm, add, retract)]
+    assert answers[0] == answers[1] == answers[3]
+    check.assertAlmostEqual(answers[0]['marginals']['0'][2], .3)
+    check.assertAlmostEqual(answers[2]['marginals']['0'][2], .75)
+    with check.assertRaises(ValueError):
+        requests(tiny, dict(tiny_record, order=[1,1]), 0, 'single')
+    missing = observe(tiny, [('1',None), ('0',2)])
+    assert missing['targets'] == ['1'] and missing['status'] == 'ok'
+    check.assertAlmostEqual(missing['mass'], .3)
+    assert observe(tiny, [('0',1), ('0',2)])['status'] == 'contradictory-evidence'
+    zero = observe(tiny, [('1',0), ('0',2)])
+    assert zero['status'] == 'impossible-evidence' and zero['mass'] == 0
+    assert zero['marginals'] is None
+    with check.assertRaises(ValueError):
+        observe(tiny, [('1',2)])
+    with check.assertRaises(ValueError):
+        observe(tiny, [('unknown',None)])
+    if (CACHE/'asia.bif.gz').exists():
+        asia = next(networks(CACHE, 'development'))[1]
+        cases = json.loads((ROOT/'benchmarks/bif.json').read_text())['networks'][asia.source]['cases']
+        assert json.loads(json.dumps(asia_cases(asia))) == cases
+        assert cases['missing']['marginals'] == observe(asia, [('smoke',0)])['marginals']
+        check.assertAlmostEqual(cases['missing']['marginals']['lung'][0], .1)
+        assert cases['contradiction']['status'] == 'contradictory-evidence'
+        assert cases['impossible']['status'] == 'impossible-evidence'
+        assert cases['impossible']['marginals'] is None
+    print('PASS missing, contradictory and impossible BIF evidence')
