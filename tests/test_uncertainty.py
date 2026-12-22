@@ -42,3 +42,23 @@ def run(execute):
         counts(sample+[dict(sample[0],observations=[1,1])])
     assert {r['truth']['shared'] for r in rows if r['design']=='correlated' and not r['fixed']}=={True,False}
     print('PASS independent, shared and correlated provenance')
+    from evaluation.second_order import reference, simulate
+    fixed_rows = {(r['design'],r['n']):r for r in rows if r['fixed']}
+    def ref(design,n=2):
+        return reference(counts(fixed_rows[design,n]['batches']), fixed_rows[design,n]['shared_prior'])
+    separate, shared, mixed = [ref(d) for d in ('independent','shared','correlated')]
+    check.assertAlmostEqual(separate['mean'],.25)
+    check.assertAlmostEqual(separate['variance'],(5/16)**2-1/16)
+    check.assertAlmostEqual(shared['mean'],7/24)
+    check.assertAlmostEqual(shared['variance'],33/256-(7/24)**2)
+    check.assertAlmostEqual(mixed['sharing'],.6)
+    check.assertAlmostEqual(mixed['mean'],.275)
+    assert ref('shared',100)['variance'] < shared['variance']
+    assert ref('independent',100)['mean'] == separate['mean']
+    assert ref('independent',100)['variance'] < separate['variance']
+    mc = simulate(fixed_rows['correlated',2])
+    assert mc == simulate(fixed_rows['correlated',2])
+    for key in ('mean','variance'):
+        assert 0 < mc[key+'_se'] and abs(mc[key]-mixed[key]) < 6*mc[key+'_se']
+    assert 0 < mc['interval'][0] < mc['mean'] < mc['interval'][1] < 1
+    print('PASS analytic posterior moments and independent sampling errors')
