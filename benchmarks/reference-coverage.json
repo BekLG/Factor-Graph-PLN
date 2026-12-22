@@ -1,0 +1,1180 @@
+{
+  "counts": {
+    "single-exact": 18,
+    "unknown": 188,
+    "verified-exact": 36
+  },
+  "inputs": {
+    "Tuning-MAR.zip/MAR/Alchemy_11.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/CSP_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/CSP_12.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve",
+        "pgmpy"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/CSP_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/DBN_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/DBN_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/DBN_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/DBN_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/DBN_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/DBN_16.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_12.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve",
+        "pgmpy"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Grids_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_16.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_17.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Grids_18.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_16.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_17.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_18.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_19.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_20.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_21.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_22.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_23.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_24.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_25.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_26.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_27.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_28.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_29.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_30.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_31.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_32.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_33.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_34.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_35.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_36.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_37.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_38.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_39.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_40.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_41.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_42.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_43.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_44.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_45.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_46.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_47.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_48.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_49.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_50.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_51.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_52.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_53.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_54.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_55.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_56.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_57.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_58.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_59.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_60.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_61.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_62.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_63.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_64.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_65.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_66.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_67.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_68.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_69.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_70.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_71.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_72.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_73.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_74.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/ObjectDetection_75.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Pedigree_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Pedigree_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Pedigree_13.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_13.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_15.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_16.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_17.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_18.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_19.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_20.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_21.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_22.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_23.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_24.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_25.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_26.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_27.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_28.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_29.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_30.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_31.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_32.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_33.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_34.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_35.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_36.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_37.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Promedus_38.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Segmentation_11.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Segmentation_12.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Segmentation_13.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Segmentation_14.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-MAR.zip/MAR/Segmentation_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-MAR.zip/MAR/Segmentation_16.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Alchemy_11.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/CSP_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/CSP_12.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/CSP_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/DBN_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/DBN_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/DBN_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/DBN_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/DBN_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/DBN_16.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_12.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Grids_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_16.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_17.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Grids_18.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_13.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_16.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_17.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_18.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_19.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_20.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_21.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_22.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_23.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_24.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_25.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_26.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_27.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_28.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_29.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_30.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_31.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_32.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_33.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_34.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_35.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_36.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_37.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_38.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_39.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_40.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_41.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_42.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_43.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_44.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_45.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_46.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_47.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_48.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_49.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_50.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_51.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_52.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_53.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_54.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_55.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_56.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_57.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_58.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_59.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_60.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_61.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_62.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_63.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_64.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_65.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_66.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_67.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_68.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_69.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_70.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_71.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_72.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_73.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_74.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/ObjectDetection_75.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Pedigree_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Pedigree_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Pedigree_13.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_11.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_12.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_13.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_14.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_15.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_16.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_17.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_18.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_19.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_20.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_21.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_22.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_23.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_24.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_25.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_26.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_27.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_28.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_29.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_30.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_31.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_32.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_33.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_34.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_35.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_36.uai": {
+      "contributors": [
+        "libdai",
+        "numpy-ve"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "Tuning-PR.zip/PR/Promedus_37.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Promedus_38.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Segmentation_11.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Segmentation_12.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Segmentation_13.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Segmentation_14.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "Tuning-PR.zip/PR/Segmentation_15.uai": {
+      "reason": "no independent usable reference",
+      "status": "unknown"
+    },
+    "Tuning-PR.zip/PR/Segmentation_16.uai": {
+      "contributors": [
+        "libdai"
+      ],
+      "source": "libdai",
+      "status": "single-exact"
+    },
+    "alarm.bif.gz": {
+      "contributors": [
+        "libdai",
+        "numpy-ve",
+        "pgmpy"
+      ],
+      "source": "libdai",
+      "status": "verified-exact"
+    },
+    "asia.bif.gz": {
+      "contributors": [
+        "enumeration",
+        "libdai",
+        "numpy-ve",
+        "pgmpy"
+      ],
+      "source": "enumeration",
+      "status": "verified-exact"
+    }
+  }
+}

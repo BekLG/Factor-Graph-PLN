@@ -1,0 +1,152 @@
+{
+  "aligned": {
+    "chronological": {
+      "development": {
+        "first": "2015-02-02 14:19:00",
+        "gaps": [
+          [
+            "2015-02-04 10:43:00",
+            "2015-02-04 17:51:00"
+          ],
+          [
+            "2015-02-10 09:33:00",
+            "2015-02-11 14:48:00"
+          ]
+        ],
+        "jitter_breaks": 0,
+        "last": "2015-02-11 23:59:00",
+        "negative": 8445,
+        "positive": 2915,
+        "rows": 11360,
+        "sequences": 3
+      },
+      "held-out": {
+        "first": "2015-02-15 00:00:00",
+        "gaps": [],
+        "jitter_breaks": 0,
+        "last": "2015-02-18 09:19:00",
+        "negative": 3783,
+        "positive": 1097,
+        "rows": 4880,
+        "sequences": 1
+      },
+      "validation": {
+        "first": "2015-02-12 00:00:00",
+        "gaps": [],
+        "jitter_breaks": 0,
+        "last": "2015-02-14 23:59:00",
+        "negative": 3582,
+        "positive": 738,
+        "rows": 4320,
+        "sequences": 1
+      }
+    },
+    "official": {
+      "datatest.txt": {
+        "first": "2015-02-02 14:19:00",
+        "gaps": [],
+        "jitter_breaks": 0,
+        "last": "2015-02-04 10:43:00",
+        "negative": 1693,
+        "positive": 972,
+        "rows": 2665,
+        "sequences": 1
+      },
+      "datatest2.txt": {
+        "first": "2015-02-11 14:48:00",
+        "gaps": [],
+        "jitter_breaks": 0,
+        "last": "2015-02-18 09:19:00",
+        "negative": 7703,
+        "positive": 2049,
+        "rows": 9752,
+        "sequences": 1
+      },
+      "datatraining.txt": {
+        "first": "2015-02-04 17:51:00",
+        "gaps": [],
+        "jitter_breaks": 0,
+        "last": "2015-02-10 09:33:00",
+        "negative": 6414,
+        "positive": 1729,
+        "rows": 8143,
+        "sequences": 1
+      }
+    }
+  },
+  "raw": {
+    "chronological": {
+      "development": {
+        "first": "2015-02-02 14:19:00",
+        "gaps": [
+          [
+            "2015-02-04 10:43:00",
+            "2015-02-04 17:51:00"
+          ],
+          [
+            "2015-02-10 09:33:00",
+            "2015-02-11 14:48:00"
+          ]
+        ],
+        "jitter_breaks": 2273,
+        "last": "2015-02-11 23:58:59",
+        "negative": 8445,
+        "positive": 2915,
+        "rows": 11360,
+        "sequences": 2276
+      },
+      "held-out": {
+        "first": "2015-02-15 00:00:00",
+        "gaps": [],
+        "jitter_breaks": 976,
+        "last": "2015-02-18 09:19:00",
+        "negative": 3783,
+        "positive": 1097,
+        "rows": 4880,
+        "sequences": 977
+      },
+      "validation": {
+        "first": "2015-02-12 00:00:00",
+        "gaps": [],
+        "jitter_breaks": 863,
+        "last": "2015-02-14 23:58:59",
+        "negative": 3582,
+        "positive": 738,
+        "rows": 4320,
+        "sequences": 864
+      }
+    },
+    "official": {
+      "datatest.txt": {
+        "first": "2015-02-02 14:19:00",
+        "gaps": [],
+        "jitter_breaks": 534,
+        "last": "2015-02-04 10:43:00",
+        "negative": 1693,
+        "positive": 972,
+        "rows": 2665,
+        "sequences": 535
+      },
+      "datatest2.txt": {
+        "first": "2015-02-11 14:48:00",
+        "gaps": [],
+        "jitter_breaks": 1951,
+        "last": "2015-02-18 09:19:00",
+        "negative": 7703,
+        "positive": 2049,
+        "rows": 9752,
+        "sequences": 1952
+      },
+      "datatraining.txt": {
+        "first": "2015-02-04 17:51:00",
+        "gaps": [],
+        "jitter_breaks": 1629,
+        "last": "2015-02-10 09:33:00",
+        "negative": 6414,
+        "positive": 1729,
+        "rows": 8143,
+        "sequences": 1630
+      }
+    }
+  }
+}

@@ -1,0 +1,5593 @@
+{
+  "interval_draws": 32768,
+  "numpy": "2.4.6",
+  "rows": {
+    "correlated-10-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2948007236135452,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.29767340720221613,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.1021904964041583,
+          0.5463053294132704
+        ],
+        "mean": 0.2962235133287764,
+        "variance": 0.013426976186699578
+      }
+    },
+    "correlated-10-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.005848336889914921,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0022160810529305076,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.295774881220222e-05,
+          0.04346250727257413
+        ],
+        "mean": 0.007470340527068918,
+        "variance": 0.00015213916128861574
+      }
+    },
+    "correlated-10-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0007899258096412685,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.376362531133692e-09,
+          0.013480497823430998
+        ],
+        "mean": 0.0017112512941859911,
+        "variance": 2.4104569369539253e-05
+      }
+    },
+    "correlated-10-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9445786881559026,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7555997313032228,
+          0.9999308279327259
+        ],
+        "mean": 0.9455000136404477,
+        "variance": 0.004566309136950769
+      }
+    },
+    "correlated-10-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.025990899005337957,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.009891160409279296,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          2.3338179633064428e-05,
+          0.11461462572182733
+        ],
+        "mean": 0.023226091775979917,
+        "variance": 0.001011264182326235
+      }
+    },
+    "correlated-10-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.28190838062030726,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.2783161535542189,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.07790870804771927,
+          0.5498565066192853
+        ],
+        "mean": 0.27907429838702497,
+        "variance": 0.015054779081671712
+      }
+    },
+    "correlated-10-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.3046313516640312,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.30106055259262743,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0871036608403317,
+          0.5837029597610024
+        ],
+        "mean": 0.30423951496469437,
+        "variance": 0.01696544566601201
+      }
+    },
+    "correlated-10-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.24904877986877885,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.2488490236412224,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08055548304712239,
+          0.48918829986390755
+        ],
+        "mean": 0.2547045990987769,
+        "variance": 0.011411855285335674
+      }
+    },
+    "correlated-10-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.021876922777887938,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.010810929894322774,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          2.452651317034085e-05,
+          0.09363836781886017
+        ],
+        "mean": 0.019943498229433736,
+        "variance": 0.0007074000535007078
+      }
+    },
+    "correlated-10-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.686978358462881,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.722290388645275,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.4143461337696495,
+          0.9085556040658337
+        ],
+        "mean": 0.6910856596623614,
+        "variance": 0.016791854751711743
+      }
+    },
+    "correlated-10-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08408084663447424,
+          0.4918654312800308
+        ],
+        "mean": 0.25845685974381694,
+        "variance": 0.011425186087037216
+      }
+    },
+    "correlated-10-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.13020359550095498,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.10004602584034386,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.010436307111926325,
+          0.3697072186293747
+        ],
+        "mean": 0.13018585794080037,
+        "variance": 0.009049090498583781
+      }
+    },
+    "correlated-10-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7578556188793555,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.8072413415806065,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.4809251114451743,
+          0.9498325437118161
+        ],
+        "mean": 0.7581327934334595,
+        "variance": 0.015162441713229478
+      }
+    },
+    "correlated-10-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9445786881559026,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7552301047544043,
+          0.9999172057598765
+        ],
+        "mean": 0.9455000136404477,
+        "variance": 0.004566309136950769
+      }
+    },
+    "correlated-10-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.046857365462216805,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.038475710197952165,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.003700818126314225,
+          0.1624719123583892
+        ],
+        "mean": 0.04959576647348668,
+        "variance": 0.0017477008290436742
+      }
+    },
+    "correlated-10-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0007899258096412685,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.2350174643851545e-09,
+          0.014198652214395953
+        ],
+        "mean": 0.0017112512941859911,
+        "variance": 2.4104569369539253e-05
+      }
+    },
+    "correlated-10-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2948007236135452,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.29767340720221613,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.10244970869153441,
+          0.5453911251619449
+        ],
+        "mean": 0.2962235133287764,
+        "variance": 0.013426976186699578
+      }
+    },
+    "correlated-10-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09968049779479542,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.07831615355421889,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.007191840641827441,
+          0.2858565397579945
+        ],
+        "mean": 0.09684641556151301,
+        "variance": 0.005501066454749786
+      }
+    },
+    "correlated-10-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.03929401259832097,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 4.602584034383511e-05,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.326739854684613e-05,
+          0.1853855129720066
+        ],
+        "mean": 0.03927627503816633,
+        "variance": 0.0027569230887219223
+      }
+    },
+    "correlated-10-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2171767603469393,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.2002784901970908,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.040819923737391545,
+          0.4864550768259318
+        ],
+        "mean": 0.2170712830867116,
+        "variance": 0.013595088904827678
+      }
+    },
+    "correlated-10-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6667019726759612,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.7108109298943227,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.37837246725983104,
+          0.8951402512680134
+        ],
+        "mean": 0.664768548127507,
+        "variance": 0.0182172381910507
+      }
+    },
+    "correlated-10-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.35299235163840503,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.36,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.14649783838976288,
+          0.6173083464040252
+        ],
+        "mean": 0.36114808428086437,
+        "variance": 0.01514023461844027
+      }
+    },
+    "correlated-10-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6667019726759612,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.7108109298943227,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.379728299940875,
+          0.8958247765468194
+        ],
+        "mean": 0.664768548127507,
+        "variance": 0.0182172381910507
+      }
+    },
+    "correlated-10-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.29907736159703757,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.3023103735554959,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.11209730956952689,
+          0.5538237024656997
+        ],
+        "mean": 0.30682527854659,
+        "variance": 0.013356219224028215
+      }
+    },
+    "correlated-10-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0007899258096412685,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          9.505611721675312e-10,
+          0.013954473692948341
+        ],
+        "mean": 0.0017112512941859911,
+        "variance": 2.4104569369539253e-05
+      }
+    },
+    "correlated-10-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2948007236135452,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.29767340720221613,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.10182112552626792,
+          0.5490092335848998
+        ],
+        "mean": 0.2962235133287764,
+        "variance": 0.013426976186699578
+      }
+    },
+    "correlated-10-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.15188462702226505,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.14274894185787482,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.027290093985839883,
+          0.35017545574098424
+        ],
+        "mean": 0.1481957097628739,
+        "variance": 0.00724038631163198
+      }
+    },
+    "correlated-10-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2050315167315206,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.20231037355549586,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.060012064400316,
+          0.43300571595307974
+        ],
+        "mean": 0.212779433681073,
+        "variance": 0.009451610938179032
+      }
+    },
+    "correlated-10-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9445786881559026,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7509769592819059,
+          0.999929046232307
+        ],
+        "mean": 0.9455000136404477,
+        "variance": 0.004566309136950769
+      }
+    },
+    "correlated-10-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.35157215638265193,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.35882448979591836,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.14201418673631722,
+          0.6142623849119573
+        ],
+        "mean": 0.35691094619666053,
+        "variance": 0.015189077876470202
+      }
+    },
+    "correlated-10-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08403460125971736,
+          0.4960259906987798
+        ],
+        "mean": 0.25845685974381694,
+        "variance": 0.011425186087037216
+      }
+    },
+    "correlated-100-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2305043659580325,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.23039890267475782,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.16910218075388114,
+          0.30049151861390233
+        ],
+        "mean": 0.23160139707532398,
+        "variance": 0.0011424336246560847
+      }
+    },
+    "correlated-100-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.616043167856172,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.62040059882165,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5214960900045731,
+          0.7048417776381114
+        ],
+        "mean": 0.6160428865480232,
+        "variance": 0.0021874986683204263
+      }
+    },
+    "correlated-100-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.055918946102255514,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.05518444622186434,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0322973286479237,
+          0.08805725214168435
+        ],
+        "mean": 0.05647132837149419,
+        "variance": 0.00020501014862545536
+      }
+    },
+    "correlated-100-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 7.124837457885363e-06,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          8.280326909498782e-12,
+          0.0001610289640497282
+        ],
+        "mean": 1.8917194863237093e-05,
+        "variance": 3.6481680418552873e-09
+      }
+    },
+    "correlated-100-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9455284586666163,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9506247058693027,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.8951445997189393,
+          0.9805702214195041
+        ],
+        "mean": 0.9456440816876929,
+        "variance": 0.0005001855166113435
+      }
+    },
+    "correlated-100-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.20181844917164984,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.20020000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.13233560586122445,
+          0.27953170637597147
+        ],
+        "mean": 0.20181844917164987,
+        "variance": 0.0014360623135574394
+      }
+    },
+    "correlated-100-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08849622586020979,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0858,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.04550737000516241,
+          0.14295169653188894
+        ],
+        "mean": 0.08849622586020975,
+        "variance": 0.0006212365829492843
+      }
+    },
+    "correlated-100-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0005154397151490729,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.00039758720740537334,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.028780237227637e-05,
+          0.002126226077646757
+        ],
+        "mean": 0.0005948317303922717,
+        "variance": 3.387432837244235e-07
+      }
+    },
+    "correlated-100-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.495427064385757,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.49702221432407656,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.407978318701463,
+          0.5843860519245843
+        ],
+        "mean": 0.49632220797088533,
+        "variance": 0.00203546560639132
+      }
+    },
+    "correlated-100-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 7.124837457885363e-06,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          8.60898178805838e-12,
+          0.00016126534361330576
+        ],
+        "mean": 1.8917194863237093e-05,
+        "variance": 3.6481680418552873e-09
+      }
+    },
+    "correlated-100-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8620597907142842,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.870008228545409,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7894710578216695,
+          0.922091215515505
+        ],
+        "mean": 0.8620560661262007,
+        "variance": 0.0011603395502099054
+      }
+    },
+    "correlated-100-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6059560637232899,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6083938310963614,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5166262129304019,
+          0.6933505588253768
+        ],
+        "mean": 0.6066610040787365,
+        "variance": 0.0020575552823222185
+      }
+    },
+    "correlated-100-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08477695952051786,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.08408022072791407,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0526521517404052,
+          0.1264390502804378
+        ],
+        "mean": 0.08553573553592578,
+        "variance": 0.00035251527453116714
+      }
+    },
+    "correlated-100-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.10951614276548324,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.1088988931208154,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.07133780458823266,
+          0.1581921966854889
+        ],
+        "mean": 0.11048764916610011,
+        "variance": 0.0004866514311221259
+      }
+    },
+    "correlated-100-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.05189630236988811,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.05083576228447869,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.02790325894353307,
+          0.0817576941216643
+        ],
+        "mean": 0.051111505075214864,
+        "variance": 0.00019095388013248425
+      }
+    },
+    "correlated-100-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0040927360062738985,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 3.0969525154825294e-39,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.197319705905944e-06,
+          0.0203407237628334
+        ],
+        "mean": 0.004092736006273917,
+        "variance": 3.311055473527727e-05
+      }
+    },
+    "correlated-100-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1767678815669528,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.17639452652783932,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.12541187400271883,
+          0.23940137173223575
+        ],
+        "mean": 0.17779254493798777,
+        "variance": 0.0008580965574596696
+      }
+    },
+    "correlated-100-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.014913844290961022,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.014392072235242965,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.006468111276448242,
+          0.028694195468213408
+        ],
+        "mean": 0.01532210869703177,
+        "variance": 3.388819630159178e-05
+      }
+    },
+    "correlated-100-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.04066171771554642,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.039998860588475606,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.022123729616480018,
+          0.06755021067349937
+        ],
+        "mean": 0.04136405922893981,
+        "variance": 0.0001342690308059013
+      }
+    },
+    "correlated-100-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.27523484924984537,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.27539645918890543,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.20608184523264755,
+          0.351581156535586
+        ],
+        "mean": 0.27553903010782266,
+        "variance": 0.0013635916455082386
+      }
+    },
+    "correlated-100-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.46024718092076833,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.46190219039897096,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.37474366952151544,
+          0.5481122294686269
+        ],
+        "mean": 0.4601006931389296,
+        "variance": 0.0019926343223553335
+      }
+    },
+    "correlated-100-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9946686466056448,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.9736137366295611,
+          0.9999940160106611
+        ],
+        "mean": 0.9946804389630504,
+        "variance": 5.3550649299243475e-05
+      }
+    },
+    "correlated-100-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7300665342918934,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.7357602107209614,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.642517426470709,
+          0.8090756345665298
+        ],
+        "mean": 0.7296479689100851,
+        "variance": 0.0018261999418173558
+      }
+    },
+    "correlated-100-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.3041613567297324,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.3038,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.22043268479818107,
+          0.3960121452331494
+        ],
+        "mean": 0.3041613567297324,
+        "variance": 0.0020246798494115365
+      }
+    },
+    "correlated-100-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08189748137789399,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.08122473927076523,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.050866834067799835,
+          0.1232475731595006
+        ],
+        "mean": 0.08280314285414753,
+        "variance": 0.0003375883810809991
+      }
+    },
+    "correlated-100-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.32427082236617,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.32475840972616565,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.25041855803553753,
+          0.40463544297785486
+        ],
+        "mean": 0.3247511975215597,
+        "variance": 0.0015757532826554794
+      }
+    },
+    "correlated-100-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6058964807371977,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6100000000000148,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5103543513537511,
+          0.6982810304954474
+        ],
+        "mean": 0.6058964807371904,
+        "variance": 0.0023296506776349195
+      }
+    },
+    "correlated-100-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.012523283155313437,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.010800001159662223,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.002945265362042405,
+          0.029263909984548794
+        ],
+        "mean": 0.012523282603603305,
+        "variance": 4.629159213692402e-05
+      }
+    },
+    "correlated-100-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.012582767772926409,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.012056071261120639,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.005018418527518664,
+          0.025045162738101402
+        ],
+        "mean": 0.012814949577375811,
+        "variance": 2.661560075061372e-05
+      }
+    },
+    "correlated-100-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4393441819429468,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.441,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.34476169558693354,
+          0.536164287385058
+        ],
+        "mean": 0.4393441819429468,
+        "variance": 0.002356898732187857
+      }
+    },
+    "correlated-100-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.18595381844304992,
+          0.3230127420634181
+        ],
+        "mean": 0.25111255522612846,
+        "variance": 0.001239857168153034
+      }
+    },
+    "correlated-2-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.015040939836240648,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.432043211708873e-08,
+          0.19518655916191988
+        ],
+        "mean": 0.025943396226415113,
+        "variance": 0.0032331901922392305
+      }
+    },
+    "correlated-2-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4566115702479339,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.543904958677686,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.052888566597111226,
+          0.9200408712570078
+        ],
+        "mean": 0.46590909090909094,
+        "variance": 0.05956224173553721
+      }
+    },
+    "correlated-2-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.015040939836240648,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.506349691243051e-08,
+          0.19154857449937662
+        ],
+        "mean": 0.025943396226415113,
+        "variance": 0.0032331901922392305
+      }
+    },
+    "correlated-2-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0001936636511544308,
+          0.46777685795093377
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00020312556007694705,
+          0.46445741060750206
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.16836734693877553,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.06632653061224492,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00024455550234267053,
+          0.6326647848835067
+        ],
+        "mean": 0.16071428571428575,
+        "variance": 0.03164859693877549
+      }
+    },
+    "correlated-2-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.015040939836240648,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.701002452109081e-08,
+          0.1923189453104411
+        ],
+        "mean": 0.025943396226415113,
+        "variance": 0.0032331901922392305
+      }
+    },
+    "correlated-2-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4566115702479339,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.543904958677686,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.05704679686940126,
+          0.9220800150002268
+        ],
+        "mean": 0.46590909090909094,
+        "variance": 0.05956224173553721
+      }
+    },
+    "correlated-2-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.014476253965575416,
+          0.7446746924085692
+        ],
+        "mean": 0.2750000000000001,
+        "variance": 0.04078125000000001
+      }
+    },
+    "correlated-2-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.015040939836240648,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.638152275025826e-08,
+          0.19898342231865812
+        ],
+        "mean": 0.025943396226415113,
+        "variance": 0.0032331901922392305
+      }
+    },
+    "correlated-2-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4566115702479339,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.543904958677686,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.056682850496677394,
+          0.9206072454990282
+        ],
+        "mean": 0.46590909090909094,
+        "variance": 0.05956224173553721
+      }
+    },
+    "correlated-2-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7697579209683162,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.24932385655479,
+          0.9994992780798573
+        ],
+        "mean": 0.7806603773584907,
+        "variance": 0.0454190214489142
+      }
+    },
+    "correlated-2-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00018502583868340125,
+          0.4739700469709979
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0001846481620401741,
+          0.4641699759840843
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.16836734693877553,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.06632653061224492,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0002179490300585508,
+          0.6405736289909879
+        ],
+        "mean": 0.16071428571428575,
+        "variance": 0.03164859693877549
+      }
+    },
+    "correlated-2-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.16836734693877553,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.06632653061224492,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00021124828196294714,
+          0.6328186429620665
+        ],
+        "mean": 0.16071428571428578,
+        "variance": 0.03164859693877549
+      }
+    },
+    "correlated-2-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.014213715229051455,
+          0.7530152378150065
+        ],
+        "mean": 0.2750000000000001,
+        "variance": 0.04078125000000001
+      }
+    },
+    "correlated-2-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7697579209683162,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.2556772532659267,
+          0.9994898374354709
+        ],
+        "mean": 0.7806603773584907,
+        "variance": 0.0454190214489142
+      }
+    },
+    "correlated-2-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0001951484630492607,
+          0.4643023341736542
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7697579209683162,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.25454196313664834,
+          0.9995130075743164
+        ],
+        "mean": 0.7806603773584907,
+        "variance": 0.0454190214489142
+      }
+    },
+    "correlated-2-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0001866708154231628,
+          0.46677594813472245
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.015040939836240648,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.439215153879813e-08,
+          0.19483043186046217
+        ],
+        "mean": 0.025943396226415113,
+        "variance": 0.0032331901922392305
+      }
+    },
+    "correlated-2-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7697579209683162,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.25454390824417705,
+          0.999535383364568
+        ],
+        "mean": 0.7806603773584907,
+        "variance": 0.0454190214489142
+      }
+    },
+    "correlated-2-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00017116925112779717,
+          0.47064245549091416
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09297520661157024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04390495867768595,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0002039246352310548,
+          0.45475094832017865
+        ],
+        "mean": 0.10227272727272732,
+        "variance": 0.016173811983471075
+      }
+    },
+    "correlated-2-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.16836734693877553,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.06632653061224492,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00021715275446346877,
+          0.637911467374681
+        ],
+        "mean": 0.16071428571428575,
+        "variance": 0.03164859693877549
+      }
+    },
+    "correlated-2-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7697579209683162,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.24832912324854498,
+          0.9995038375218404
+        ],
+        "mean": 0.7806603773584907,
+        "variance": 0.0454190214489142
+      }
+    },
+    "correlated-2-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.015040939836240648,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.1382742674826684e-08,
+          0.1938830306344469
+        ],
+        "mean": 0.025943396226415113,
+        "variance": 0.0032331901922392305
+      }
+    },
+    "correlated-2-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7697579209683162,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.2524297572670345,
+          0.9994455504591653
+        ],
+        "mean": 0.7806603773584907,
+        "variance": 0.0454190214489142
+      }
+    },
+    "correlated-2-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.013529496825808555,
+          0.745568771515545
+        ],
+        "mean": 0.2750000000000001,
+        "variance": 0.04078125000000001
+      }
+    },
+    "correlated-2-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.013537116226510534,
+          0.7490470751680999
+        ],
+        "mean": 0.2750000000000001,
+        "variance": 0.04078125000000001
+      }
+    },
+    "independent-10-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8243801652892562,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5715686231857368,
+          0.9760997184205631
+        ],
+        "mean": 0.8243801652892563,
+        "variance": 0.011674460846253678
+      }
+    },
+    "independent-10-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.04338842975206613,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.0123777625120025e-05,
+          0.20799763987691963
+        ],
+        "mean": 0.04338842975206606,
+        "variance": 0.0033150164776995865
+      }
+    },
+    "independent-10-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.018595041322314054,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.010000000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00050028803574394,
+          0.07750845764434487
+        ],
+        "mean": 0.018595041322314043,
+        "variance": 0.0004613008845024238
+      }
+    },
+    "independent-10-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7458677685950411,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.4780188006587156,
+          0.9382796671116428
+        ],
+        "mean": 0.7458677685950413,
+        "variance": 0.014736282101632407
+      }
+    },
+    "independent-10-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.43181818181818177,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.45,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.18381045676564162,
+          0.7033842907828919
+        ],
+        "mean": 0.4318181818181818,
+        "variance": 0.018196883608815422
+      }
+    },
+    "independent-10-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2458677685950413,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.24,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.06812699970147602,
+          0.49905681697873683
+        ],
+        "mean": 0.24586776859504136,
+        "variance": 0.012541034167748101
+      }
+    },
+    "independent-10-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.34917355371900816,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.36,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.1377778733838658,
+          0.6032535188033795
+        ],
+        "mean": 0.34917355371900827,
+        "variance": 0.014473748804726443
+      }
+    },
+    "independent-10-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.11776859504132231,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.09000000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.009223657308305478,
+          0.33452060244490306
+        ],
+        "mean": 0.11776859504132227,
+        "variance": 0.007598791493067403
+      }
+    },
+    "independent-10-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.03512396694214877,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          3.300849032020535e-05,
+          0.1704231258130966
+        ],
+        "mean": 0.035123966942148706,
+        "variance": 0.0022421161748969625
+      }
+    },
+    "independent-10-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4566115702479338,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.48,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.21044596162183207,
+          0.7160098283496501
+        ],
+        "mean": 0.45661157024793386,
+        "variance": 0.017433473777975092
+      }
+    },
+    "independent-10-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8243801652892562,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5661677954530058,
+          0.9759410924683151
+        ],
+        "mean": 0.8243801652892563,
+        "variance": 0.011674460846253676
+      }
+    },
+    "independent-10-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.5268595041322315,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5599999999999999,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.2664409472061719,
+          0.7827996429631965
+        ],
+        "mean": 0.5268595041322314,
+        "variance": 0.017862847340800955
+      }
+    },
+    "independent-10-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.04338842975206613,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.625931810427483e-05,
+          0.20559721476085446
+        ],
+        "mean": 0.04338842975206606,
+        "variance": 0.0033150164776995874
+      }
+    },
+    "independent-10-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9111570247933886,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6959473044286778,
+          0.9974559610897419
+        ],
+        "mean": 0.9111570247933883,
+        "variance": 0.006602018731644012
+      }
+    },
+    "independent-10-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4772727272727273,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.2076125247632754,
+          0.7496225663155792
+        ],
+        "mean": 0.4772727272727274,
+        "variance": 0.019961690771349867
+      }
+    },
+    "independent-10-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.00206611570247934,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          9.274219362081824e-08,
+          0.015634569585139868
+        ],
+        "mean": 0.0020661157024793333,
+        "variance": 2.801422375520765e-05
+      }
+    },
+    "independent-10-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7458677685950411,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.47782883840830204,
+          0.9368233366824177
+        ],
+        "mean": 0.7458677685950413,
+        "variance": 0.014736282101632407
+      }
+    },
+    "independent-10-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.3037190082644628,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.3,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08812822367500134,
+          0.5890415539500757
+        ],
+        "mean": 0.30371900826446285,
+        "variance": 0.016903782613892495
+      }
+    },
+    "independent-10-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.5640495867768595,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.28425943439820855,
+          0.8198448064264539
+        ],
+        "mean": 0.5640495867768595,
+        "variance": 0.019690264070077176
+      }
+    },
+    "independent-10-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.05578512396694216,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04000000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.003637148229267292,
+          0.17970589454774544
+        ],
+        "mean": 0.055785123966942116,
+        "variance": 0.0022147244894474387
+      }
+    },
+    "independent-10-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4566115702479338,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.48,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.2096859883424728,
+          0.7197695237618263
+        ],
+        "mean": 0.45661157024793386,
+        "variance": 0.017433473777975092
+      }
+    },
+    "independent-10-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.19628099173553717,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.18000000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.03745845499278579,
+          0.4451965200536821
+        ],
+        "mean": 0.1962809917355372,
+        "variance": 0.011566317049154198
+      }
+    },
+    "independent-10-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.13016528925619836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.1,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.010296579405697092,
+          0.36658737662431173
+        ],
+        "mean": 0.13016528925619833,
+        "variance": 0.009044859043098137
+      }
+    },
+    "independent-10-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.03099173553719009,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.020000000000000004,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0014548157855207588,
+          0.11329673271672913
+        ],
+        "mean": 0.03099173553719007,
+        "variance": 0.0009226907030485152
+      }
+    },
+    "independent-10-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.03099173553719009,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.020000000000000004,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0014636816252887107,
+          0.11232885243030884
+        ],
+        "mean": 0.03099173553719007,
+        "variance": 0.0009226907030485152
+      }
+    },
+    "independent-10-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.018595041322314054,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.010000000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0005035730463390598,
+          0.0785841058303543
+        ],
+        "mean": 0.018595041322314043,
+        "variance": 0.0004613008845024238
+      }
+    },
+    "independent-10-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.31611570247933884,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.32000000000000006,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.10880511807577033,
+          0.5750324901956587
+        ],
+        "mean": 0.3161157024793388,
+        "variance": 0.014772567191448675
+      }
+    },
+    "independent-10-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.13016528925619836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.1,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.01082208871662612,
+          0.3648753091838674
+        ],
+        "mean": 0.13016528925619833,
+        "variance": 0.009044859043098137
+      }
+    },
+    "independent-10-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.018595041322314057,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.6055225652104246e-05,
+          0.09847712146001611
+        ],
+        "mean": 0.01859504132231402,
+        "variance": 0.000719565347312337
+      }
+    },
+    "independent-10-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7458677685950411,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.47309054651490423,
+          0.9387573684641458
+        ],
+        "mean": 0.7458677685950413,
+        "variance": 0.014736282101632407
+      }
+    },
+    "independent-10-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08244158859125358,
+          0.4811335398032061
+        ],
+        "mean": 0.25,
+        "variance": 0.01085069444444444
+      }
+    },
+    "independent-100-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.004729928438388397,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.027279841409936e-06,
+          0.023367640679703892
+        ],
+        "mean": 0.00472992843838842,
+        "variance": 4.411682292257953e-05
+      }
+    },
+    "independent-100-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.03413880992059602,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.029699999999999997,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0084020498924112,
+          0.07628131611037896
+        ],
+        "mean": 0.0341388099205961,
+        "variance": 0.0003185167424216388
+      }
+    },
+    "independent-100-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.13716792471326342,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.13440000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.07944301421395525,
+          0.20875963291915595
+        ],
+        "mean": 0.13716792471326342,
+        "variance": 0.0011095112009944638
+      }
+    },
+    "independent-100-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.842343887854132,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.85,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7658004440169917,
+          0.9062835911979572
+        ],
+        "mean": 0.8423438878541321,
+        "variance": 0.0012957547358193146
+      }
+    },
+    "independent-100-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.001102833055582787,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.0801092105305274e-06,
+          0.005606733787884443
+        ],
+        "mean": 0.0011028330555827924,
+        "variance": 2.5202899329147047e-06
+      }
+    },
+    "independent-100-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4034653465346535,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.405,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.31756075008059204,
+          0.4921675357456747
+        ],
+        "mean": 0.40346534653465344,
+        "variance": 0.001981514903948511
+      }
+    },
+    "independent-100-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0029163807469855902,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0024,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00057823797099866,
+          0.007612592314888172
+        ],
+        "mean": 0.002916380746985591,
+        "variance": 3.4781217366927246e-06
+      }
+    },
+    "independent-100-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.003553573179100091,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          3.941586064017003e-06,
+          0.01764261417486413
+        ],
+        "mean": 0.003553573179100107,
+        "variance": 2.5028926868372626e-05
+      }
+    },
+    "independent-100-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.004288795216155279,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0036,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0008969175749076106,
+          0.010744229421677768
+        ],
+        "mean": 0.004288795216155289,
+        "variance": 6.648941224548151e-06
+      }
+    },
+    "independent-100-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41968924615233805,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.42160000000000003,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.33610667692059865,
+          0.5059637097856924
+        ],
+        "mean": 0.41968924615233805,
+        "variance": 0.001887999868792512
+      }
+    },
+    "independent-100-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.06330261739045193,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.062,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.03659363926455357,
+          0.09754552067999703
+        ],
+        "mean": 0.06330261739045194,
+        "variance": 0.00024428804151212284
+      }
+    },
+    "independent-100-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1466277815900402,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.144,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08613836052671577,
+          0.21983910762048234
+        ],
+        "mean": 0.14662778159004022,
+        "variance": 0.0011730583365887335
+      }
+    },
+    "independent-100-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.03242329183413391,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0292,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00988187017429807,
+          0.0675623359514407
+        ],
+        "mean": 0.03242329183413385,
+        "variance": 0.00022568553197464448
+      }
+    },
+    "independent-100-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.06506715027938438,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.06160000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.027696609537430035,
+          0.1158309949405898
+        ],
+        "mean": 0.06506715027938431,
+        "variance": 0.0005240355215174749
+      }
+    },
+    "independent-100-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6591265562199784,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6642,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5692401322012229,
+          0.7431158912605553
+        ],
+        "mean": 0.6591265562199784,
+        "variance": 0.0019764489525251378
+      }
+    },
+    "independent-100-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.36886089599058913,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.36979999999999996,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.28350040887814204,
+          0.4581933448048426
+        ],
+        "mean": 0.36886089599058913,
+        "variance": 0.0019897087826603386
+      }
+    },
+    "independent-100-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.02340456817959024,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.019,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.003839293773764052,
+          0.059481301375489404
+        ],
+        "mean": 0.02340456817959019,
+        "variance": 0.00021201981603323508
+      }
+    },
+    "independent-100-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8352367414959317,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.8428,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7580162678222079,
+          0.9003222395788709
+        ],
+        "mean": 0.8352367414959319,
+        "variance": 0.0013203661866840345
+      }
+    },
+    "independent-100-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.07683070287226743,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0752,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.044088305285697536,
+          0.11899082873480957
+        ],
+        "mean": 0.0768307028722674,
+        "variance": 0.00036483039554176293
+      }
+    },
+    "independent-100-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.12702186060190176,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.126,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08400056152022878,
+          0.17830615814267428
+        ],
+        "mean": 0.12702186060190174,
+        "variance": 0.0005764399798705037
+      }
+    },
+    "independent-100-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.5706058229585335,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5741999999999999,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.4742169862882841,
+          0.6641181413028246
+        ],
+        "mean": 0.5706058229585335,
+        "variance": 0.002367488638599312
+      }
+    },
+    "independent-100-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09967160082344867,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.09839999999999999,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.06268792677880144,
+          0.14487217526155838
+        ],
+        "mean": 0.09967160082344868,
+        "variance": 0.0004480304084003417
+      }
+    },
+    "independent-100-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0001715518086462113,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.1727730788581477e-07,
+          0.0009750551618485671
+        ],
+        "mean": 0.00017155180864621248,
+        "variance": 8.187089086427985e-08
+      }
+    },
+    "independent-100-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9705175963140869,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9801,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.9305775948548759,
+          0.9937665100499999
+        ],
+        "mean": 0.970517596314087,
+        "variance": 0.00027844339652989173
+      }
+    },
+    "independent-100-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.050852857562984015,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.049199999999999994,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.02642758315771295,
+          0.0838724163211543
+        ],
+        "mean": 0.05085285756298403,
+        "variance": 0.0002183724050493013
+      }
+    },
+    "independent-100-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009484364278011963,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0064,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0006787303897766318,
+          0.02993022095304229
+        ],
+        "mean": 0.009484364278011964,
+        "variance": 5.932255997480984e-05
+      }
+    },
+    "independent-100-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8226399372610528,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.83,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7447958889795793,
+          0.8904147076012476
+        ],
+        "mean": 0.8226399372610529,
+        "variance": 0.001423576097538484
+      }
+    },
+    "independent-100-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4753700617586511,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.4779,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.38639718333213247,
+          0.5637417559119765
+        ],
+        "mean": 0.47537006175865104,
+        "variance": 0.0020789388273351034
+      }
+    },
+    "independent-100-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.40366140574453485,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.405,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.31592616509054183,
+          0.4945657668601709
+        ],
+        "mean": 0.40366140574453485,
+        "variance": 0.0021361283062290935
+      }
+    },
+    "independent-100-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09726987550240172,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0949,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.05401962527344074,
+          0.15159105835850592
+        ],
+        "mean": 0.09726987550240168,
+        "variance": 0.0006381275492233802
+      }
+    },
+    "independent-100-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.1846409282091471,
+          0.321345347064287
+        ],
+        "mean": 0.25,
+        "variance": 0.0012314975009611673
+      }
+    },
+    "independent-2-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.027777777777777783,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.9532159038812793e-06,
+          0.1947221489231885
+        ],
+        "mean": 0.0277777777777778,
+        "variance": 0.0031346450617283942
+      }
+    },
+    "independent-2-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00018269049027813867,
+          0.5904291852914821
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.027777777777777783,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.820552796907303e-06,
+          0.2035066711504142
+        ],
+        "mean": 0.0277777777777778,
+        "variance": 0.0031346450617283942
+      }
+    },
+    "independent-2-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00014961702619097783,
+          0.5862172426181452
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          7.56100906304343e-05,
+          0.40813237779791783
+        ],
+        "mean": 0.08333333333333336,
+        "variance": 0.012586805555555544
+      }
+    },
+    "independent-2-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.04238745530940445,
+          0.8757472904237328
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00016522912351285562,
+          0.5795111834258196
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00015832030477692485,
+          0.5795058588099881
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0001725329114291421,
+          0.5855420133902856
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6944444444444443,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.19430804742705285,
+          0.9885299037755572
+        ],
+        "mean": 0.6944444444444444,
+        "variance": 0.04943094135802471
+      }
+    },
+    "independent-2-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0431382690658787,
+          0.875019864389266
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00016699578927222448,
+          0.5894100425469668
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.04368450846696887,
+          0.8724696765735372
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.01352236175759444,
+          0.6981018941365437
+        ],
+        "mean": 0.25,
+        "variance": 0.03515625
+      }
+    },
+    "independent-2-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          7.056441139128398e-05,
+          0.4126549522597109
+        ],
+        "mean": 0.08333333333333336,
+        "variance": 0.012586805555555544
+      }
+    },
+    "independent-2-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6944444444444443,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.20164325272859418,
+          0.9890321325598417
+        ],
+        "mean": 0.6944444444444444,
+        "variance": 0.04943094135802471
+      }
+    },
+    "independent-2-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.04393029017122072,
+          0.8740876790328861
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6944444444444443,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.20549446661424053,
+          0.9887571465453199
+        ],
+        "mean": 0.6944444444444444,
+        "variance": 0.04943094135802471
+      }
+    },
+    "independent-2-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.027777777777777783,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          2.031306208500379e-06,
+          0.2002033314707273
+        ],
+        "mean": 0.0277777777777778,
+        "variance": 0.0031346450617283942
+      }
+    },
+    "independent-2-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00016048956649790847,
+          0.5882095212413025
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.04361742297604641,
+          0.8754110555980733
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          7.430479912525148e-05,
+          0.41358657716409175
+        ],
+        "mean": 0.08333333333333337,
+        "variance": 0.012586805555555546
+      }
+    },
+    "independent-2-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.045477691389664746,
+          0.8807828589013075
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00016851039233604652,
+          0.5790447749645186
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          6.819654109007796e-05,
+          0.42165330179157434
+        ],
+        "mean": 0.08333333333333337,
+        "variance": 0.012586805555555546
+      }
+    },
+    "independent-2-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.41666666666666663,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.04372820455523885,
+          0.8745618255716757
+        ],
+        "mean": 0.41666666666666663,
+        "variance": 0.054253472222222224
+      }
+    },
+    "independent-2-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          7.410187082875503e-05,
+          0.4081748046508878
+        ],
+        "mean": 0.08333333333333336,
+        "variance": 0.012586805555555544
+      }
+    },
+    "independent-2-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          7.550151396503085e-05,
+          0.4087485702891488
+        ],
+        "mean": 0.08333333333333337,
+        "variance": 0.012586805555555546
+      }
+    },
+    "independent-2-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.1388888888888889,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0001640851784604056,
+          0.587789374428518
+        ],
+        "mean": 0.13888888888888895,
+        "variance": 0.026282793209876528
+      }
+    },
+    "independent-2-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.08333333333333334,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          8.403732106644067e-05,
+          0.41283674478533966
+        ],
+        "mean": 0.08333333333333336,
+        "variance": 0.012586805555555544
+      }
+    },
+    "independent-2-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.013094562203089759,
+          0.6890135050857235
+        ],
+        "mean": 0.25,
+        "variance": 0.03515625
+      }
+    },
+    "shared-10-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4767573696145125,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.48999999999999994,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.2333015782227034,
+          0.7458542509731604
+        ],
+        "mean": 0.48647186147186156,
+        "variance": 0.01781750118450783
+      }
+    },
+    "shared-10-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.06859410430839002,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.010420502394807695,
+          0.21503181927991655
+        ],
+        "mean": 0.07738095238095233,
+        "variance": 0.0029488471113082895
+      }
+    },
+    "shared-10-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8622448979591836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6267337296657954,
+          0.9892495932830883
+        ],
+        "mean": 0.8652597402597403,
+        "variance": 0.009603479260011594
+      }
+    },
+    "shared-10-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.3543083900226757,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.36,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.14788499601007474,
+          0.6268262906737831
+        ],
+        "mean": 0.3652597402597403,
+        "variance": 0.01530294283990995
+      }
+    },
+    "shared-10-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7760770975056689,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5100352989030054,
+          0.9574214999638496
+        ],
+        "mean": 0.7808441558441559,
+        "variance": 0.013755342125172019
+      }
+    },
+    "shared-10-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9529478458049886,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7774457149188583,
+          0.9999579883408164
+        ],
+        "mean": 0.9540043290043292,
+        "variance": 0.0036978216921575062
+      }
+    },
+    "shared-10-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0005668934240362824,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          6.613319019381374e-10,
+          0.013645384714653526
+        ],
+        "mean": 0.0016233766233766606,
+        "variance": 2.3097520538938365e-05
+      }
+    },
+    "shared-10-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.3543083900226757,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.36,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.14653585719815795,
+          0.6205492215512721
+        ],
+        "mean": 0.3652597402597403,
+        "variance": 0.01530294283990995
+      }
+    },
+    "shared-10-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9529478458049886,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7776966435326353,
+          0.9999390257951504
+        ],
+        "mean": 0.9540043290043292,
+        "variance": 0.0036978216921575062
+      }
+    },
+    "shared-10-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8622448979591836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6244478177062512,
+          0.9891980714118397
+        ],
+        "mean": 0.8652597402597403,
+        "variance": 0.009603479260011594
+      }
+    },
+    "shared-10-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9529478458049886,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7800222048535512,
+          0.9999538597782573
+        ],
+        "mean": 0.9540043290043292,
+        "variance": 0.0036978216921575062
+      }
+    },
+    "shared-10-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8622448979591836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6224302931225986,
+          0.9890218718347014
+        ],
+        "mean": 0.8652597402597403,
+        "variance": 0.009603479260011594
+      }
+    },
+    "shared-10-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.027777777777777783,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0225,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0019537628235073478,
+          0.12067325697940336
+        ],
+        "mean": 0.03409090909090905,
+        "variance": 0.0010456903521379789
+      }
+    },
+    "shared-10-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0005668934240362824,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.058962573456719e-10,
+          0.013884100639084022
+        ],
+        "mean": 0.0016233766233766606,
+        "variance": 2.3097520538938365e-05
+      }
+    },
+    "shared-10-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.06859410430839002,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.01050428899424005,
+          0.2136883001645373
+        ],
+        "mean": 0.07738095238095233,
+        "variance": 0.0029488471113082895
+      }
+    },
+    "shared-10-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.5447845804988661,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.28584880601483353,
+          0.8063286961052817
+        ],
+        "mean": 0.5535714285714286,
+        "variance": 0.01823032202011239
+      }
+    },
+    "shared-10-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09580498866213152,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.09,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.01901783450766388,
+          0.264302980190658
+        ],
+        "mean": 0.10551948051948053,
+        "variance": 0.004301686426457039
+      }
+    },
+    "shared-10-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8622448979591836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6208058475862581,
+          0.9892602086510505
+        ],
+        "mean": 0.8652597402597403,
+        "variance": 0.009603479260011594
+      }
+    },
+    "shared-10-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.005102040816326534,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0025000000000000005,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          2.8980038929149733e-05,
+          0.04388537114731696
+        ],
+        "mean": 0.00811688311688311,
+        "variance": 0.00016571205826922927
+      }
+    },
+    "shared-10-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08742092216736821,
+          0.495776008513661
+        ],
+        "mean": 0.26136363636363635,
+        "variance": 0.011589617768595056
+      }
+    },
+    "shared-10-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6173469387755102,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6400000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.34758821057265127,
+          0.8625394592899098
+        ],
+        "mean": 0.6250000000000001,
+        "variance": 0.017832880434782608
+      }
+    },
+    "shared-10-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2998866213151928,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.30250000000000005,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.11266868295368802,
+          0.5589362994517187
+        ],
+        "mean": 0.31114718614718606,
+        "variance": 0.013526308422818156
+      }
+    },
+    "shared-10-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08500810162493011,
+          0.4986782673851392
+        ],
+        "mean": 0.26136363636363635,
+        "variance": 0.011589617768595056
+      }
+    },
+    "shared-10-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0005668934240362824,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          4.980081798623147e-10,
+          0.01383025941238677
+        ],
+        "mean": 0.0016233766233766606,
+        "variance": 2.3097520538938365e-05
+      }
+    },
+    "shared-10-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8622448979591836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6233242614633727,
+          0.9886074981487781
+        ],
+        "mean": 0.8652597402597403,
+        "variance": 0.009603479260011594
+      }
+    },
+    "shared-10-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.045918367346938785,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.04000000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.004920253599077221,
+          0.16378084892775166
+        ],
+        "mean": 0.05357142857142866,
+        "variance": 0.0018612744010647756
+      }
+    },
+    "shared-10-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7760770975056689,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.51271714833365,
+          0.9578470872196377
+        ],
+        "mean": 0.7808441558441559,
+        "variance": 0.013755342125172019
+      }
+    },
+    "shared-10-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.014172335600907034,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.010000000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0004844688931441915,
+          0.08031556068960768
+        ],
+        "mean": 0.018939393939393964,
+        "variance": 0.0004904841398171439
+      }
+    },
+    "shared-10-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0005668934240362824,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          5.6546407578801e-10,
+          0.013686580838707049
+        ],
+        "mean": 0.0016233766233766606,
+        "variance": 2.3097520538938365e-05
+      }
+    },
+    "shared-10-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8622448979591836,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6246789020514004,
+          0.989053097002628
+        ],
+        "mean": 0.8652597402597403,
+        "variance": 0.009603479260011594
+      }
+    },
+    "shared-10-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08879388241091393,
+          0.5024209797502033
+        ],
+        "mean": 0.26136363636363635,
+        "variance": 0.011589617768595056
+      }
+    },
+    "shared-100-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7623635553575406,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.765625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6777525420735664,
+          0.8376426067338814
+        ],
+        "mean": 0.7629119255209104,
+        "variance": 0.0016587851909148506
+      }
+    },
+    "shared-100-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.2600492562065295,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.2601,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.19457336268097472,
+          0.33564959829933505
+        ],
+        "mean": 0.2612863898330131,
+        "variance": 0.001289384004294368
+      }
+    },
+    "shared-100-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.8888455731293777,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.893025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.8218313078146942,
+          0.9420145487833547
+        ],
+        "mean": 0.8891126052903798,
+        "variance": 0.0009407862040951994
+      }
+    },
+    "shared-100-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 5.5691690799732507e-05,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 2.5e-05,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          3.0513009197378507e-07,
+          0.0005310345206874411
+        ],
+        "mean": 9.235998226687991e-05,
+        "variance": 2.6596401779190297e-08
+      }
+    },
+    "shared-100-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9950310635875349,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.9755627093845007,
+          0.9999951402510653
+        ],
+        "mean": 0.9950433476183439,
+        "variance": 4.841353539095548e-05
+      }
+    },
+    "shared-100-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.05124254350139848,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.050625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.029422305215224227,
+          0.08228760912059555
+        ],
+        "mean": 0.05210950199497562,
+        "variance": 0.00018345195147643828
+      }
+    },
+    "shared-100-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.065648127521596,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.065025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.03936744833266861,
+          0.10171710203564263
+        ],
+        "mean": 0.06659154721442288,
+        "variance": 0.0002541658538473136
+      }
+    },
+    "shared-100-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6218224796415931,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6241000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5331289374354529,
+          0.7080778307293338
+        ],
+        "mean": 0.6226478991182701,
+        "variance": 0.002039636490674505
+      }
+    },
+    "shared-100-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.583209574020445,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.585225,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.49391476669980156,
+          0.6704182574617087
+        ],
+        "mean": 0.5841029998522239,
+        "variance": 0.0020716469915705994
+      }
+    },
+    "shared-100-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9950310635875349,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.9751424970077186,
+          0.9999955753294756
+        ],
+        "mean": 0.9950433476183439,
+        "variance": 4.841353539095548e-05
+      }
+    },
+    "shared-100-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.020104700378703495,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.019600000000000003,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.009484134310533356,
+          0.0372726601998146
+        ],
+        "mean": 0.02070710802423524,
+        "variance": 5.161638321015856e-05
+      }
+    },
+    "shared-100-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.16846736466919132,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.16809999999999997,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.11747696151312452,
+          0.22984266805333092
+        ],
+        "mean": 0.16966528742426487,
+        "variance": 0.0008135474179363155
+      }
+    },
+    "shared-100-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.06312343753867479,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.037595538932544775,
+          0.09805468564263044
+        ],
+        "mean": 0.06405472636815915,
+        "variance": 0.00024147461191916105
+      }
+    },
+    "shared-100-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.0017883220712358594,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0016,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.000359818646333805,
+          0.005450866707101908
+        ],
+        "mean": 0.00198881828481356,
+        "variance": 1.843640946460803e-06
+      }
+    },
+    "shared-100-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.011441548476522855,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.011024999999999998,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.004712667958295014,
+          0.023488694019124675
+        ],
+        "mean": 0.01191443771242796,
+        "variance": 2.369230345022403e-05
+      }
+    },
+    "shared-100-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.24014875869409172,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.24009999999999998,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.17812590632246655,
+          0.31226927173531144
+        ],
+        "mean": 0.2413858923205753,
+        "variance": 0.0011918759352119164
+      }
+    },
+    "shared-100-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7280079700997502,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.7310249999999999,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.641720535008498,
+          0.8076044012401274
+        ],
+        "mean": 0.7286279001034431,
+        "variance": 0.0017913316733354707
+      }
+    },
+    "shared-100-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7450867552783347,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.748225,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.6600157796579317,
+          0.8232833842655303
+        ],
+        "mean": 0.7456713954977586,
+        "variance": 0.0017287031415274701
+      }
+    },
+    "shared-100-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.9460223756837701,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.9506249999999999,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.8952330729692191,
+          0.9807550275200918
+        ],
+        "mean": 0.9461541303384068,
+        "variance": 0.0004938488273437346
+      }
+    },
+    "shared-100-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.000303210316576322,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.000225,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.8465894060091928e-05,
+          0.0015791678693655338
+        ],
+        "mean": 0.0003879119255209082,
+        "variance": 1.8439952729231966e-07
+      }
+    },
+    "shared-100-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.06312343753867479,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.03759040358367229,
+          0.09809187356727297
+        ],
+        "mean": 0.06405472636815915,
+        "variance": 0.00024147461191916105
+      }
+    },
+    "shared-100-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4747964159302988,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.4760999999999999,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.38902701623444774,
+          0.5635984678876194
+        ],
+        "mean": 0.4758571006354368,
+        "variance": 0.0020057855784183735
+      }
+    },
+    "shared-100-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.39608549293334333,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.39690000000000003,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.31534556129376634,
+          0.4821513230544101
+        ],
+        "mean": 0.3972402837298654,
+        "variance": 0.0018248129147417672
+      }
+    },
+    "shared-100-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.005204079106952797,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.004900000000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0016526066283225195,
+          0.012435699519391628
+        ],
+        "mean": 0.0055354416038618974,
+        "variance": 7.955398447547835e-06
+      }
+    },
+    "shared-100-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.6455842677161457,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.6480250000000001,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.5556156357411546,
+          0.7312556034518357
+        ],
+        "mean": 0.6463659425644058,
+        "variance": 0.0020047705947354123
+      }
+    },
+    "shared-100-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.7975112002178165,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.801025,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.7172110273614393,
+          0.8685598773447741
+        ],
+        "mean": 0.7979840894537213,
+        "variance": 0.001495938594543944
+      }
+    },
+    "shared-100-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.12302294497660946,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.12249999999999998,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08213578244259843,
+          0.17444141291164886
+        ],
+        "mean": 0.12415028816314468,
+        "variance": 0.0005619268523539614
+      }
+    },
+    "shared-100-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.000303210316576322,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.000225,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.7902270050927298e-05,
+          0.0015664022268371098
+        ],
+        "mean": 0.0003879119255209082,
+        "variance": 1.8439952729231966e-07
+      }
+    },
+    "shared-100-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.017381995495161007,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.016900000000000002,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.00796649756829657,
+          0.03314362547066874
+        ],
+        "mean": 0.017948623220531024,
+        "variance": 4.224142300623669e-05
+      }
+    },
+    "shared-100-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.5026175094675873,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5041,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.41468409374690746,
+          0.5927276431430712
+        ],
+        "mean": 0.5036389833013153,
+        "variance": 0.0020437977331672864
+      }
+    },
+    "shared-100-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.1854095751229169,
+          0.3232251853649671
+        ],
+        "mean": 0.25123762376237624,
+        "variance": 0.0012406421371607163
+      }
+    },
+    "shared-2-0": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.167227204370934e-08,
+          0.19253335183817863
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-1": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.1213715885119218e-08,
+          0.1928276527165976
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-10": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0008212177866218463,
+          0.515625677106023
+        ],
+        "mean": 0.12500000000000006,
+        "variance": 0.019531250000000003
+      }
+    },
+    "shared-2-11": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.015393426445520591,
+          0.770247620009262
+        ],
+        "mean": 0.29166666666666663,
+        "variance": 0.04383680555555554
+      }
+    },
+    "shared-2-12": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.31011315309548204,
+          0.9997489567494546
+        ],
+        "mean": 0.8250000000000001,
+        "variance": 0.03756696428571427
+      }
+    },
+    "shared-2-13": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0008411433259536081,
+          0.5038395146423117
+        ],
+        "mean": 0.12500000000000006,
+        "variance": 0.019531250000000003
+      }
+    },
+    "shared-2-14": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.015319011875626454,
+          0.765261278413562
+        ],
+        "mean": 0.29166666666666663,
+        "variance": 0.04383680555555554
+      }
+    },
+    "shared-2-15": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4900000000000001,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08449847521889206,
+          0.9438439149253415
+        ],
+        "mean": 0.525,
+        "variance": 0.059531250000000015
+      }
+    },
+    "shared-2-16": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4900000000000001,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.07847284790430195,
+          0.9433718738428221
+        ],
+        "mean": 0.525,
+        "variance": 0.059531250000000015
+      }
+    },
+    "shared-2-17": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.3040628208855531,
+          0.9997687034602181
+        ],
+        "mean": 0.8250000000000001,
+        "variance": 0.03756696428571427
+      }
+    },
+    "shared-2-18": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4900000000000001,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.08426622995130453,
+          0.9440526687213321
+        ],
+        "mean": 0.525,
+        "variance": 0.059531250000000015
+      }
+    },
+    "shared-2-19": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.015058901210600469,
+          0.7725422250827024
+        ],
+        "mean": 0.29166666666666663,
+        "variance": 0.04383680555555554
+      }
+    },
+    "shared-2-2": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.3143722878507067,
+          0.9997437349670777
+        ],
+        "mean": 0.8250000000000001,
+        "variance": 0.03756696428571427
+      }
+    },
+    "shared-2-20": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.3660017388945302e-08,
+          0.19768210144382645
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-21": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4900000000000001,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.07801459650329527,
+          0.9441974093981317
+        ],
+        "mean": 0.525,
+        "variance": 0.059531250000000015
+      }
+    },
+    "shared-2-22": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.3491543533451845e-08,
+          0.19661088353178152
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-23": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.014820496358768047,
+          0.7694054984362636
+        ],
+        "mean": 0.29166666666666663,
+        "variance": 0.04383680555555554
+      }
+    },
+    "shared-2-24": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.09,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0008087071781315497,
+          0.5111046800708012
+        ],
+        "mean": 0.12500000000000006,
+        "variance": 0.019531250000000003
+      }
+    },
+    "shared-2-25": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.4009266511712835e-08,
+          0.19603903579316723
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-26": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.1674700544492347e-08,
+          0.19763387529346074
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-27": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.5176347474965044e-08,
+          0.20326385809288303
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-28": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.31209828336448636,
+          0.9997626777963246
+        ],
+        "mean": 0.8250000000000001,
+        "variance": 0.03756696428571427
+      }
+    },
+    "shared-2-29": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.2570164800423242e-08,
+          0.1985319365048476
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-3": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.3815866200843474e-08,
+          0.20104825597306658
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-4": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.394049452624005e-08,
+          0.19969967595376284
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-5": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.31098573376047206,
+          0.9997740781533756
+        ],
+        "mean": 0.8250000000000001,
+        "variance": 0.03756696428571427
+      }
+    },
+    "shared-2-6": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.009999999999999995,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          1.2416075486574583e-08,
+          0.19864059569530718
+        ],
+        "mean": 0.025000000000000022,
+        "variance": 0.003281250000000002
+      }
+    },
+    "shared-2-7": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4900000000000001,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.07985211556703757,
+          0.9422980601346488
+        ],
+        "mean": 0.525,
+        "variance": 0.059531250000000015
+      }
+    },
+    "shared-2-8": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.81,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 1.0,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.3103883015273921,
+          0.9997636454078092
+        ],
+        "mean": 0.8250000000000001,
+        "variance": 0.03756696428571427
+      }
+    },
+    "shared-2-9": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.4900000000000001,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.5625,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.0805547874731943,
+          0.9459772688552133
+        ],
+        "mean": 0.525,
+        "variance": 0.059531250000000015
+      }
+    },
+    "shared-2-fixed": {
+      "jeffreys": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "plugin": {
+        "interval": null,
+        "mean": 0.25,
+        "variance": null
+      },
+      "propagated": {
+        "interval": [
+          0.014809061808817648,
+          0.7689822691011661
+        ],
+        "mean": 0.29166666666666663,
+        "variance": 0.04383680555555554
+      }
+    }
+  },
+  "scipy": "1.17.1",
+  "sha256": "bb4051bb459b0454fa5afec71d434c391c4a0d4fb7a90f028c58a5d42637817f",
+  "uncertainty": {
+    "jeffreys": false,
+    "plugin": false,
+    "propagated": true
+  }
+}

@@ -1,0 +1,3031 @@
+{
+  "counts": {
+    "off": {
+      "answered": 5,
+      "ineligible": 1,
+      "inference-failure": 1,
+      "retrieval-miss": 1,
+      "unsupported": 2
+    },
+    "on": {
+      "answered": 5,
+      "ineligible": 1,
+      "inference-failure": 1,
+      "retrieval-miss": 1,
+      "unsupported": 2
+    }
+  },
+  "differences": {
+    "chain": [],
+    "cycle": [],
+    "diamond": [],
+    "distinct": [],
+    "duplicate": [],
+    "exhausted": [],
+    "filtered": [],
+    "overlap": [],
+    "retract": [],
+    "unsupported": []
+  },
+  "extension_sha256": "0e232ab666bfbac6a095bf2626add26fa02d78afc7718656ad52d24e036cdf0f",
+  "matched": 5,
+  "off": {
+    "chain": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.35184,
+          0.046116
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        3
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              2.0
+            ],
+            [
+              3.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "statement": [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ]
+        }
+      ]
+    },
+    "cycle": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "C",
+              "A"
+            ],
+            [
+              "stv",
+              0.4,
+              0.7
+            ]
+          ],
+          [
+            6.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.1536992,
+              0.0045431269631999996
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0,
+            6.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.35184,
+          0.046116
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.7,
+          "context": "Lab",
+          "stamp": 6,
+          "strength": 0.4,
+          "terms": [
+            "C",
+            "A"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              2.0
+            ],
+            [
+              3.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "statement": [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ]
+        }
+      ]
+    },
+    "diamond": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "D"
+            ],
+            [
+              "stv",
+              0.65,
+              0.75
+            ]
+          ],
+          [
+            4.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "D",
+              "C"
+            ],
+            [
+              "stv",
+              0.9,
+              0.75
+            ]
+          ],
+          [
+            5.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "D",
+            [
+              "stv",
+              0.398,
+              0.14625
+            ]
+          ],
+          [
+            1.0,
+            4.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.37024,
+              0.0392900625
+            ]
+          ],
+          [
+            1.0,
+            4.0,
+            5.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.35184,
+          0.046116
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 4,
+          "strength": 0.65,
+          "terms": [
+            "A",
+            "D"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 5,
+          "strength": 0.9,
+          "terms": [
+            "D",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              2.0
+            ],
+            [
+              3.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "statement": [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ]
+        }
+      ]
+    },
+    "distinct": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.6666666666666666
+            ]
+          ],
+          [
+            1.0,
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.6666666666666666
+            ]
+          ],
+          [
+            1.0,
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.24
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            2.0,
+            7.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.488,
+          0.24
+        ],
+        [
+          1.0,
+          2.0,
+          7.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        7.0
+      ],
+      "goal": "B",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 7,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        7,
+        2
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              7.0
+            ]
+          ],
+          "rule": "Revision",
+          "stamp": [
+            1.0,
+            7.0
+          ],
+          "statement": [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.6666666666666666
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              7.0
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            7.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.24
+            ]
+          ]
+        }
+      ]
+    },
+    "duplicate": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.488,
+          0.18
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0
+      ],
+      "goal": "B",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        1,
+        2
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        }
+      ]
+    },
+    "exhausted": {
+      "agenda": [],
+      "answer": [],
+      "budgets": [
+        0,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        3
+      ],
+      "status": "inference-failure",
+      "steps": []
+    },
+    "filtered": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2
+      ],
+      "status": "retrieval-miss",
+      "steps": []
+    },
+    "overlap": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "B",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        1
+      ],
+      "status": "ineligible",
+      "steps": []
+    },
+    "retract": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        2,
+        3
+      ],
+      "status": "unsupported",
+      "steps": []
+    },
+    "unsupported": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "Z",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2
+      ],
+      "status": "unsupported",
+      "steps": []
+    }
+  },
+  "on": {
+    "chain": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.35184,
+          0.046116
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        3
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              2.0
+            ],
+            [
+              3.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "statement": [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ]
+        }
+      ]
+    },
+    "cycle": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "C",
+              "A"
+            ],
+            [
+              "stv",
+              0.4,
+              0.7
+            ]
+          ],
+          [
+            6.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.1536992,
+              0.0045431269631999996
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0,
+            6.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.35184,
+          0.046116
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.7,
+          "context": "Lab",
+          "stamp": 6,
+          "strength": 0.4,
+          "terms": [
+            "C",
+            "A"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              2.0
+            ],
+            [
+              3.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "statement": [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ]
+        }
+      ]
+    },
+    "diamond": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "D"
+            ],
+            [
+              "stv",
+              0.65,
+              0.75
+            ]
+          ],
+          [
+            4.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "D",
+              "C"
+            ],
+            [
+              "stv",
+              0.9,
+              0.75
+            ]
+          ],
+          [
+            5.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "D",
+            [
+              "stv",
+              0.398,
+              0.14625
+            ]
+          ],
+          [
+            1.0,
+            4.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            3.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "C",
+            [
+              "stv",
+              0.37024,
+              0.0392900625
+            ]
+          ],
+          [
+            1.0,
+            4.0,
+            5.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.35184,
+          0.046116
+        ],
+        [
+          1.0,
+          2.0,
+          3.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 4,
+          "strength": 0.65,
+          "terms": [
+            "A",
+            "D"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 5,
+          "strength": 0.9,
+          "terms": [
+            "D",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              2.0
+            ],
+            [
+              3.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "statement": [
+            "C",
+            [
+              "stv",
+              0.35184,
+              0.046116
+            ]
+          ]
+        }
+      ]
+    },
+    "distinct": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.6666666666666666
+            ]
+          ],
+          [
+            1.0,
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.6666666666666666
+            ]
+          ],
+          [
+            1.0,
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.24
+            ]
+          ],
+          [
+            1.0,
+            2.0,
+            7.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            2.0,
+            7.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.488,
+          0.24
+        ],
+        [
+          1.0,
+          2.0,
+          7.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0,
+        7.0
+      ],
+      "goal": "B",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 7,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        7,
+        2
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              7.0
+            ]
+          ],
+          "rule": "Revision",
+          "stamp": [
+            1.0,
+            7.0
+          ],
+          "statement": [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.6666666666666666
+            ]
+          ]
+        },
+        {
+          "parents": [
+            [
+              1.0,
+              7.0
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0,
+            7.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.24
+            ]
+          ]
+        }
+      ]
+    },
+    "duplicate": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      ],
+      "answer": [
+        [
+          "stv",
+          0.488,
+          0.18
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [
+        1.0,
+        2.0
+      ],
+      "goal": "B",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        1,
+        2
+      ],
+      "status": "answered",
+      "steps": [
+        {
+          "parents": [
+            [
+              1
+            ],
+            [
+              2.0
+            ]
+          ],
+          "rule": "MP",
+          "stamp": [
+            1.0,
+            2.0
+          ],
+          "statement": [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ]
+        }
+      ]
+    },
+    "exhausted": {
+      "agenda": [],
+      "answer": [],
+      "budgets": [
+        0,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2,
+        3
+      ],
+      "status": "inference-failure",
+      "steps": []
+    },
+    "filtered": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2
+      ],
+      "status": "retrieval-miss",
+      "steps": []
+    },
+    "overlap": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "B",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        1
+      ],
+      "status": "ineligible",
+      "steps": []
+    },
+    "retract": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "B",
+              "C"
+            ],
+            [
+              "stv",
+              0.7,
+              0.75
+            ]
+          ],
+          [
+            3.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "C",
+      "premises": [
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.7,
+          "terms": [
+            "B",
+            "C"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        2,
+        3
+      ],
+      "status": "unsupported",
+      "steps": []
+    },
+    "unsupported": {
+      "agenda": [
+        [
+          "Sentence",
+          [
+            [
+              "Implication",
+              "A",
+              "B"
+            ],
+            [
+              "stv",
+              0.8,
+              0.75
+            ]
+          ],
+          [
+            2.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "A",
+            [
+              "stv",
+              0.6,
+              0.5
+            ]
+          ],
+          [
+            1.0
+          ]
+        ],
+        [
+          "Sentence",
+          [
+            "B",
+            [
+              "stv",
+              0.488,
+              0.18
+            ]
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      ],
+      "answer": [],
+      "budgets": [
+        12,
+        10,
+        100
+      ],
+      "canonical_stamp": [],
+      "goal": "Z",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "A"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "A",
+            "B"
+          ],
+          "tick": 0
+        }
+      ],
+      "retrieved": [
+        1,
+        2
+      ],
+      "status": "unsupported",
+      "steps": []
+    }
+  },
+  "paired": 5,
+  "petta_sha256": "651e76467126baa59e9a9f4450579df9a3ac2f7fa3a36ba014c118b2904c0753",
+  "pln_sha256": "8aaed955dd1e840f04e7c3ac2d7ff8b9a831654b1fdcc513615d12bbd76c572e"
+}

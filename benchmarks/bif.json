@@ -1,0 +1,176 @@
+{
+  "generator": "PCG64",
+  "master_seed": 1977,
+  "networks": {
+    "alarm.bif.gz": {
+      "split": "development",
+      "variables": 37
+    },
+    "andes.bif.gz": {
+      "split": "held-out",
+      "variables": 223
+    },
+    "asia.bif.gz": {
+      "cases": {
+        "contradiction": {
+          "marginals": null,
+          "mass": null,
+          "reports": [
+            [
+              "smoke",
+              0
+            ],
+            [
+              "smoke",
+              1
+            ]
+          ],
+          "status": "contradictory-evidence",
+          "targets": [
+            "asia",
+            "tub",
+            "lung",
+            "bronc",
+            "either",
+            "xray",
+            "dysp"
+          ]
+        },
+        "impossible": {
+          "marginals": null,
+          "mass": 0.0,
+          "reports": [
+            [
+              "lung",
+              0
+            ],
+            [
+              "either",
+              1
+            ]
+          ],
+          "status": "impossible-evidence",
+          "targets": [
+            "asia",
+            "tub",
+            "smoke",
+            "bronc",
+            "xray",
+            "dysp"
+          ]
+        },
+        "missing": {
+          "marginals": {
+            "asia": [
+              0.01,
+              0.9900000000000001
+            ],
+            "bronc": [
+              0.6,
+              0.4
+            ],
+            "dysp": [
+              0.552808,
+              0.44719200000000003
+            ],
+            "either": [
+              0.10936,
+              0.89064
+            ],
+            "lung": [
+              0.10000000000000002,
+              0.9
+            ],
+            "tub": [
+              0.010400000000000001,
+              0.9896
+            ],
+            "xray": [
+              0.15170480000000003,
+              0.8482951999999999
+            ]
+          },
+          "mass": 0.5,
+          "reports": [
+            [
+              "smoke",
+              0
+            ],
+            [
+              "lung",
+              null
+            ]
+          ],
+          "status": "ok",
+          "targets": [
+            "asia",
+            "tub",
+            "lung",
+            "bronc",
+            "either",
+            "xray",
+            "dysp"
+          ]
+        }
+      },
+      "marginals": {
+        "asia": [
+          0.009999999999999998,
+          0.99
+        ],
+        "bronc": [
+          0.45,
+          0.5499999999999999
+        ],
+        "dysp": [
+          0.4359706,
+          0.5640293999999999
+        ],
+        "either": [
+          0.06482800000000001,
+          0.9351719999999999
+        ],
+        "lung": [
+          0.055,
+          0.9450000000000001
+        ],
+        "smoke": [
+          0.5,
+          0.49999999999999994
+        ],
+        "tub": [
+          0.010400000000000001,
+          0.9896
+        ],
+        "xray": [
+          0.11029004,
+          0.88970996
+        ]
+      },
+      "mass": 1.0,
+      "split": "development",
+      "variables": 8
+    },
+    "hailfinder.bif.gz": {
+      "split": "held-out",
+      "variables": 56
+    },
+    "insurance.bif.gz": {
+      "split": "held-out",
+      "variables": 27
+    },
+    "link.bif.gz": {
+      "split": "held-out",
+      "variables": 724
+    },
+    "munin.bif.gz": {
+      "split": "held-out",
+      "variables": 1041
+    },
+    "pigs.bif.gz": {
+      "split": "held-out",
+      "variables": 441
+    }
+  },
+  "numpy": "2.4.6"
+}

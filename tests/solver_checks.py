@@ -1,3 +1,16 @@
+import test_reproduction
+import test_readiness
+import test_occupancy
+import test_uncertainty
+import test_logic
+import test_oracles
+import test_uai_inventory
+import test_uai
+import test_bayes
+import test_imports
+import eval_structure
+import eval_splits
+import eval_catalog
 import eval_changes
 import eval_paths
 import eval_ranking
@@ -71,5 +84,18 @@ def run(execute):
     eval_ranking.run(execute)
     eval_paths.run(execute)
     eval_changes.run(execute)
+    eval_catalog.run(execute)
+    eval_splits.run(execute)
+    eval_structure.run(execute)
+    test_imports.run(execute)
+    test_bayes.run()
+    test_uai.run()
+    test_oracles.run()
+    test_logic.run(execute)
+    test_uncertainty.run(execute)
+    test_occupancy.run(execute)
+    test_readiness.run()
+    test_reproduction.run()
+    test_uai_inventory.run()
     eval_stv.run(execute)
     test_stv.run(execute)

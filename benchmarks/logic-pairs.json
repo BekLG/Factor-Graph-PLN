@@ -1,0 +1,1190 @@
+{
+  "controls": [
+    {
+      "evidence": [],
+      "graph": 0.488,
+      "native": [
+        [
+          "stv",
+          0.488,
+          0.18
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ],
+      "reference": 0.488,
+      "status": "matched",
+      "target": "Flood",
+      "task": "BIF"
+    },
+    {
+      "evidence": [
+        [
+          "Rain",
+          0
+        ]
+      ],
+      "graph": 0.02,
+      "native": [],
+      "reference": 0.02,
+      "status": "abstention",
+      "target": "Flood",
+      "task": "BIF"
+    },
+    {
+      "evidence": [
+        [
+          "Rain",
+          1
+        ]
+      ],
+      "graph": 0.8,
+      "native": [
+        [
+          "stv",
+          0.8,
+          0.6000000000000001
+        ],
+        [
+          2.0,
+          4.0
+        ]
+      ],
+      "reference": 0.8,
+      "status": "matched",
+      "target": "Flood",
+      "task": "BIF"
+    },
+    {
+      "evidence": [],
+      "graph": 0.6,
+      "native": [
+        [
+          "stv",
+          0.6,
+          0.5
+        ],
+        [
+          1.0
+        ]
+      ],
+      "reference": 0.6,
+      "status": "matched",
+      "target": "0",
+      "task": "MAR"
+    },
+    {
+      "evidence": [],
+      "graph": 0.6,
+      "native": [
+        [
+          "stv",
+          0.6,
+          0.5
+        ],
+        [
+          1.0
+        ]
+      ],
+      "reference": 0.6,
+      "status": "matched",
+      "target": "a",
+      "task": "ProbLog"
+    }
+  ],
+  "counts": {
+    "graph": {
+      "ok": 12
+    },
+    "vanilla": {
+      "abstention": 1,
+      "ok": 11
+    }
+  },
+  "derived_rings": {
+    "count": 150,
+    "reason": "no authored native confidence and evidence IDs",
+    "status": "unsupported"
+  },
+  "paired": [
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.512,
+              0.488
+            ]
+          ]
+        ],
+        "preparation_ms": 0.04925000000000068,
+        "query_ms": 0.25010108947753906,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.02408300000000807
+      },
+      "phase": "fresh",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 15207764005343727611,
+      "sequence": 0,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.488,
+            0.18
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "preparation_ms": 0.012375000000064418,
+        "query_ms": 0.3261566162109375,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.015333999999977976
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.512,
+              0.488
+            ]
+          ]
+        ],
+        "preparation_ms": 0.022458000000002976,
+        "query_ms": 0.06198883056640625,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.015082999999971314
+      },
+      "phase": "warm",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 15207764005343727611,
+      "sequence": 0,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.488,
+            0.18
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "preparation_ms": 0.003917000000019932,
+        "query_ms": 0.15091896057128906,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.008667000000017744
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [
+        [
+          "Rain",
+          0
+        ]
+      ],
+      "graph": {
+        "answer": [
+          "Exact",
+          -0.916290731874155,
+          -0.916290731874155,
+          [
+            "Belief",
+            "X1",
+            [
+              0.98,
+              0.02
+            ]
+          ]
+        ],
+        "preparation_ms": 0.02787500000001053,
+        "query_ms": 0.07009506225585938,
+        "status": "ok",
+        "strength": 0.02,
+        "translation_ms": 0.006375000000002906
+      },
+      "phase": "add",
+      "premises": [
+        {
+          "confidence": 1.0,
+          "context": "Lab",
+          "stamp": 3,
+          "strength": 0.0,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 15207764005343727611,
+      "sequence": 0,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [],
+        "preparation_ms": 0.003207999999976785,
+        "query_ms": 0.14495849609375,
+        "status": "abstention",
+        "strength": null,
+        "translation_ms": 0.006041999999983894
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.512,
+              0.488
+            ]
+          ]
+        ],
+        "preparation_ms": 0.11249999999995985,
+        "query_ms": 0.05602836608886719,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.007165999999947381
+      },
+      "phase": "retract",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 15207764005343727611,
+      "sequence": 0,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.488,
+            0.18
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "preparation_ms": 0.0028749999999577724,
+        "query_ms": 0.13685226440429688,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.005125000000050228
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.512,
+              0.488
+            ]
+          ]
+        ],
+        "preparation_ms": 0.019415999999994327,
+        "query_ms": 0.05793571472167969,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.0070840000000460535
+      },
+      "phase": "fresh",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 397557959858097185,
+      "sequence": 1,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.488,
+            0.18
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "preparation_ms": 0.003000000000086267,
+        "query_ms": 0.1480579376220703,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.005249999999956678
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.512,
+              0.488
+            ]
+          ]
+        ],
+        "preparation_ms": 0.01795800000004011,
+        "query_ms": 0.05698204040527344,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.005666999999931477
+      },
+      "phase": "warm",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 397557959858097185,
+      "sequence": 1,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.488,
+            0.18
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "preparation_ms": 0.0032920000000435934,
+        "query_ms": 0.141143798828125,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.005208000000034296
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [
+        [
+          "Rain",
+          1
+        ]
+      ],
+      "graph": {
+        "answer": [
+          "Exact",
+          -0.5108256237659907,
+          -0.5108256237659907,
+          [
+            "Belief",
+            "X1",
+            [
+              0.2,
+              0.8
+            ]
+          ]
+        ],
+        "preparation_ms": 0.025708999999984883,
+        "query_ms": 0.06604194641113281,
+        "status": "ok",
+        "strength": 0.8,
+        "translation_ms": 0.007124999999996717
+      },
+      "phase": "add",
+      "premises": [
+        {
+          "confidence": 1.0,
+          "context": "Lab",
+          "stamp": 4,
+          "strength": 1.0,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 397557959858097185,
+      "sequence": 1,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.8,
+            0.6000000000000001
+          ],
+          [
+            2.0,
+            4.0
+          ]
+        ],
+        "preparation_ms": 0.003207999999976785,
+        "query_ms": 0.15091896057128906,
+        "status": "ok",
+        "strength": 0.8,
+        "translation_ms": 0.006249999999985434
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.512,
+              0.488
+            ]
+          ]
+        ],
+        "preparation_ms": 0.019124999999897696,
+        "query_ms": 0.05507469177246094,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.005416000000035837
+      },
+      "phase": "retract",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        },
+        {
+          "confidence": 0.75,
+          "context": "Lab",
+          "stamp": 2,
+          "strength": 0.8,
+          "terms": [
+            "X0",
+            "X1"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 397557959858097185,
+      "sequence": 1,
+      "source": "authored-rain",
+      "target": "Flood",
+      "task": "BIF",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.488,
+            0.18
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "preparation_ms": 0.0027920000000847267,
+        "query_ms": 0.14209747314453125,
+        "status": "ok",
+        "strength": 0.488,
+        "translation_ms": 0.004707999999964407
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          1.6094379124341003,
+          1.6094379124341003,
+          [
+            "Belief",
+            "X0",
+            [
+              0.4,
+              0.6
+            ]
+          ]
+        ],
+        "preparation_ms": 0.010459000000073715,
+        "query_ms": 0.017881393432617188,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.006500000000020378
+      },
+      "phase": "fresh",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 12849426909979336503,
+      "sequence": 2,
+      "source": "authored-unary",
+      "target": "0",
+      "task": "MAR",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.6,
+            0.5
+          ],
+          [
+            1.0
+          ]
+        ],
+        "preparation_ms": 0.001958000000024107,
+        "query_ms": 0.05793571472167969,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.005542000000025027
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          1.6094379124341003,
+          1.6094379124341003,
+          [
+            "Belief",
+            "X0",
+            [
+              0.4,
+              0.6
+            ]
+          ]
+        ],
+        "preparation_ms": 0.008042000000041405,
+        "query_ms": 0.02002716064453125,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.0037079999999356517
+      },
+      "phase": "warm",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 12849426909979336503,
+      "sequence": 2,
+      "source": "authored-unary",
+      "target": "0",
+      "task": "MAR",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.6,
+            0.5
+          ],
+          [
+            1.0
+          ]
+        ],
+        "preparation_ms": 0.0016250000000050946,
+        "query_ms": 0.04887580871582031,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.0035419999999675156
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.4,
+              0.6
+            ]
+          ]
+        ],
+        "preparation_ms": 0.01958400000001692,
+        "query_ms": 0.05793571472167969,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.005582999999975691
+      },
+      "phase": "fresh",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 1429085133079005214,
+      "sequence": 3,
+      "source": "authored-fact",
+      "target": "a",
+      "task": "ProbLog",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.6,
+            0.5
+          ],
+          [
+            1.0
+          ]
+        ],
+        "preparation_ms": 0.001958999999995825,
+        "query_ms": 0.04410743713378906,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.005000000000032756
+      }
+    },
+    {
+      "budget_ms": 100,
+      "evidence": [],
+      "graph": {
+        "answer": [
+          "Exact",
+          0.0,
+          0.0,
+          [
+            "Belief",
+            "X1",
+            [
+              0.4,
+              0.6
+            ]
+          ]
+        ],
+        "preparation_ms": 0.019207999999992786,
+        "query_ms": 0.05602836608886719,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.004541999999996271
+      },
+      "phase": "warm",
+      "premises": [
+        {
+          "confidence": 0.5,
+          "context": "Lab",
+          "stamp": 1,
+          "strength": 0.6,
+          "terms": [
+            "X0"
+          ],
+          "tick": 0
+        }
+      ],
+      "seed": 1429085133079005214,
+      "sequence": 3,
+      "source": "authored-fact",
+      "target": "a",
+      "task": "ProbLog",
+      "vanilla": {
+        "answer": [
+          [
+            "stv",
+            0.6,
+            0.5
+          ],
+          [
+            1.0
+          ]
+        ],
+        "preparation_ms": 0.0016250000000050946,
+        "query_ms": 0.04482269287109375,
+        "status": "ok",
+        "strength": 0.6,
+        "translation_ms": 0.0034160000000893476
+      }
+    }
+  ],
+  "public": {
+    "BIF": {
+      "count": 2,
+      "inputs": [
+        "asia.bif.gz",
+        "alarm.bif.gz"
+      ],
+      "reason": "no authored native confidence and evidence IDs",
+      "status": "unsupported"
+    },
+    "MAR": {
+      "count": 120,
+      "inputs": [
+        "Tuning-MAR.zip/MAR/Alchemy_11.uai",
+        "Tuning-MAR.zip/MAR/CSP_11.uai",
+        "Tuning-MAR.zip/MAR/CSP_12.uai",
+        "Tuning-MAR.zip/MAR/CSP_13.uai",
+        "Tuning-MAR.zip/MAR/DBN_11.uai",
+        "Tuning-MAR.zip/MAR/DBN_12.uai",
+        "Tuning-MAR.zip/MAR/DBN_13.uai",
+        "Tuning-MAR.zip/MAR/DBN_14.uai",
+        "Tuning-MAR.zip/MAR/DBN_15.uai",
+        "Tuning-MAR.zip/MAR/DBN_16.uai",
+        "Tuning-MAR.zip/MAR/Grids_11.uai",
+        "Tuning-MAR.zip/MAR/Grids_12.uai",
+        "Tuning-MAR.zip/MAR/Grids_13.uai",
+        "Tuning-MAR.zip/MAR/Grids_14.uai",
+        "Tuning-MAR.zip/MAR/Grids_15.uai",
+        "Tuning-MAR.zip/MAR/Grids_16.uai",
+        "Tuning-MAR.zip/MAR/Grids_17.uai",
+        "Tuning-MAR.zip/MAR/Grids_18.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_11.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_12.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_13.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_14.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_15.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_16.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_17.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_18.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_19.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_20.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_21.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_22.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_23.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_24.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_25.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_26.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_27.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_28.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_29.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_30.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_31.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_32.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_33.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_34.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_35.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_36.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_37.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_38.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_39.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_40.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_41.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_42.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_43.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_44.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_45.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_46.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_47.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_48.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_49.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_50.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_51.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_52.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_53.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_54.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_55.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_56.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_57.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_58.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_59.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_60.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_61.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_62.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_63.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_64.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_65.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_66.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_67.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_68.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_69.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_70.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_71.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_72.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_73.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_74.uai",
+        "Tuning-MAR.zip/MAR/ObjectDetection_75.uai",
+        "Tuning-MAR.zip/MAR/Pedigree_11.uai",
+        "Tuning-MAR.zip/MAR/Pedigree_12.uai",
+        "Tuning-MAR.zip/MAR/Pedigree_13.uai",
+        "Tuning-MAR.zip/MAR/Promedus_11.uai",
+        "Tuning-MAR.zip/MAR/Promedus_12.uai",
+        "Tuning-MAR.zip/MAR/Promedus_13.uai",
+        "Tuning-MAR.zip/MAR/Promedus_14.uai",
+        "Tuning-MAR.zip/MAR/Promedus_15.uai",
+        "Tuning-MAR.zip/MAR/Promedus_16.uai",
+        "Tuning-MAR.zip/MAR/Promedus_17.uai",
+        "Tuning-MAR.zip/MAR/Promedus_18.uai",
+        "Tuning-MAR.zip/MAR/Promedus_19.uai",
+        "Tuning-MAR.zip/MAR/Promedus_20.uai",
+        "Tuning-MAR.zip/MAR/Promedus_21.uai",
+        "Tuning-MAR.zip/MAR/Promedus_22.uai",
+        "Tuning-MAR.zip/MAR/Promedus_23.uai",
+        "Tuning-MAR.zip/MAR/Promedus_24.uai",
+        "Tuning-MAR.zip/MAR/Promedus_25.uai",
+        "Tuning-MAR.zip/MAR/Promedus_26.uai",
+        "Tuning-MAR.zip/MAR/Promedus_27.uai",
+        "Tuning-MAR.zip/MAR/Promedus_28.uai",
+        "Tuning-MAR.zip/MAR/Promedus_29.uai",
+        "Tuning-MAR.zip/MAR/Promedus_30.uai",
+        "Tuning-MAR.zip/MAR/Promedus_31.uai",
+        "Tuning-MAR.zip/MAR/Promedus_32.uai",
+        "Tuning-MAR.zip/MAR/Promedus_33.uai",
+        "Tuning-MAR.zip/MAR/Promedus_34.uai",
+        "Tuning-MAR.zip/MAR/Promedus_35.uai",
+        "Tuning-MAR.zip/MAR/Promedus_36.uai",
+        "Tuning-MAR.zip/MAR/Promedus_37.uai",
+        "Tuning-MAR.zip/MAR/Promedus_38.uai",
+        "Tuning-MAR.zip/MAR/Segmentation_11.uai",
+        "Tuning-MAR.zip/MAR/Segmentation_12.uai",
+        "Tuning-MAR.zip/MAR/Segmentation_13.uai",
+        "Tuning-MAR.zip/MAR/Segmentation_14.uai",
+        "Tuning-MAR.zip/MAR/Segmentation_15.uai",
+        "Tuning-MAR.zip/MAR/Segmentation_16.uai"
+      ],
+      "reason": "no authored native confidence and evidence IDs",
+      "status": "unsupported"
+    },
+    "PR": {
+      "count": 120,
+      "inputs": [
+        "Tuning-PR.zip/PR/Alchemy_11.uai",
+        "Tuning-PR.zip/PR/CSP_11.uai",
+        "Tuning-PR.zip/PR/CSP_12.uai",
+        "Tuning-PR.zip/PR/CSP_13.uai",
+        "Tuning-PR.zip/PR/DBN_11.uai",
+        "Tuning-PR.zip/PR/DBN_12.uai",
+        "Tuning-PR.zip/PR/DBN_13.uai",
+        "Tuning-PR.zip/PR/DBN_14.uai",
+        "Tuning-PR.zip/PR/DBN_15.uai",
+        "Tuning-PR.zip/PR/DBN_16.uai",
+        "Tuning-PR.zip/PR/Grids_11.uai",
+        "Tuning-PR.zip/PR/Grids_12.uai",
+        "Tuning-PR.zip/PR/Grids_13.uai",
+        "Tuning-PR.zip/PR/Grids_14.uai",
+        "Tuning-PR.zip/PR/Grids_15.uai",
+        "Tuning-PR.zip/PR/Grids_16.uai",
+        "Tuning-PR.zip/PR/Grids_17.uai",
+        "Tuning-PR.zip/PR/Grids_18.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_11.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_12.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_13.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_14.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_15.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_16.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_17.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_18.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_19.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_20.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_21.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_22.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_23.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_24.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_25.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_26.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_27.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_28.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_29.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_30.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_31.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_32.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_33.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_34.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_35.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_36.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_37.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_38.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_39.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_40.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_41.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_42.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_43.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_44.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_45.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_46.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_47.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_48.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_49.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_50.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_51.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_52.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_53.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_54.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_55.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_56.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_57.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_58.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_59.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_60.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_61.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_62.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_63.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_64.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_65.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_66.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_67.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_68.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_69.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_70.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_71.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_72.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_73.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_74.uai",
+        "Tuning-PR.zip/PR/ObjectDetection_75.uai",
+        "Tuning-PR.zip/PR/Pedigree_11.uai",
+        "Tuning-PR.zip/PR/Pedigree_12.uai",
+        "Tuning-PR.zip/PR/Pedigree_13.uai",
+        "Tuning-PR.zip/PR/Promedus_11.uai",
+        "Tuning-PR.zip/PR/Promedus_12.uai",
+        "Tuning-PR.zip/PR/Promedus_13.uai",
+        "Tuning-PR.zip/PR/Promedus_14.uai",
+        "Tuning-PR.zip/PR/Promedus_15.uai",
+        "Tuning-PR.zip/PR/Promedus_16.uai",
+        "Tuning-PR.zip/PR/Promedus_17.uai",
+        "Tuning-PR.zip/PR/Promedus_18.uai",
+        "Tuning-PR.zip/PR/Promedus_19.uai",
+        "Tuning-PR.zip/PR/Promedus_20.uai",
+        "Tuning-PR.zip/PR/Promedus_21.uai",
+        "Tuning-PR.zip/PR/Promedus_22.uai",
+        "Tuning-PR.zip/PR/Promedus_23.uai",
+        "Tuning-PR.zip/PR/Promedus_24.uai",
+        "Tuning-PR.zip/PR/Promedus_25.uai",
+        "Tuning-PR.zip/PR/Promedus_26.uai",
+        "Tuning-PR.zip/PR/Promedus_27.uai",
+        "Tuning-PR.zip/PR/Promedus_28.uai",
+        "Tuning-PR.zip/PR/Promedus_29.uai",
+        "Tuning-PR.zip/PR/Promedus_30.uai",
+        "Tuning-PR.zip/PR/Promedus_31.uai",
+        "Tuning-PR.zip/PR/Promedus_32.uai",
+        "Tuning-PR.zip/PR/Promedus_33.uai",
+        "Tuning-PR.zip/PR/Promedus_34.uai",
+        "Tuning-PR.zip/PR/Promedus_35.uai",
+        "Tuning-PR.zip/PR/Promedus_36.uai",
+        "Tuning-PR.zip/PR/Promedus_37.uai",
+        "Tuning-PR.zip/PR/Promedus_38.uai",
+        "Tuning-PR.zip/PR/Segmentation_11.uai",
+        "Tuning-PR.zip/PR/Segmentation_12.uai",
+        "Tuning-PR.zip/PR/Segmentation_13.uai",
+        "Tuning-PR.zip/PR/Segmentation_14.uai",
+        "Tuning-PR.zip/PR/Segmentation_15.uai",
+        "Tuning-PR.zip/PR/Segmentation_16.uai"
+      ],
+      "reason": "PLN.Query has no partition function",
+      "status": "unsupported"
+    },
+    "ProbLog": {
+      "count": 1,
+      "inputs": [
+        "02_more.html"
+      ],
+      "reason": "no authored native confidence and evidence IDs",
+      "status": "unsupported"
+    }
+  }
+}
