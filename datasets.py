@@ -9,11 +9,17 @@ from evaluation.catalog import acquire, download, registry, ROOT
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('fetch','verify','split','profile','import','compare','bif','uai','references'))
+    parser.add_argument('action',choices=('fetch','verify','split','profile','import','compare','bif','uai','references','logic'))
     parser.add_argument('--cache',type=Path,default=ROOT/'.datasets')
     parser.add_argument('--output',type=Path,default=ROOT/'benchmarks')
     parser.add_argument('--split',choices=('development','held-out'))
     args = parser.parse_args()
+    if args.action=='logic':
+        if args.split=='held-out':
+            parser.error('logic fixtures are development only')
+        from evaluation.friends import prepare
+        prepare(args.cache,args.output)
+        return
     if args.action=='references':
         if args.split == 'held-out':
             parser.error('reference checks are development only')
