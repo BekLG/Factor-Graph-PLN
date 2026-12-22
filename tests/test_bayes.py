@@ -34,3 +34,17 @@ def run():
         with check.assertRaises(ValueError):
             joint(alarm)
     print('PASS BIF joint enumeration and development networks')
+    from evaluation.bayes import validate_network
+    held = {'insurance':27, 'hailfinder':56, 'andes':223, 'pigs':441,
+            'link':724, 'munin':1041}
+    if all((CACHE / f'{name}.bif.gz').exists() for name in held):
+        actual = {}
+        for row, m in networks(CACHE, 'held-out'):
+            assert row['split'] == 'held-out'
+            actual[m.source.split('.')[0]] = len(m.variables)
+            with check.assertRaises(ValueError):
+                validate_network(dict(row, split='development'), m)
+            with check.assertRaises(ValueError):
+                validate_network(row, tiny)
+        assert actual == held
+    print('PASS held-out BIF roster and split isolation')
