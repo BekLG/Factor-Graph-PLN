@@ -62,3 +62,24 @@ def run(execute):
         assert 0 < mc[key+'_se'] and abs(mc[key]-mixed[key]) < 6*mc[key+'_se']
     assert 0 < mc['interval'][0] < mc['mean'] < mc['interval'][1] < 1
     print('PASS analytic posterior moments and independent sampling errors')
+    try:
+        import scipy
+    except ImportError:
+        return
+    from evaluation.propagate import predict
+    if execute:
+        sample_cases = [fixed_rows[d,2] for d in ('independent','shared','correlated')]
+        sample_cases.append(next(r for r in rows if not r['fixed'] and r['n']==10))
+        predictions = predict(execute,sample_cases)
+        for r,result in zip(sample_cases,predictions):
+            expected = reference(counts(r['batches']),r['shared_prior'])
+            check.assertAlmostEqual(result['jeffreys']['mean'],expected['collapsed'])
+            check.assertAlmostEqual(result['propagated']['mean'],expected['mean'])
+            check.assertAlmostEqual(result['propagated']['variance'],expected['variance'])
+            assert result['plugin']['variance'] is None
+            assert result['jeffreys']['interval'] is None
+            low,high = result['propagated']['interval']
+            assert 0 <= low < high <= 1
+        assert predictions[0]['plugin']['mean']==.25
+        assert predictions[1]['jeffreys']['mean']==.25
+        print('PASS PeTTa scalar, Jeffreys and propagated second moments')
