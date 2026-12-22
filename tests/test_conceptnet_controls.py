@@ -122,7 +122,41 @@ class Diagnostics(unittest.TestCase):
         self.assertIsNone(replay(A,C,CHAIN,[0,1]))
         self.assertIsNone(replay(A,'other',CHAIN,[0,1,2]))
 
+    def test_changes(self):
+        from evaluation.controls.diagnostics import residual_edits
+        second = CHAIN[:1]+[[3,B,C,.5,.9091]]
+        leaf = CHAIN[:1]+[[4,B,'leaf',.4,.9]]
+        out = residual_edits(A,C,[CHAIN[:1],CHAIN,second,CHAIN[:1],leaf,CHAIN[:1]])
+        self.assertEqual(len(out),6)
+        self.assertAlmostEqual(out[1]['cold'],.9120747025,places=8)
+        self.assertAlmostEqual(out[2]['cold'],.95455*.5+.04545*.02,places=8)
+        self.assertLess(max(r['error'] for r in out),1e-8)
+        self.assertEqual(out[0]['cold'],out[-1]['warm'])
+
+@unittest.skipUnless(os.getenv('ROMAN'), 'set ROMAN to the pinned comparison checkout')
+class LiveEdit(unittest.TestCase):
+    def test_warm_and_rebuilt(self):
+        from evaluation.controls.diagnostics import live, withdrawal
+        with Worker('Roman') as worker:
+            cases = [job(CHAIN[:1]),job(),job([CHAIN[0],[4,B,C,.5,.9091]]),
+                     job(CHAIN[:1]),job(CHAIN[:1]+[[5,B,'leaf',1.,.9]]),job(CHAIN[:1])]
+            got = live(worker,[cases])
+            self.assertEqual([r['raw'] for r in got],[r['raw'] for r in worker.run(cases)])
+            probe = withdrawal(worker)
+            self.assertEqual(len(probe),3)
+            self.assertEqual(probe['named'][-1]['raw'],[])
+
 class Semantics(unittest.TestCase):
+    def test_inheritance_and_guard(self):
+        from evaluation.controls.diagnostics import inheritance
+        rows = inheritance()
+        self.assertEqual(rows['missing'], [])
+        self.assertEqual(rows['guard'], 'true')
+        self.assertEqual(rows['impossible'], ['stv',1,0])
+        self.assertEqual(rows['prior'][0], ['stv',1.,.81])
+        self.assertEqual(rows['prior'][1], [1,2])
+        self.assertEqual(rows['raw_scope'], [[['Inheritance','X0','X1'],2]])
+
     def test_property_ambiguity_and_templates(self):
         from evaluation.controls.design import inputs,admit
         records={1:dict(x='car',y='red',kind='HasProperty',rel='IsA',c=.91),

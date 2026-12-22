@@ -227,3 +227,42 @@ def analyze(root, limit=None):
             write(dest/(filename+'.csv'),rows)
     dump(dest/'examples.gz',examples)
     (dest/'audit.json').write_text(json.dumps(checks))
+
+
+def update_summary(root):
+    dest = root/'analysis'
+    edits = list(csv.DictReader((dest/'edits.csv').open()))
+    expected = {(r['setting'],r['rep'],r['id']):r for r in edits if r['arm']=='Roman'}
+    summary = []
+    from .design import schedules
+    for key in schedules()[:16]:
+        for rep in ('R1','filtered','R2'):
+            groups = defaultdict(list)
+            for a in read_rows(dest/f'live-{key}-{rep}.gz'):
+                v = expected[key,rep,a['id']]
+                p = a['raw'][0][3][1] if a['raw'] else None
+                q = float(v['score']) if v['score'] else None
+                groups[a['id'].split('/')[-1]].append((a['compile_ms']+a['solve_ms'],float(v['ms']),
+                    int((p is None)!=(q is None)),abs(p-q) if p is not None and q is not None else 0))
+            if sum(map(len,groups.values()))!=720:
+                raise ValueError('incomplete live edits')
+            for op,rows in groups.items():
+                live,cold,changed,errors = zip(*rows)
+                summary.append(dict(setting=key,rep=rep,arm='Roman',op=op,n=len(rows),
+                                    incremental=op in ('insert','grow'),live_ms=median(live),
+                                    cold_ms=median(cold),answer_changes=sum(changed),max_error=max(errors),
+                                    drift=sum(x>1e-8 for x in errors)))
+        for clean in (False,True):
+            groups = defaultdict(list)
+            for a in read_rows(dest/f'residual-{key}-{int(clean)}.gz'):
+                groups[a['id'].split('/')[-1]].append(a)
+            if sum(map(len,groups.values()))!=720:
+                raise ValueError('incomplete residual edits')
+            for op,rows in groups.items():
+                summary.append(dict(setting=key,rep='filtered' if clean else 'R1',arm='Residual',
+                    op=op,n=len(rows),incremental=op!='initial',
+                    live_ms=median(a['warm_ms'] for a in rows),cold_ms=median(a['cold_ms'] for a in rows),
+                    answer_changes=sum(a['warm_state']!=a['cold_state'] for a in rows),
+                    max_error=max(a['error'] for a in rows),drift=sum(a['error']>1e-8 for a in rows),
+                    nonconvergence=sum(a['warm_state']!='Converged' or a['cold_state']!='Converged' for a in rows)))
+    write(dest/'updates.csv',summary)

@@ -82,3 +82,19 @@ class Recovery(unittest.TestCase):
         self.assertIn('unsupported',report.line(row))
         with self.assertRaises(FileNotFoundError):
             report.build(self.root)
+
+
+class Semantics(unittest.TestCase):
+    def test_marginals(self):
+        from evaluation.controls.probes import inheritance
+        data = inheritance()
+        self.assertAlmostEqual(data[0]['score'],.8*.7+.2*(.5-.4*.7)/.6)
+        self.assertAlmostEqual(data[0]['confidence'],.8*.7*.9*.85)
+        self.assertEqual(data[0]['stamps'],[1,2])
+        self.assertIsNone(data[-1]['score'])
+
+    def test_witness(self):
+        from evaluation.controls.search import witness
+        links = [[4,'a','b'],[8,'b','a'],[3,'b','c']]
+        self.assertEqual(witness('a','c',links),[links[0],links[2]])
+        self.assertFalse(witness('c','a',links))
