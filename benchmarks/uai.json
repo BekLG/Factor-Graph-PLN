@@ -1,0 +1,3850 @@
+{
+  "counts": {
+    "budget": 206,
+    "checked": 34,
+    "duplicate": 1,
+    "reserved": 285
+  },
+  "rows": [
+    {
+      "distributions": 440,
+      "id": "Tuning-MAR.zip/MAR/Alchemy_11.uai",
+      "ln_z": 1396.0094457811006,
+      "ln_z_error": 4.547473508864641e-13,
+      "max_state_error": 3.785860513971784e-14,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 440,
+      "variable": "419"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/CSP_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 67,
+      "id": "Tuning-MAR.zip/MAR/CSP_12.uai",
+      "ln_z": 37.88574963694259,
+      "ln_z_error": 0.0,
+      "max_state_error": 2.3869795029440866e-15,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 67,
+      "variable": "58"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/CSP_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 100,
+      "id": "Tuning-MAR.zip/MAR/Grids_12.uai",
+      "ln_z": 697.8812055304381,
+      "ln_z_error": 0.0,
+      "max_state_error": 1.021405182655144e-14,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 100,
+      "variable": "96"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_17.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_18.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_17.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_18.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_19.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_20.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_21.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_22.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_23.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_24.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_25.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_26.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_27.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_28.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_29.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_30.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_31.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_32.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_33.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_34.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_35.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_36.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_37.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_38.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_39.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_40.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_41.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_42.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_43.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_44.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_45.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_46.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_47.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_48.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_49.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_50.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_51.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_52.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_53.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_54.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_55.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_56.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_57.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_58.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_59.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_60.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_61.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_62.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_63.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_64.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_65.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_66.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_67.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_68.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_69.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_70.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_71.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_72.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_73.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_74.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_75.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Pedigree_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Pedigree_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Pedigree_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 894,
+      "id": "Tuning-MAR.zip/MAR/Promedus_13.uai",
+      "ln_z": -10.377816086617779,
+      "ln_z_error": 1.7763568394002505e-15,
+      "max_state_error": 6.106226635438361e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 890,
+      "variable": "831"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 385,
+      "id": "Tuning-MAR.zip/MAR/Promedus_15.uai",
+      "ln_z": -8.373746739212164,
+      "ln_z_error": 1.7763568394002505e-15,
+      "max_state_error": 2.220446049250313e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 381,
+      "variable": "370"
+    },
+    {
+      "distributions": 715,
+      "id": "Tuning-MAR.zip/MAR/Promedus_16.uai",
+      "ln_z": -16.06103074536395,
+      "ln_z_error": 0.0,
+      "max_state_error": 4.440892098500626e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 710,
+      "variable": "713"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_17.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_18.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_19.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_20.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 473,
+      "id": "Tuning-MAR.zip/MAR/Promedus_21.uai",
+      "ln_z": -12.848694877153344,
+      "ln_z_error": 0.0,
+      "max_state_error": 1.1102230246251565e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 470,
+      "variable": "453"
+    },
+    {
+      "distributions": 400,
+      "id": "Tuning-MAR.zip/MAR/Promedus_22.uai",
+      "ln_z": -5.744340244348438,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 397,
+      "variable": "392"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_23.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 200,
+      "id": "Tuning-MAR.zip/MAR/Promedus_24.uai",
+      "ln_z": -13.497318928473792,
+      "ln_z_error": 1.7763568394002505e-15,
+      "max_state_error": 3.3306690738754696e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 196,
+      "variable": "172"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_25.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 614,
+      "id": "Tuning-MAR.zip/MAR/Promedus_26.uai",
+      "ln_z": -16.820127609361215,
+      "ln_z_error": 0.0,
+      "max_state_error": 9.992007221626409e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 608,
+      "variable": "322"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_27.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_28.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 434,
+      "id": "Tuning-MAR.zip/MAR/Promedus_29.uai",
+      "ln_z": -24.06818091122607,
+      "ln_z_error": 0.0,
+      "max_state_error": 3.3306690738754696e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 426,
+      "variable": "316"
+    },
+    {
+      "distributions": 306,
+      "id": "Tuning-MAR.zip/MAR/Promedus_30.uai",
+      "ln_z": -50.88831605545549,
+      "ln_z_error": 0.0,
+      "max_state_error": 3.6637359812630166e-15,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 293,
+      "variable": "261"
+    },
+    {
+      "distributions": 466,
+      "id": "Tuning-MAR.zip/MAR/Promedus_31.uai",
+      "ln_z": -4.144170435600225,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 464,
+      "variable": "447"
+    },
+    {
+      "distributions": 511,
+      "id": "Tuning-MAR.zip/MAR/Promedus_32.uai",
+      "ln_z": -5.070132584469233,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 509,
+      "variable": "506"
+    },
+    {
+      "distributions": 378,
+      "id": "Tuning-MAR.zip/MAR/Promedus_33.uai",
+      "ln_z": -6.4671689724054975,
+      "ln_z_error": 0.0,
+      "max_state_error": 2.220446049250313e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 376,
+      "variable": "349"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_34.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "distributions": 467,
+      "id": "Tuning-MAR.zip/MAR/Promedus_35.uai",
+      "ln_z": -4.013290150334786,
+      "ln_z_error": 0.0,
+      "max_state_error": 1.1102230246251565e-16,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 465,
+      "variable": "445"
+    },
+    {
+      "distributions": 467,
+      "id": "Tuning-MAR.zip/MAR/Promedus_36.uai",
+      "ln_z": -4.012716587370111,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "split": "development",
+      "status": "checked",
+      "task": "MAR",
+      "unobserved": 465,
+      "variable": "445"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_37.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_38.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "MAR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Alchemy_11.uai",
+      "ln_z": 1396.0094457811006,
+      "ln_z_error": 4.547473508864641e-13,
+      "max_state_error": 3.785860513971784e-14,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "419"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/CSP_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/CSP_12.uai",
+      "ln_z": 37.88574963694259,
+      "ln_z_error": 0.0,
+      "max_state_error": 2.3869795029440866e-15,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "58"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/CSP_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_12.uai",
+      "ln_z": 697.8812055304381,
+      "ln_z_error": 0.0,
+      "max_state_error": 1.021405182655144e-14,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "96"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_17.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_18.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_17.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_18.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_19.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_20.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_21.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_22.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_23.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_24.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_25.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_26.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_27.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_28.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_29.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_30.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_31.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_32.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_33.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_34.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_35.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_36.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_37.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_38.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_39.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_40.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_41.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_42.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_43.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_44.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_45.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_46.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_47.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_48.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_49.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_50.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_51.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_52.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_53.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_54.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_55.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_56.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_57.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_58.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_59.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_60.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_61.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_62.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_63.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_64.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_65.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_66.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_67.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_68.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_69.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_70.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_71.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_72.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_73.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_74.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_75.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Pedigree_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Pedigree_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Pedigree_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_13.uai",
+      "ln_z": -10.377816086617779,
+      "ln_z_error": 1.7763568394002505e-15,
+      "max_state_error": 6.106226635438361e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "831"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_15.uai",
+      "ln_z": -8.373746739212164,
+      "ln_z_error": 1.7763568394002505e-15,
+      "max_state_error": 2.220446049250313e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "370"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_16.uai",
+      "ln_z": -16.06103074536395,
+      "ln_z_error": 0.0,
+      "max_state_error": 4.440892098500626e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "713"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_17.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_18.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_19.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_20.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_21.uai",
+      "ln_z": -12.848694877153344,
+      "ln_z_error": 0.0,
+      "max_state_error": 1.1102230246251565e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "453"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_22.uai",
+      "ln_z": -5.744340244348438,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "392"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_23.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_24.uai",
+      "ln_z": -13.497318928473792,
+      "ln_z_error": 1.7763568394002505e-15,
+      "max_state_error": 3.3306690738754696e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "172"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_25.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_26.uai",
+      "ln_z": -16.820127609361215,
+      "ln_z_error": 0.0,
+      "max_state_error": 9.992007221626409e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "322"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_27.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_28.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_29.uai",
+      "ln_z": -24.06818091122607,
+      "ln_z_error": 0.0,
+      "max_state_error": 3.3306690738754696e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "316"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_30.uai",
+      "ln_z": -50.88831605545549,
+      "ln_z_error": 0.0,
+      "max_state_error": 3.6637359812630166e-15,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "261"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_31.uai",
+      "ln_z": -4.144170435600225,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "447"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_32.uai",
+      "ln_z": -5.070132584469233,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "506"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_33.uai",
+      "ln_z": -6.4671689724054975,
+      "ln_z_error": 0.0,
+      "max_state_error": 2.220446049250313e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "349"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_34.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_35.uai",
+      "ln_z": -4.013290150334786,
+      "ln_z_error": 0.0,
+      "max_state_error": 1.1102230246251565e-16,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "445"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_36.uai",
+      "ln_z": -4.012716587370111,
+      "ln_z_error": 0.0,
+      "max_state_error": 0.0,
+      "source_base": 10,
+      "split": "development",
+      "status": "checked",
+      "task": "PR",
+      "variable": "445"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_37.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_38.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_11.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_12.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_13.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_14.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_15.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_16.uai",
+      "reason": "min-degree cumulative table entries exceed 4000000",
+      "split": "development",
+      "status": "budget",
+      "task": "PR"
+    },
+    {
+      "id": "Tuning-PR.zip/PR/grid10x10.f10.uai",
+      "reason": "quarantined against Tuning-PR.zip/PR/Grids_12.uai",
+      "split": "development",
+      "status": "duplicate",
+      "task": "PR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1aie.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1bxv.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1g6x.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1jer.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1npl.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1qt9.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1rfs.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/2rta.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_12.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_13.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_15.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_31.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_01-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_02-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_03-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_15_01-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_15_02-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_15_03-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_20_01-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/bwt3ac.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/fs-07.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0007.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_05-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_05-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_05-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0004.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0005.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0004.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0005.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_10_08_03-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_10_08_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/myciel5g_3.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_102.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_106.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_107.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_12.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_128.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_132.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_138.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_140.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_149.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_15.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_150.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_153.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_155.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_161.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_186.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_188.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_198.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_209.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_242.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_4.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_53.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_61.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_64.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_90.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-MAR.zip/MAR/queen5_5_3.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "MAR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1a7w.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1aie.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1b2v.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1bxv.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1cpq.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1ctj.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1cxy.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1f94.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1fas.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1g6x.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1jer.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1kp6.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1nkd.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1npl.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1qt9.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1rfs.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1svy.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/1vfy.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/2rta.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_12.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_13.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_15.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_31.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_74.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_01-0006.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_01-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_02-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_03-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_01-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_02-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_03-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_03-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_20_01-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_20_02-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_20_03-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_22_01-0006.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_22_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/bwt3ac.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/fs-07.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0007.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0004.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0004.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0005.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0004.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0013.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0000.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0002.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0005.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0011.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0012.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0014.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0015.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0001.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0003.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0004.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0008.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0009.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0010.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/myciel5g_3.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/myciel5g_4.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_1.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_102.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_106.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_107.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_12.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_128.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_132.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_138.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_140.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_149.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_15.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_150.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_153.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_155.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_161.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_186.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_188.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_198.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_209.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_242.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_4.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_53.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_61.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_64.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_90.fg.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/pedigree51.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/queen5_5_3.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/queen5_5_4.wcsp.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_0_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_0_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_0_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_1_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_1_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_1_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_2_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_2_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_2_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_3_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_3_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_3_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_4_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_4_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_4_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_5_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_5_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_5_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_6_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_6_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_6_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_7_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_7_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_7_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_8_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_8_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_8_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_9_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_9_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_9_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_0_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_0_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_0_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_1_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_1_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_1_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_2_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_2_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_2_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_3_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_3_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_3_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_4_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_4_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_4_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_5_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_5_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_5_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_6_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_6_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_6_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_7_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_7_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_7_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_8_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_8_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_8_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_9_1.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_9_2.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_9_3.uai",
+      "reason": "2022 final, parse only until frozen evaluation",
+      "split": "held-out",
+      "status": "reserved",
+      "task": "PR"
+    }
+  ],
+  "table_entry_limit": 4000000,
+  "versions": {
+    "numpy": "2.4.6",
+    "pygms": "0.4.1"
+  }
+}

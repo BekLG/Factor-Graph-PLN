@@ -1,3 +1,4 @@
+import test_uai_inventory
 import test_uai
 import test_bayes
 import test_imports
@@ -83,5 +84,6 @@ def run(execute):
     test_imports.run(execute)
     test_bayes.run()
     test_uai.run()
+    test_uai_inventory.run()
     eval_stv.run(execute)
     test_stv.run(execute)

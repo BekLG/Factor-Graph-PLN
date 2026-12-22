@@ -100,3 +100,35 @@ For each replicate, reveal the first floor of 0%, 10% and 30% of the permutation
 - `evaluation.bif_requests.requests(model, record, count, mode)` takes a parsed model and one decoded line. Use `single` to reserve the last variable or `all` to request unobserved variables in declaration order.
 - Run the returned fresh, warm, add and retract steps in one process. The addition reveals the next unused variable. Retraction restores the original targets and evidence. Run `step.fresh()` separately for an uncached comparison with identical inputs. The workload generator does no timing or held-out scoring.
 - ASIA enumeration visits all 256 assignments. The joint mass is 1. All eight marginals agree with analytical values to 12 decimal places. Three separate controls cover a missing lung observation given smoking, conflicting smoking reports and lung cancer with the deterministic OR set to false. Missing values remain queryable. Conflicting reports fail before inference. The last case has zero mass. Both invalid cases have undefined posteriors and stay outside probability-error averages.
+
+## UAI competition workloads
+
+Run the following commands after fetching the archives and setting up the independent check environment. The default run writes [uai.json](uai.json), keyed by the same IDs as [splits.json](splits.json).
+
+```sh
+.venv/import-check/bin/python datasets.py uai
+.venv/import-check/bin/python datasets.py uai --split development --output /tmp/uai-run
+python3 datasets.py uai --split held-out --output /tmp/uai-run
+```
+
+The split commands write `uai-development.json` and `uai-held-out.json`. The latter only checks input handling. No official solutions are bundled in the four pinned archives.
+
+### Request and result handling
+
+Use `evaluation.uai_io.Request.load(row, archive)` with an inventory row and an open ZIP file. It pairs the model with its own `.evid` file. The [UAI model format](https://uaicompetition.github.io/uci-2022/file-formats/model-format/) determines scope order and state indices. The [UAI result format](https://uaicompetition.github.io/uci-2022/file-formats/result-format/) determines variable order, cardinalities and the PR log base. The reader selects the final solution after any `-BEGIN-` markers.
+
+- For MAR, solve for `request.targets` and pass a mapping from original variable names to probability vectors to `request.write`. The writer restores evidence as point masses. The reader requires every variable in source order. Each entry must lie in [0,1] and each row must sum to one within 10⁻⁸. Score only unobserved targets.
+- For PR, `request.write` accepts natural log Z with the official evidence applied. It writes log₁₀ Z. The reader converts that file value to natural log once. For unnormalized models this quantity may differ from log P(e). Report zero mass separately as impossible evidence without a finite PR value or posterior.
+
+### Development checks and coverage
+
+| Outcome | MAR | PR |
+|---|---:|---:|
+| 2014 tuning, numerically checked | 17 | 17 |
+| 2014 tuning, over the development table budget | 103 | 103 |
+| Duplicate excluded | 0 | 1 |
+| 2022 final, reserved without inference | 88 | 197 |
+
+The numerical check conditions on evidence, plans minimum-degree elimination with numeric ID tie breaking and stops if the sum of planned dense table sizes exceeds 4,000,000 entries. This local preparation limit bounds stored clique entries. It does not measure process memory or establish that other methods are infeasible. Budget cases remain in the inventory without a numerical reference from this check.
+
+For feasible tuning models, log-space elimination computes log Z and reconstructs marginals from conditional tables. All 7,317 MAR distributions passed normalization, evidence and file round-trip checks. Of these, 7,257 were unobserved. A separate pyGMs parse and elimination checked log Z and the last remaining variable's distribution for each model. The maximum absolute differences were 4.55 × 10⁻¹³ for natural log Z and 3.79 × 10⁻¹⁴ for a state probability. MAR and PR share the same 17 checked model/evidence pairs. These numbers describe adapter validation only. Independent checks of every marginal and held-out solver comparisons remain separate work.

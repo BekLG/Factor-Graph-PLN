@@ -111,7 +111,7 @@ def crosscheck(archive, member, order, ln_z, rows):
         weights = graph.joint().table.ravel()
     reference = float(np.logaddexp.reduce(weights))
     if reference == ln_z == -np.inf:
-        return dict(status='impossible-evidence')
+        return dict(status='impossible-evidence', reason='zero mass, posterior undefined')
     error = abs(ln_z-reference)
     if not error <= 1e-8:
         raise ValueError(f'{member}: ln Z disagreement {error}')
@@ -126,6 +126,9 @@ def crosscheck(archive, member, order, ln_z, rows):
 
 
 def validate(request, archive, row):
+    if (row['split'] != 'development' or row['file'] != f'Tuning-{request.task}.zip'
+            or request.model.source != row['id'] or row['status'] != 'include'):
+        raise ValueError('only included tuning models may be solved')
     try:
         z, p, order = solve(request.model)
     except Budget as exc:
