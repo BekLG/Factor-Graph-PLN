@@ -56,3 +56,5 @@ def prepare(cache, output):
         for row in rings():
             row['sha256'] = sha256(ring_program(row,program).encode()).hexdigest()
             stream.write(json.dumps(row,separators=(',',':'))+'\n')
+    from .worlds import verify
+    verify(dict(public=program, **tiny()), output)

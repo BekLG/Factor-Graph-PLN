@@ -1,0 +1,124 @@
+{
+  "problog": "2.3.0",
+  "results": {
+    "chain": {
+      "max_error": 0.0,
+      "problog": {
+        "c": 0.33599999999999997
+      },
+      "worlds": {
+        "c": 0.33599999999999997
+      }
+    },
+    "diamond": {
+      "max_error": 1.1102230246251565e-16,
+      "problog": {
+        "d": 0.5640000000000001
+      },
+      "worlds": {
+        "d": 0.564
+      }
+    },
+    "duplicate": {
+      "max_error": 0.0,
+      "problog": {
+        "b": 0.6
+      },
+      "worlds": {
+        "b": 0.6
+      }
+    },
+    "fact": {
+      "max_error": 0.0,
+      "problog": {
+        "a": 0.6
+      },
+      "worlds": {
+        "a": 0.6
+      }
+    },
+    "independent": {
+      "max_error": 1.1102230246251565e-16,
+      "problog": {
+        "c": 0.8400000000000001
+      },
+      "worlds": {
+        "c": 0.84
+      }
+    },
+    "public": {
+      "max_error": 1.1102230246251565e-16,
+      "problog": {
+        "asthma(1)": 0.139152,
+        "asthma(2)": 0.15259199999999998,
+        "asthma(3)": 0.13948128000000004,
+        "asthma(4)": 0.13915200000000005,
+        "influences(1,1)": 0.20000000000000007,
+        "influences(1,2)": 0.20000000000000007,
+        "influences(1,3)": 0.20000000000000007,
+        "influences(1,4)": 0.20000000000000007,
+        "influences(2,1)": 0.2,
+        "influences(2,2)": 0.20000000000000007,
+        "influences(2,3)": 0.20000000000000007,
+        "influences(2,4)": 0.2,
+        "influences(3,1)": 0.20000000000000007,
+        "influences(3,2)": 0.20000000000000007,
+        "influences(3,3)": 0.20000000000000007,
+        "influences(3,4)": 0.20000000000000007,
+        "influences(4,1)": 0.20000000000000007,
+        "influences(4,2)": 0.2,
+        "influences(4,3)": 0.20000000000000007,
+        "influences(4,4)": 0.20000000000000007,
+        "smokes(1)": 0.34787999999999997,
+        "smokes(2)": 0.38148,
+        "smokes(3)": 0.34870320000000005,
+        "smokes(4)": 0.3478800000000001,
+        "stress(1)": 0.3,
+        "stress(2)": 0.30000000000000004,
+        "stress(3)": 0.30000000000000004,
+        "stress(4)": 0.3
+      },
+      "worlds": {
+        "asthma(1)": 0.139152,
+        "asthma(2)": 0.15259199999999998,
+        "asthma(3)": 0.13948128,
+        "asthma(4)": 0.13915199999999997,
+        "influences(1,1)": 0.2,
+        "influences(1,2)": 0.2,
+        "influences(1,3)": 0.2,
+        "influences(1,4)": 0.2,
+        "influences(2,1)": 0.2,
+        "influences(2,2)": 0.2,
+        "influences(2,3)": 0.2,
+        "influences(2,4)": 0.2,
+        "influences(3,1)": 0.2,
+        "influences(3,2)": 0.2,
+        "influences(3,3)": 0.2,
+        "influences(3,4)": 0.2,
+        "influences(4,1)": 0.2,
+        "influences(4,2)": 0.2,
+        "influences(4,3)": 0.2,
+        "influences(4,4)": 0.2,
+        "smokes(1)": 0.34787999999999997,
+        "smokes(2)": 0.38147999999999993,
+        "smokes(3)": 0.3487032,
+        "smokes(4)": 0.34787999999999997,
+        "stress(1)": 0.3,
+        "stress(2)": 0.3,
+        "stress(3)": 0.3,
+        "stress(4)": 0.3
+      }
+    },
+    "recursive": {
+      "max_error": 0.0,
+      "problog": {
+        "a": 0.3,
+        "b": 0.06
+      },
+      "worlds": {
+        "a": 0.3,
+        "b": 0.06
+      }
+    }
+  }
+}

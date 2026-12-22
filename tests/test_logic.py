@@ -37,3 +37,13 @@ def run(execute):
     assert fixtures['chain'][0][0].sentence() == '(Sentence (A (stv 0.6 0.5)) (1))'
     assert fixtures['retract'][0][0].terms == ('A','B')
     print('PASS explicit native STVs and premise identities')
+    from evaluation.worlds import enumerate_queries
+    expected = {'fact':{'a':.6},'chain':{'c':.336},'diamond':{'d':.6*(1-.2*.3)},
+                'recursive':{'a':.3,'b':.06},'duplicate':{'b':.6},'independent':{'c':.84}}
+    if 'numpy' in locals():
+        for name, program in tiny().items():
+            actual = enumerate_queries(program,name)
+            assert actual.keys() == expected[name].keys()
+            for atom, p in actual.items():
+                check.assertAlmostEqual(p,expected[name][atom],places=12)
+        print('PASS shared choices, duplicate proofs and recursive worlds')
