@@ -25,3 +25,22 @@ def run():
     with check.assertRaises(ValueError):
         enumerate_model(uai('MARKOV 21 '+'2 '*21+'0','large'))
     print('PASS imported rational enumeration and assignment budget')
+    from evaluation.external import available, external
+    for engine in ('pgmpy','libdai'):
+        if not available(engine):
+            print('SKIP optional', engine)
+            continue
+        for m in (free, observed):
+            ans = external(engine, m, timeout=90)
+            assert ans['status'] == 'exact', ans
+            assert ans['source'] == engine and ans['version']
+            expected, marginals = enumerate_model(m)
+            for x, row in marginals.items():
+                for a,b in zip(ans['rows'][x],row):
+                    check.assertAlmostEqual(a,b,places=10)
+            if engine == 'libdai':
+                check.assertAlmostEqual(ans['ln_z'], expected, places=10)
+            else:
+                assert ans['ln_z'] is None
+        assert external(engine, impossible)['status'] == 'unknown'
+        print('PASS independent',engine,'asymmetric table and evidence')
