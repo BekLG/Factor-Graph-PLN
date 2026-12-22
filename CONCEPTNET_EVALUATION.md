@@ -1,0 +1,63 @@
+# Progressive ConceptNet evaluation on PeTTa
+
+[Issue #3](https://github.com/Nahom32/Factor-Graph-PLN/issues/3) asks how vanilla PLN and Factor Graph PLN behave as a knowledge base grows. We indexed progressively larger subsets of the [PLN-RAG ConceptNet background file](https://github.com/singnet/PLN-RAG/blob/ea3eb5e4036fdd2d99381fc5e40624314923d3f9/data/conceptnet/conceptnet_background.metta) and passed the same local premises to each solver.
+
+**Retrieval determined most missed answers.** With the full input, both methods lost 327 of 1,200 positive queries before inference. Native PLN returned 872 proofs and confidence-aware BP recovered 873 positives. Median native query time was about 3.9 times shorter. This experiment measures a large index with bounded local inference. Each solver sees at most eight links.
+
+## Progressive results
+
+Each row uses the same 1,200 queries. Reachable counts queries with any surviving two-hop path in that prefix. Retrieved counts those retaining a path after the shared retrieval limit. Median milliseconds cover retrieval and PeTTa inference on retrieved queries, including abstentions. The [summary CSV](results/conceptnet/summary.csv) includes p95 times and the [archive](results/conceptnet/) includes per-query records.
+
+| Input rows | Indexed after masking | Reachable | Retrieved | PLN hits | BP hits | PLN ms | BP ms | Index MiB |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1,000 | 991 | 30 | 30 | 30 | 30 | 0.372 | 1.678 | 0.30 |
+| 5,000 | 4,931 | 32 | 32 | 32 | 32 | 0.434 | 1.582 | 1.45 |
+| 10,000 | 9,856 | 46 | 46 | 46 | 46 | 0.366 | 1.509 | 2.84 |
+| 25,000 | 24,660 | 115 | 112 | 112 | 112 | 0.364 | 1.531 | 7.32 |
+| 50,000 | 49,313 | 331 | 307 | 307 | 307 | 0.481 | 1.998 | 12.59 |
+| 101,295 | 99,880 | 1,200 | 873 | 872 | 873 | 0.620 | 2.423 | 23.30 |
+
+The full index took 48.2 ms to build from parsed records. Its size is the additional live Python allocation measured with tracemalloc on a separate build. It excludes the source records and solver state. The cumulative maximum child RSS reached 35,212 KiB. It cannot distinguish the two solvers. Full-input p95 was 0.878 ms for PLN and 3.980 ms for BP. These single-run figures are descriptive. Other checks ran concurrently during part of the sweep.
+
+### Holdout and retrieval
+
+The pinned file contains 101,295 statements over seven relations. Only the 78,263 IsA links participate in reasoning. Remove all 1,415 non-self IsA links that have a distinct two-hop alternative in the original graph. Recheck after simultaneous removal. Exactly 1,200 targets still have a path, including 36 with more than one intermediate concept. The other 215 links remain masked.
+
+To ensure nonempty early stages we chose 15 single-path and 15 multi-path targets with seed 1977 and placed their supporting edges first. The remaining statements were shuffled once. Each stage is a prefix of this order. These early samples deliberately favor supported queries. A fixed target can disappear under the cap as additional neighbors enter the index.
+
+For each source, rank outgoing IsA links by descending confidence with original line number breaking ties. Keep up to eight, then fill remaining slots from their outgoing links in the same rank order, excluding self and source returns. Selection cannot see the target. If the target is absent, count a miss without invoking either solver. The separate retrieval control on the full file gave the following upper bounds on recall.
+
+| Link cap | 4 | 8 | 16 | 32 | 64 |
+|---|---:|---:|---:|---:|---:|
+| Targets admitted | 595 | 873 | 1,098 | 1,176 | 1,200 |
+
+Only the eight-link setting was scored through both solvers. Of 36 full-index multi-path targets, retrieval retained at least one path for 19 and multiple paths for 10. Both solvers recovered all ten. Every returned native stamp included only IDs from the selected premises and the source assumption. Native PLN abstained on the single-path query from cloud to physical_phenomenon.
+
+### Meaning of a hit
+
+We ask whether Y follows when X holds. Assign X the test premise STV (1,1) with stamp 0. Map IsA to a directed implication using the original STV and source line number as its unique evidence ID. This operational test does not establish equivalence to a native inheritance calculus. Concepts receive local safe identifiers. No held-out target sentence enters the graph.
+
+* Vanilla PeTTa uses PLN.Query with 12 steps, 10 task slots and 100 belief slots. A hit requires a returned proof. All returned strengths were 1.
+* Factor Graph PLN runs STV.compile in Jeffreys mode followed by BP.run with 150 sweeps, tolerance 1e-9 and update rate 0.8. A hit requires convergence and target probability at least 0.5. All input strengths are 1. Confidence c sets the true-antecedent row to (1+c)/2, with fallback 0.02. This is an assumed mapping, without calibration against ConceptNet trial counts.
+* Both methods use the same 100 ms post-run acceptance threshold. The internal clock includes STV compilation for BP. It excludes serialization, PeTTa startup, loading and printing. Native queries run first within each batch. The two arms have different internal algorithms and stopping rules.
+
+Full-input recall was 72.67% for PLN and 72.75% for BP. These are **positive-only** holdouts. A path lookup alone would recover the same 873 targets as BP. This design cannot establish precision, calibration or superiority in general knowledge completion.
+
+We also enumerated the normalized binary product conditional on X for every admitted query. At full size the largest absolute BP difference was below 7e-11. The largest across all stages was 0.002465 for man to person at 50,000 statements, where BP converged to 0.997386 versus 0.994921 by enumeration. This checks numerical inference under the mapping, independently of the truth of a ConceptNet statement.
+
+### Incremental evidence
+
+For each of the 30 fixed queries per stage, delete the second link of one support path, reinsert it and retrieve again. At full size the median insertion plus retrieval took 0.00465 ms. Sixteen retrieved lists changed. Every restored index and anchor retrieval matched a fresh rebuild.
+
+A separate [Python residual BP control](tests/evaluation/conceptnet_updates.py) starts with a neutral all-ones table for a selected final link and then installs its measured table. The topology stays fixed. We alternate cached and fresh execution order, excluding the initial cache fill. Across 162 admitted anchor updates the largest difference was below 6e-10. For the 16 full-size cases median writes fell from 198 to 13 and median times from 3.606 to 0.164 ms. These are local numerical updates. They cannot establish a speedup for native PeTTa or arbitrary topology changes.
+
+## Reproduce
+
+Run from the repository root using the [launcher prerequisites](README.md). The archived run used Python 3.9.6, SWI-Prolog 9.2.9 on x86_64 Darwin and the vendored PeTTa. The [manifest](results/conceptnet/manifest.json) contains the expected SHA-256 and anchor queries. Use a new output directory to preserve the original results.
+
+```sh
+curl -fL https://raw.githubusercontent.com/singnet/PLN-RAG/ea3eb5e4036fdd2d99381fc5e40624314923d3f9/data/conceptnet/conceptnet_background.metta -o /tmp/conceptnet.metta
+python3 -Bu run.py conceptnet results/conceptnet-repeat --dataset /tmp/conceptnet.metta
+```
+
+The [runner](tests/evaluation/conceptnet.py) verifies the input digest, writes each completed stage and flushes its summary before proceeding. The final controls archive contains retrieval counts and per-update timings. The source file stays outside the repository.

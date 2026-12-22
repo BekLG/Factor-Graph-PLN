@@ -106,6 +106,8 @@ The [scaled evaluation](SCALED_EVALUATION.md) compares 14 graph designs across 3
 
 The [inbox evaluation](INBOX_EVALUATION.md) times `BP.run` before and after the sorted inbox change in one PeTTa process, on the 12 benchmark cases and 24 larger graphs.
 
+The [ConceptNet evaluation](CONCEPTNET_EVALUATION.md) measures shared two-hop retrieval, native PLN and confidence-aware BP across six knowledge-base sizes from 1,000 to 101,295 statements.
+
 The [standard benchmark protocol](docs/EXPERIMENTAL_SETUP.md) defines the proposed external evaluation on Bayesian networks, UAI competition tasks, probabilistic programs and real occupancy measurements.
 
 Run `python3 run.py benchmark` to reproduce the [per-case measurements](benchmark-results.txt). The default PeTTa runtime ran three fixed seeds per topology on SWI-Prolog 9.2.9 for x86_64-darwin. Times are medians across seeds of five warm timings per seed after one warmup. PeTTa's clock excludes process startup, program loading and final printing. Native agenda tracing is included. PLN.Query uses 12 steps and default queues for one target. BP computes all marginals with rate 0.8, tolerance 1e-9 and at most 150 sweeps.
