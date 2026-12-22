@@ -81,3 +81,16 @@ def run(execute):
         rejection = translate(task,m,ps)
         assert rejection['status']=='unsupported' and rejection['reason']
     print('PASS native translation eligibility and unsupported requests')
+    from evaluation.matched import validate_controls
+    if execute:
+        checks = validate_controls(execute)
+        assert [r['task'] for r in checks] == ['BIF','BIF','BIF','MAR','ProbLog']
+        for entry,expected in zip(checks,(.488,.02,.8,.6,.6)):
+            check.assertAlmostEqual(entry['reference'],expected)
+            if expected == .02:
+                assert entry['native']==[] and entry['status']=='abstention'
+            else:
+                check.assertAlmostEqual(entry['native'][0][1],expected)
+                assert entry['status']=='matched'
+            check.assertAlmostEqual(entry['graph'],expected)
+        print('PASS PeTTa strength and graph marginal versus rational enumeration')

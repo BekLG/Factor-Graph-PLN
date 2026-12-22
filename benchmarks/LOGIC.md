@@ -22,3 +22,5 @@ The [adapter](../tests/evaluation/translation.py) checks a proposed mapping agai
 | ProbLog | One direct ground Bernoulli choice matched to an authored X0 fact and queried directly | Combining proofs, recursion and ordinary conditional implications |
 
 Only strength is comparable to a state probability here. Native confidence and provenance are checked separately. All public inputs lacking authored metadata remain in the coverage denominator. Tiny positive controls establish compatibility on the specified subset only.
+
+The development controls use a binary rain-to-flood model with prior .6 and conditional strengths .02 and .8, a unary Markov potential [2,3] and a direct Bernoulli fact. The separate authored premises supply confidence .5 on the prior, .75 on the implication and 1 on each hard observation. For observed false the graph gives .02 while the MP confidence is zero. The pinned query selects only candidates above zero confidence, so this is a native abstention. Keep the case in coverage and exclude it from paired numerical errors.
