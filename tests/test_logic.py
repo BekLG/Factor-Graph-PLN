@@ -122,3 +122,23 @@ def run(execute):
     assert totals['vanilla']=={'abstention':1,'timeout':1}
     assert totals['graph']=={'ok':1,'timeout':1}
     assert sum(r['count'] for r in coverage()['public'].values()) == 243
+    from evaluation.logic_replay import replay, differences
+    if execute:
+        from copy import deepcopy
+        report = replay(execute)
+        assert report['matched']==report['paired']==5
+        assert report['counts']['off']==report['counts']['on']
+        assert all(not v for v in report['differences'].values())
+        original = report['off']['chain']
+        assert [s['rule'] for s in original['steps']] == ['MP','MP']
+        assert [s['rule'] for s in report['on']['distinct']['steps']] == ['Revision','MP']
+        changed = deepcopy(original)
+        changed['answer'][0][2] += 1e-12
+        assert 'arithmetic' in differences(original,changed)
+        changed = deepcopy(original)
+        changed['answer'][1].reverse()
+        assert 'stamp-order' in differences(original,changed)
+        changed['answer'][1].append(99)
+        assert 'stamp' in differences(original,changed)
+        assert 'availability' in differences(original,report['off']['filtered'])
+        print('PASS paired proof replay and disagreement diagnostics')

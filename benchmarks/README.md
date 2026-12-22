@@ -173,3 +173,7 @@ Run the integration cases with both external solvers installed using the followi
 ```sh
 PYTHONPATH=tests .venv/import-check/bin/python -B -c 'import test_oracles; test_oracles.run()'
 ```
+
+## Logic and native proof benchmarks
+
+See [Probabilistic logic and native PLN controls](LOGIC.md) for the frozen friendship rings, possible-world comparisons, translation eligibility, paired PeTTa workloads and extension-off versus extension-on proof replay.
