@@ -1,3 +1,4 @@
+import eval_catalog
 import eval_changes
 import eval_paths
 import eval_ranking
@@ -71,5 +72,6 @@ def run(execute):
     eval_ranking.run(execute)
     eval_paths.run(execute)
     eval_changes.run(execute)
+    eval_catalog.run(execute)
     eval_stv.run(execute)
     test_stv.run(execute)

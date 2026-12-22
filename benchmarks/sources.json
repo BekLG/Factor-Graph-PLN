@@ -1,0 +1,150 @@
+{
+  "accessed": "2026-12-22",
+  "sources": [
+    {
+      "file": "asia.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/asia/asia.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "7d5e7b8549834824c1b05f367eb7860fa3fca3adaf3649f0c7be6035af197197",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, ASIA",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "alarm.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/alarm/alarm.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "f5860caa7137b5817e0c4f169cce0f1451ce6c246b96f5ce4fb4a8167993be29",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, ALARM",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "insurance.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/insurance/insurance.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "92bcecd1b85387726af564bf1b50cd400ddbbea1b017303cc54d4654e50a8971",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, INSURANCE",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "hailfinder.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/hailfinder/hailfinder.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "efa122a88c4b550569ec821c7879bed9007f2b1e012e1ea52ea26069c7f26099",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, HAILFINDER",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "andes.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/andes/andes.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "dc9cd41e8658c4fd2b96305cc60392224032f02934d27e43123a61c2eab9dab7",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, ANDES",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "pigs.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/pigs/pigs.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "618c72433d8814e5197f78938e9ef75cf91dfb9a7463952682b3703c8eef68f1",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, PIGS",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "link.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/link/link.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "5d09fd46f685fed1ba795f7cd944e1860938175c541826a2a342ffa5ec6ed1c5",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, LINK",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "munin.bif.gz",
+      "url": "https://www.bnlearn.com/bnrepository/munin/munin.bif.gz",
+      "version": "2026-12-22 BIF snapshot",
+      "sha256": "97e26c9dbf0635008434438084e94ca20250984b1c769f4666fed6bf912c3eae",
+      "attribution": "Marco Scutari, bnlearn Bayesian Network Repository, MUNIN",
+      "license": "Model license unspecified. Repository page CC BY-SA 3.0.",
+      "reference": "https://www.bnlearn.com/bnrepository/",
+      "format": "bif"
+    },
+    {
+      "file": "Tuning-MAR.zip",
+      "url": "https://ics.uci.edu/~dechter/uaicompetition/2022/TuningBenchmarks/MAR.zip",
+      "version": "2014 tuning via 2022",
+      "sha256": "3a05117fe976289aab9d6c04cae8385f57908ff6ca91b65ac970348fa19b619f",
+      "attribution": "UAI Inference Competition, UCI",
+      "license": "Unspecified on competition download page",
+      "reference": "https://uaicompetition.github.io/uci-2022/results/benchmarks/",
+      "format": "uai",
+      "task": "MAR"
+    },
+    {
+      "file": "Tuning-PR.zip",
+      "url": "https://ics.uci.edu/~dechter/uaicompetition/2022/TuningBenchmarks/PR.zip",
+      "version": "2014 tuning via 2022",
+      "sha256": "ede0dea2dc292a4e37d4a0445ccf4f397deed7f89efc8d6cce5c10b8a6224a57",
+      "attribution": "UAI Inference Competition, UCI",
+      "license": "Unspecified on competition download page",
+      "reference": "https://uaicompetition.github.io/uci-2022/results/benchmarks/",
+      "format": "uai",
+      "task": "PR"
+    },
+    {
+      "file": "Final-MAR.zip",
+      "url": "https://ics.uci.edu/~dechter/uaicompetition/2022/FinalBenchmarks/MAR.zip",
+      "version": "2022 final",
+      "sha256": "3cbe1f4f640bd0e4203186588bde3fcfb64039ab71c595dade9ae18b9a65608b",
+      "attribution": "UAI Inference Competition, UCI",
+      "license": "Unspecified on competition download page",
+      "reference": "https://uaicompetition.github.io/uci-2022/results/benchmarks/",
+      "format": "uai",
+      "task": "MAR"
+    },
+    {
+      "file": "Final-PR.zip",
+      "url": "https://ics.uci.edu/~dechter/uaicompetition/2022/FinalBenchmarks/PR.zip",
+      "version": "2022 final",
+      "sha256": "0cd9fca00d2b98cd537ff51684c0d03064b1b07418f077266ac2c5ede0cbd138",
+      "attribution": "UAI Inference Competition, UCI",
+      "license": "Unspecified on competition download page",
+      "reference": "https://uaicompetition.github.io/uci-2022/results/benchmarks/",
+      "format": "uai",
+      "task": "PR"
+    },
+    {
+      "file": "occupancy+detection.zip",
+      "url": "https://archive.ics.uci.edu/static/public/357/occupancy+detection.zip",
+      "version": "UCI 357, 2016",
+      "sha256": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+      "attribution": "Luis Candanedo, UCI Occupancy Detection",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "reference": "https://doi.org/10.24432/C5X01N",
+      "format": "occupancy"
+    },
+    {
+      "file": "02_more.html",
+      "url": "https://dtai.cs.kuleuven.be/problog/tutorial/tutslides/02_more.html",
+      "version": "2026-12-22 cyclic Friends and Smokers example",
+      "sha256": "4c879448f2f3278c2cd14528d5d9040680c16c39be89298ed043771ff4113055",
+      "attribution": "KU Leuven DTAI Research Group, ProbLog tutorials",
+      "license": "Example license unspecified on tutorial page",
+      "reference": "https://dtai.cs.kuleuven.be/problog/tutorial/tutslides/02_more.html",
+      "format": "problog",
+      "program_sha256": "8a690505f0593d6c054590d8852f2f43ff7963de28eca134ce1f899cb4b8c693"
+    }
+  ]
+}
