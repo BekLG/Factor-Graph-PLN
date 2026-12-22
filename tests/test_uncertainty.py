@@ -5,6 +5,7 @@ from unittest import TestCase
 def run(execute):
     from evaluation.trials import fixed, batch
     check = TestCase()
+    score_checks(check)
     controls = [fixed(n) for n in (2,10,100)]
     assert [sum(xs)/len(xs) for xs in controls] == [.5]*3
     with check.assertRaises(ValueError):
@@ -83,3 +84,30 @@ def run(execute):
         assert predictions[0]['plugin']['mean']==.25
         assert predictions[1]['jeffreys']['mean']==.25
         print('PASS PeTTa scalar, Jeffreys and propagated second moments')
+
+
+def score_checks(check):
+    from evaluation.uncertainty_scores import calibration, interval_stats, analyse
+    cal = calibration([0.,.25,1.],[0,1,1])
+    check.assertAlmostEqual(cal['brier'],.75**2/3)
+    check.assertAlmostEqual(cal['ece'],.25)
+    assert [x['count'] for x in cal['bins']]==[1,0,1,0,0,0,0,0,0,1]
+    with check.assertRaises(ValueError):
+        calibration([.2],[])
+    with check.assertRaises(ValueError):
+        calibration([float('nan')],[1])
+    with check.assertRaises(ValueError):
+        interval_stats([[.8,.2]],[.5])
+    stats = interval_stats([[.1,.6],[.1,.2]],[.1,.9])
+    check.assertAlmostEqual(stats['coverage'],.5)
+    check.assertAlmostEqual(stats['width'],.3)
+    from evaluation.catalog import ROOT
+    report = analyse(ROOT/'benchmarks',ROOT/'benchmarks')
+    assert report['all']['n']==270 and len(report['controls'])==9
+    assert report['all']['plugin']['variance_mae'] is None
+    assert report['all']['jeffreys']['interval'] is None
+    assert report['all']['propagated']['variance_mae'] < 1e-12
+    assert report['by_design']['independent']['jeffreys']['mean_mae']<1e-12
+    assert report['by_design']['shared']['jeffreys']['mean_mae']>0
+    check.assertAlmostEqual(report['controls']['shared-2-fixed']['covariance'],1/24)
+    print('PASS uncertainty calibration, interval coverage and mean substitution loss')

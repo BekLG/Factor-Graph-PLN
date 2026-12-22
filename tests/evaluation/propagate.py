@@ -116,3 +116,5 @@ def collect(execute,output):
     write(output,'uncertainty-predictions.json',dict(rows=rows, numpy=np.__version__,
           scipy=scipy.__version__,sha256=sha256(path.read_bytes()).hexdigest(),
           interval_draws=INTERVAL_DRAWS, uncertainty=dict(plugin=False,jeffreys=False,propagated=True)))
+    from .uncertainty_scores import report
+    report(ROOT/'benchmarks',output)

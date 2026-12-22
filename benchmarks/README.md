@@ -177,3 +177,7 @@ PYTHONPATH=tests .venv/import-check/bin/python -B -c 'import test_oracles; test_
 ## Logic and native proof benchmarks
 
 See [Probabilistic logic and native PLN controls](LOGIC.md) for the frozen friendship rings, possible-world comparisons, translation eligibility, paired PeTTa workloads and extension-off versus extension-on proof replay.
+
+## Second-order uncertainty
+
+See [the uncertainty controls](UNCERTAINTY.md) for the matched scalar and posterior calculations, evidence provenance, variance checks, credible intervals and predictive calibration.
