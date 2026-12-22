@@ -18,3 +18,24 @@ def run(execute):
     with check.assertRaises(ValueError):
         Variable('weather', ('wet','wet'))
     print('PASS ordered variables, factor provenance and evidence')
+    from fgscale.importers import bif, uai, logic
+    wet = """network rain {}
+    variable W { type discrete [2] { wet, dry }; }
+    variable F { type discrete [2] { no, yes }; }
+    probability (F | W) { (dry) .9,.1; (wet) .2,.8; }
+    probability (W) { table .4,.6; }"""
+    m = bif(wet, 'rain.bif')
+    assert m.factors[0].scope == ('W','F') and m.factors[0].values == (.2,.8,.9,.1)
+    with check.assertRaises(ValueError):
+        bif(wet.replace('(dry)','(wet)'), 'duplicate')
+    m = uai('MARKOV 2 2 2 1 2 1 0 4 0 2 3 0', 'tiny', '1 0 1')
+    assert m.factors[0].scope == ('1','0') and m.evidence == (('0',1),)
+    assert m.factors[0].values == (0,2,3,0)
+    with check.assertRaises(ValueError):
+        uai('MARKOV 1 2 1 1 0 2 1', 'truncated')
+    m = logic('0.3::a. b :- a. a :- b. c :- c. query(b). query(c).','cycle')
+    assert m.queries == ('b','c')
+    assert sum(f.values==(.7,.3) for f in m.factors)==1
+    with check.assertRaises(ValueError):
+        logic('0.2::a; 0.8::b. query(a).','unsupported')
+    print('PASS BIF labels, UAI scope order, evidence and positive logic syntax')

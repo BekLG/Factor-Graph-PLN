@@ -1,4 +1,4 @@
-"""Section 11.2.1 dataset preparation. Run from the repository root."""
+"""Section 11.2 dataset preparation. Run from the repository root."""
 import argparse
 from pathlib import Path
 import sys
@@ -9,10 +9,17 @@ from evaluation.catalog import acquire, download, registry, ROOT
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('fetch','verify','split','profile'))
+    parser.add_argument('action',choices=('fetch','verify','split','profile','import'))
     parser.add_argument('--cache',type=Path,default=ROOT/'.datasets')
     parser.add_argument('--output',type=Path,default=ROOT/'benchmarks')
+    parser.add_argument('--split',choices=('development','held-out'))
     args = parser.parse_args()
+    if args.action=='import':
+        from collections import Counter
+        from evaluation.imported import models
+        counts=Counter(row['task'] for row,model in models(args.cache,args.split))
+        print('Imported',dict(counts))
+        return
     for row in registry():
         path = acquire(row,args.cache,download if args.action=='fetch' else None)
         print('verified',path.name,flush=True)
