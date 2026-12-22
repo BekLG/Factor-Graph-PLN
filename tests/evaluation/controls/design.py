@@ -232,5 +232,22 @@ def plan(directory, folder):
     return meta
 
 
+def inputs(row, records, mapping, clean):
+    s,c = mapping
+    links = []
+    for i in row['ids']:
+        source = (i-1)%101295+1
+        f = records[source]
+        audit_predicate(f['rel'])
+        if clean and f['kind'] == 'HasProperty':
+            continue
+        strength = 0. if i in row.get('zeros',()) else float(s[source])
+        conf = f['c'] if c is None else float(c[source])
+        if row.get('op') == 'revise' and i==row['change']:
+            strength, i = .5*strength, 202590+i
+        links.append([i,f['x'],f['y'],strength,conf])
+    return links
+
+
 def selected(x,y,export):
     return admit(x,y,[(i,a,b) for i,rel,a,b,_ in export if rel=='IsA'])

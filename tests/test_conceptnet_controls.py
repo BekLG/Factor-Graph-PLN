@@ -1,6 +1,101 @@
 """Independent fixtures for the optional ConceptNet extension. Run with unittest."""
+import os
 import unittest
+from concurrent.futures import ThreadPoolExecutor
 
+from evaluation.controls.engines import Worker, prepare, validate
+from evaluation.controls.design import schedules, assign, admit, audit_predicate
+
+A, B, C = '0', '2_pencil', 'STV'
+CHAIN = [[1, A, B, 1., .9091], [2, B, C, 1., .9091]]
+
+
+def job(links=CHAIN, typed=False, goal=C, **options):
+    return prepare(A, goal, links, typed, **options)
+
+
+class Design(unittest.TestCase):
+    def test_spelling(self):
+        for rel in ['ISA', 'isa', 'isA', 'is_a', 'Inheritance', 'Implication', 'UsedFor', 'Unknown']:
+            with self.assertRaises(ValueError):
+                audit_predicate(rel)
+        self.assertEqual(audit_predicate('IsA'), 'IsA')
+        self.assertFalse(admit(A, C, []))
+        self.assertFalse(admit(A, C, CHAIN[1:]))
+        self.assertTrue(admit(A, C, CHAIN))
+        with self.assertRaises(ValueError):
+            job(CHAIN + [[1, A, C, .1, .1]])
+        with self.assertRaises(ValueError):
+            job([[0, A, B, 1., 1.]])
+
+class Engines(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.workers = {}
+        for arm in ['PLN', 'Jeffreys', 'Plugin'] + (['Roman'] if os.getenv('ROMAN') else []):
+            cls.workers[arm] = Worker(arm)
+            cls.addClassCleanup(cls.workers[arm].close)
+
+    def test_arithmetic_and_isolation(self):
+        half = [[i, a, b, .5, c] for i, a, b, s, c in CHAIN]
+        for arm, w in self.workers.items():
+            with self.subTest(arm=arm):
+                jobs = [job(), job(half), job(CHAIN[:1]), job(), job(CHAIN[:1], goal=B),
+                        job(CHAIN[::-1]), job(CHAIN + [CHAIN[-1]]),
+                        job([[5, B, A, 1., .9], CHAIN[1]]), job([[6,A,C,0.,.9]])]
+                rows = w.run(jobs)
+                self.assertAlmostEqual(rows[0]['score'], .9120747025 if arm == 'Jeffreys' else 1., places=8)
+                self.assertAlmostEqual(rows[1]['score'], .26, places=8)
+                self.assertIsNone(rows[2]['score'])
+                self.assertEqual(rows[0]['raw'], rows[3]['raw'])
+                self.assertAlmostEqual(rows[4]['score'], .95455 if arm == 'Jeffreys' else 1., places=8)
+                for index in (5, 6):
+                    self.assertAlmostEqual(rows[0]['score'], rows[index]['score'], places=8)
+                if arm in ('Roman', 'PLN'):
+                    self.assertIsNone(rows[7]['score'])
+                    self.assertTrue(rows[0]['valid'])
+                    self.assertEqual(sorted(rows[0]['stamps']), [0,1,2])
+                if arm == 'PLN':
+                    self.assertAlmostEqual(rows[0]['confidence'], .9091**2)
+                    self.assertAlmostEqual(rows[1]['confidence'], .125*.9091**2)
+                if arm in ('Plugin','Jeffreys'):
+                    self.assertEqual(rows[0]['scopes'], [['X0'],['X0','X1'],['X1','X2']])
+                self.assertLess(rows[8]['score'] or 0, .5)
+
+    def test_diamond_cycle_conflict_and_classes(self):
+        diamond = CHAIN + [[3,A,'D',1.,.9],[4,'D',C,1.,.9]]
+        shared = diamond + [[5,C,'end',1.,.9]]
+        for arm, w in self.workers.items():
+            rows = w.run([job(diamond), job(shared, goal='end'), job(CHAIN+[[3,C,A,1.,.9]]),
+                          job(CHAIN+[[4,B,C,0.,.9091]]), job(typed=True), job(CHAIN[1:], True)])
+            for row in rows[:3]:
+                self.assertGreater(row['score'], .5)
+            if arm == 'PLN':
+                self.assertIsNone(rows[4]['score'])  # No concept marginals
+            else:
+                self.assertGreater(rows[4]['score'], .5)
+            if arm in ('Roman', 'PLN'):
+                self.assertIsNone(rows[5]['score'])
+            if arm == 'Plugin':
+                self.assertAlmostEqual(rows[3]['score'], .5, places=8)
+
+    def test_parallel(self):
+        def query(s):
+            with Worker('PLN') as w:
+                return w.run([job([[99,A,C,s,.5]])])[0]['score']
+        with ThreadPoolExecutor(2) as pool:
+            self.assertEqual(list(pool.map(query, [.25, .75])), [.25, .75])
+
+class Provenance(unittest.TestCase):
+    def test_two_routes_share_only_condition(self):
+        from evaluation.controls.engines import wire
+        j = job(CHAIN+[[3,A,'D',.9,.9],[4,'D',C,.9,.9]])
+        q = wire('Roman', j, 0)
+        proof = ['merge/revision', ['by','e2',['by','e1','e0']], ['by','e4',['by','e3','e0']]]
+        row = dict(raw=[[':', proof,q['goal'],['STV',1.,.9]]], metrics=[], loaded=[1]*5)
+        self.assertTrue(validate('Roman',j,q,row)['valid'])
+        proof[2] = proof[1]
+        self.assertFalse(validate('Roman',j,q,row)['disjoint'])
 
 class Selection(unittest.TestCase):
     def test_export_is_not_an_assigned_link(self):
@@ -9,6 +104,23 @@ class Selection(unittest.TestCase):
         self.assertTrue(selected('car','color',export))
         self.assertFalse(selected('car','color',export[1:]))
         self.assertFalse(selected('car','color',[(1,'isa','car','red',.9),export[1]]))
+
+class Semantics(unittest.TestCase):
+    def test_property_ambiguity_and_templates(self):
+        from evaluation.controls.design import inputs,admit
+        records={1:dict(x='car',y='red',kind='HasProperty',rel='IsA',c=.91),
+                 2:dict(x='red',y='color',kind='IsA',rel='IsA',c=.91)}
+        m=assign('S0')
+        for clean in (True,False):
+            self.assertEqual(admit('car','color',inputs(dict(ids=[1,2]),records,m,clean)),not clean)
+        records[1].update(x='salmon',kind='IsA')
+        self.assertTrue(admit('salmon','color',inputs(dict(ids=[1,2]),records,m,True)))
+        overlap=inputs(dict(ids=[1,2,2]),records,assign('S3-1'),True)
+        self.assertEqual(overlap[1],overlap[2])
+        conflict=inputs(dict(ids=[1,2,101297],zeros=[101297]),records,assign('S3-1'),True)
+        self.assertEqual(conflict[2][3],0)
+        self.assertEqual(conflict[1][4],conflict[2][4])
+        self.assertNotEqual(conflict[1][0],conflict[2][0])
 
 class Recovery(unittest.TestCase):
     def test_marker_requires_identity_content_and_count(self):
@@ -39,3 +151,22 @@ class Recovery(unittest.TestCase):
             with patch('subprocess.run',side_effect=FileNotFoundError('notify-send')):
                 self.assertFalse(notify(root,'BLOCKED','diagnostics'))
             self.assertIn('BLOCKED',(root/'events.jsonl').read_text())
+
+class Exact(unittest.TestCase):
+    def test_compiled_chain_by_enumeration(self):
+        from itertools import product
+        from evaluation.controls.engines import wire
+        for arm in ('Jeffreys','Plugin'):
+            with Worker(arm) as worker:
+                for s,c in [(.5,.1),(1.,.9091),(.71839274235618,.38246149521349)]:
+                    links=[[i,x,y,s,c] for i,x,y,*_ in CHAIN]
+                    j=job(links,debug=True)
+                    row=worker.run([j])[0]
+                    self.assertEqual(wire(arm,j,1)['kb'][1][1][1],['stv',s,c])
+                    t=s if arm=='Plugin' else .5+c*(s-.5)
+                    self.assertAlmostEqual(row['tables'][1][2][1][1],t,places=14)
+                    mass=[0.,0.]
+                    for b,y in product((0,1),repeat=2):
+                        p=t if b else .02
+                        mass[y]+=(t if b else 1-t)*(p if y else 1-p)
+                    self.assertAlmostEqual(row['score'],mass[1]/sum(mass),places=8)
