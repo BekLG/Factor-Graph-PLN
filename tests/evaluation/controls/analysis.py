@@ -266,3 +266,69 @@ def update_summary(root):
                     max_error=max(a['error'] for a in rows),drift=sum(a['error']>1e-8 for a in rows),
                     nonconvergence=sum(a['warm_state']!='Converged' or a['cold_state']!='Converged' for a in rows)))
     write(dest/'updates.csv',summary)
+
+
+def timing(root):
+    dest = root/'analysis'
+    result,curves = [],[]
+    from .pilot import ARMS
+    for stage in ('prefix101295','cap128'):
+        indexed = {r['id']:r for r in table(root,stage)}
+        for arm in ARMS:
+            trials = [r for n in range(3) for r in read_rows(dest/f'repeat-{n}-{arm}-{stage}.gz')]
+            times = [r['compile_ms']+r['solve_ms']+indexed[r['id']]['lookup_ms'] for r in trials]
+            measurement = dict(stage=stage,arm=arm,calls=len(trials),unique=len({r['id'] for r in trials}),
+                cold_load_s=trials[0]['batch']['load'],median_ms=median(times),
+                p95_ms=float(np.percentile(times,95)),compile_ms=median(r['compile_ms'] for r in trials),
+                solve_ms=median(r['solve_ms'] for r in trials),extract_ms=median(r['extract_ms'] for r in trials),
+                peak_mib=max(r['batch']['rss'] for r in trials)/2**20,
+                increment_mib=max(r['batch']['rss']-r['batch']['base'] for r in trials)/2**20)
+            result.append(measurement)
+            for budget in (.5,1,2,5,10,20,50,100,200,1000):
+                hits = sum(t<=budget and r['status']=='answer' and r['score']>=.5
+                           for t,r in zip(times,trials))
+                curves.append(dict(stage=stage,arm=arm,ms=budget,accepted=hits,
+                                   calls=len(times),attempts=300))
+    write(dest/'repeats.csv',result)
+    write(dest/'latency_curves.csv',curves)
+
+
+def resources(root):
+    """Batch wall includes wire preparation, process fork and reading results."""
+    m = json.loads((root/'matrix.json').read_text())
+    dest = root/'analysis'
+    groups = defaultdict(list)
+    for ci,c in enumerate(m['cells']):
+        for off in range(0,len(c['indices']),CHUNK):
+            marker = root/'extensions'/f'{ci:05}-{off:04}.json'
+            data = json.loads(marker.read_text())
+            groups[c['stage'],c['rep'],c['arm']].append(data)
+    rows = []
+    for (stage,rep,arm),data in groups.items():
+        n = sum(x['n'] for x in data)
+        stats = [x['stats'] for x in data]
+        wall = sum(x['wall'] for x in stats)
+        cold = median(x['load'] for x in stats)
+        rows.append(dict(stage=stage,rep=rep,arm=arm,n=n,batches=len(data),
+                         worker_seconds=wall,warm_per_s=n/wall,
+                         cold_first_batch_per_s=data[0]['n']/(cold+stats[0]['wall']),
+                         median_load_s=cold,peak_rss_mib=max(x['rss'] for x in stats)/2**20,
+                         increment_mib=max(x['rss']-x['base'] for x in stats)/2**20,
+                         prep_s=sum(x['prep'] for x in stats),
+                         encode_and_checkpoint_s=sum(x['elapsed']-x['stats']['wall'] for x in data)))
+    write(dest/'resources.csv',rows)
+    retrieval = []
+    for b in json.loads((root/'plan/design.json').read_text())['builds']:
+        if b['name']=='edits':
+            continue
+        cases = table(root,b['name'])
+        for p in ['','class_']:
+            retrieval.append(dict(**b,typed=bool(p),n=len(cases),
+                two=sum(r[p+'two']>0 for r in cases),
+                selected=sum(r[p+'selected'] for r in cases),
+                reachable=sum(r[p+'reachable'] for r in cases),
+                lookup_ms=median(r['lookup_ms'] for r in cases),
+                join_ms=median(r[p+'join_ms'] for r in cases),
+                selected_walk_ms=median(r[p+'walk_ms'] for r in cases),
+                full_walk_ms=median(r[p+'ceiling_ms'] for r in cases)))
+    write(dest/'retrieval.csv',retrieval)

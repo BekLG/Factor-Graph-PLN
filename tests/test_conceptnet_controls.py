@@ -133,6 +133,16 @@ class Diagnostics(unittest.TestCase):
         self.assertLess(max(r['error'] for r in out),1e-8)
         self.assertEqual(out[0]['cold'],out[-1]['warm'])
 
+    def test_ranking_denominators(self):
+        from evaluation.controls.analysis import judge
+        rows=[dict(x='a',kind=k,label=l,score=s) for k,l,s in [
+            ('positive',1,.8),('negative',0,None),('hard',0,.8),('unknown',None,1.)]]
+        result=judge(rows)
+        self.assertEqual((result['tp'],result['fp'],result['tn'],result['abstain']),(1,1,0,1))
+        self.assertEqual(result['mrr'],.75)
+        self.assertEqual(result['precision'],.5)
+        self.assertIsNone(judge([dict(r,score=None) for r in rows])['precision'])
+
 @unittest.skipUnless(os.getenv('ROMAN'), 'set ROMAN to the pinned comparison checkout')
 class LiveEdit(unittest.TestCase):
     def test_warm_and_rebuilt(self):
@@ -172,6 +182,14 @@ class Semantics(unittest.TestCase):
         self.assertEqual(conflict[2][3],0)
         self.assertEqual(conflict[1][4],conflict[2][4])
         self.assertNotEqual(conflict[1][0],conflict[2][0])
+
+class Metrics(unittest.TestCase):
+    def test_process_counter_is_not_per_query(self):
+        from evaluation.controls.analysis import per_query
+        rows=[dict(metrics=dict(expansions=n)) for n in [3,6,10]]
+        self.assertEqual([r['expansions'] for r in per_query(rows)],[3,3,4])
+        self.assertEqual([r['expansions'] for r in per_query(rows[:1])],[3])
+        self.assertEqual(rows[-1]['metrics']['expansions'],10)
 
 class Recovery(unittest.TestCase):
     def test_marker_requires_identity_content_and_count(self):
