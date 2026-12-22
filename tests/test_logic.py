@@ -61,3 +61,23 @@ def run(execute):
         assert observed['filtered']['status'] == 'retrieval-miss'
         assert observed['exhausted']['status'] == 'inference-failure'
         print('PASS native STVs, repeated IDs, overlap and missing proofs')
+    from evaluation.translation import translate
+    from fgscale.importers import bif, uai, logic
+    source = """variable Rain { type discrete [2] { no, yes }; }
+    variable Flood { type discrete [2] { no, yes }; }
+    probability (Rain) { table .4,.6; }
+    probability (Flood | Rain) { (no) .98,.02; (yes) .2,.8; }"""
+    model = bif(source,'control')
+    native = (Premise(('X0',),.6,.5,1),Premise(('X0','X1'),.8,.75,2))
+    unary = uai('MARKOV 1 2 1 1 0 2 2 3','unary')
+    fact = logic(tiny()['fact'],'fact')
+    assert translate('BIF',model,native)['goal']=='X1'
+    assert translate('MAR',unary,native[:1])['goal']=='X0'
+    assert translate('ProbLog',fact,native[:1])['goal']=='X0'
+    for task,m,ps in [('PR',unary,native), ('MAR',unary,()), ('BIF',model,()),
+                      ('BIF',bif(source.replace('.98,.02','1,0'),'bad'),native),
+                      ('ProbLog',logic(tiny()['diamond'],'d'),native),
+                      ('MAR',unary,(Premise(('X0',),.5,.5,1),))]:
+        rejection = translate(task,m,ps)
+        assert rejection['status']=='unsupported' and rejection['reason']
+    print('PASS native translation eligibility and unsupported requests')

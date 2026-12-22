@@ -9,3 +9,16 @@ Only explicitly authored premises supply native STVs. In [premises.py](../tests/
 For an antecedent of strength p and confidence c and implication of strength q and confidence d, the pinned modus ponens rule returns strength pq + 0.02(1−p) and confidence pqcd. This strength has a forward binary conditional interpretation when the other conditional row is exactly 0.02. A ProbLog rule requiring its antecedent has zero support when that antecedent is false. The ordinary ProbLog chain therefore has different semantics. Multiple proofs sharing a switch cannot be treated as independent reports or combined by adding their probabilities.
 
 A probability or a Markov weight provides no native confidence, sample count or evidence provenance. The native controls use authored confidence without claiming a trial-count interpretation. A graph posterior is never inserted as another native observation.
+
+## Vanilla comparison eligibility
+
+The [adapter](../tests/evaluation/translation.py) checks a proposed mapping against a separate, explicitly authored premise list. It never creates confidence or stamp values. All native symbols refer to a single context and tick. Index 1 denotes the event being queried. A missing premise list, incompatible strength, repeated primitive stamp, mixed snapshot or unsupported structure excludes the request with a reason.
+
+| Input | Admitted mapping | Exclusions |
+|---|---|---|
+| BIF | Binary root X0 and child X1 in declaration order. The root premise carries P(X0=1). The implication carries P(X1=1 given X0=1). The false row must give .02. Query X1. A root observation replaces the prior with an authored hard fact for that state. | Reverse conditioning, other conditional rows, multistate variables and larger graphs |
+| UAI MAR | One unobserved binary variable with one unary potential. Match its normalized state-1 mass to an authored X0 fact and query X0. | Interacting factors, observations and zero mass |
+| UAI PR | None | Native PLN has no log partition query |
+| ProbLog | One direct ground Bernoulli choice matched to an authored X0 fact and queried directly | Combining proofs, recursion and ordinary conditional implications |
+
+Only strength is comparable to a state probability here. Native confidence and provenance are checked separately. All public inputs lacking authored metadata remain in the coverage denominator. Tiny positive controls establish compatibility on the specified subset only.
