@@ -28,6 +28,15 @@ class Design(unittest.TestCase):
         with self.assertRaises(ValueError):
             job([[0, A, B, 1., 1.]])
 
+    def test_sidecars(self):
+        import numpy as np
+        self.assertEqual(len(schedules()), 43)
+        s2, s3 = assign('S2-3'), assign('S3-3')
+        self.assertEqual(s2[1][21], s3[1][21])
+        self.assertNotEqual(s3[0][21], s3[1][21])
+        self.assertEqual(assign('wide-2')[0][21], np.random.default_rng(2).uniform(0, 1, 101296)[21])
+
+
 class Engines(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -104,6 +113,14 @@ class Selection(unittest.TestCase):
         self.assertTrue(selected('car','color',export))
         self.assertFalse(selected('car','color',export[1:]))
         self.assertFalse(selected('car','color',[(1,'isa','car','red',.9),export[1]]))
+
+class Diagnostics(unittest.TestCase):
+    def test_stamped_replay_and_no_double_use(self):
+        from evaluation.controls.diagnostics import replay
+        self.assertEqual(replay(A,C,CHAIN,[0,1,2]), (1.,.9091**2))
+        self.assertIsNone(replay(A,C,CHAIN,[0,1,1,2]))
+        self.assertIsNone(replay(A,C,CHAIN,[0,1]))
+        self.assertIsNone(replay(A,'other',CHAIN,[0,1,2]))
 
 class Semantics(unittest.TestCase):
     def test_property_ambiguity_and_templates(self):

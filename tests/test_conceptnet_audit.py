@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from unittest.mock import Mock
 
-from evaluation.controls import assurance as audit
+from evaluation.controls import assurance as audit, report
 
 
 class Recovery(unittest.TestCase):
@@ -72,3 +72,13 @@ class Recovery(unittest.TestCase):
         audit.balance(10,6,3,1)
         with self.assertRaises(ValueError):
             audit.balance(10,6,3,0)
+
+    def test_measurements(self):
+        row = dict(arm='PLN',rep='R1',n='10',hit='4',answered='7',invoked='9')
+        self.assertIn('40.00%',report.line(row))
+        row['hit']='9'
+        self.assertIn('90.00%',report.line(row))
+        row.update(rep='R2')
+        self.assertIn('unsupported',report.line(row))
+        with self.assertRaises(FileNotFoundError):
+            report.build(self.root)
