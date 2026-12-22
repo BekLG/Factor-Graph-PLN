@@ -1,3 +1,4 @@
+import test_imports
 import eval_structure
 import eval_splits
 import eval_catalog
@@ -77,5 +78,6 @@ def run(execute):
     eval_catalog.run(execute)
     eval_splits.run(execute)
     eval_structure.run(execute)
+    test_imports.run(execute)
     eval_stv.run(execute)
     test_stv.run(execute)
