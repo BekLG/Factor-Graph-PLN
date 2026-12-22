@@ -3,7 +3,8 @@ import gzip
 import json
 from zipfile import ZipFile
 
-from fgscale.importers import bif, logic, uai
+from fgscale.importers import bif, logic
+from .uai_io import Request
 from .catalog import acquire, fixture, registry, ROOT
 
 
@@ -27,5 +28,4 @@ def models(cache, split=None, task=None):
             yield row,logic(fixture(path.read_text()).decode(),row['id'])
         else:
             with ZipFile(path) as z:
-                member = row['member']
-                yield row,uai(z.read(member).decode(),row['id'],z.read(member+'.evid').decode())
+                yield row,Request.load(row, z).model

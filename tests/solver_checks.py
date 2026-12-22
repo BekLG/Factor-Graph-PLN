@@ -1,3 +1,4 @@
+import test_uai
 import test_bayes
 import test_imports
 import eval_structure
@@ -81,5 +82,6 @@ def run(execute):
     eval_structure.run(execute)
     test_imports.run(execute)
     test_bayes.run()
+    test_uai.run()
     eval_stv.run(execute)
     test_stv.run(execute)
