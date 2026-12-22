@@ -87,9 +87,12 @@ def describe(rows):
 
 
 def prepare(cache,output):
-    report = {}
+    from .sensor_stream import manifest
+    report, partitions = {},{}
     for clock,align in [('raw',False),('aligned',True)]:
         parts = load(cache,align)
+        partitions[clock] = parts
         report[clock] = {name:{s:describe(rows) for s,rows in splits.items()}
                          for name,splits in parts.items()}
     write(output,'occupancy-splits.json',report)
+    manifest(partitions,output)
