@@ -94,3 +94,31 @@ def run(execute):
                 assert entry['status']=='matched'
             check.assertAlmostEqual(entry['graph'],expected)
         print('PASS PeTTa strength and graph marginal versus rational enumeration')
+    from evaluation.logic_pairs import pairs, coverage
+    assert coverage()['public']['PR']['reason'].startswith('PLN.Query')
+    if execute:
+        rows = pairs(execute)
+        assert len(rows)==12
+        for row in rows:
+            for arm in ('vanilla','graph'):
+                stats = row[arm]
+                assert all(stats[k]>=0 for k in ('translation_ms','preparation_ms','query_ms'))
+            if row['evidence']==(('Rain',0),):
+                assert row['vanilla']['status']=='abstention'
+            else:
+                check.assertAlmostEqual(row['vanilla']['strength'],row['graph']['strength'])
+        for start in (0,4):
+            base,warm,add,retract = rows[start:start+4]
+            assert [r['phase'] for r in rows[start:start+4]] == ['fresh','warm','add','retract']
+            for arm in ('vanilla','graph'):
+                assert base[arm]['answer']==warm[arm]['answer']==retract[arm]['answer']
+            assert add['evidence'] and not retract['evidence']
+        assert all(r[arm]['status']=='timeout' for r in pairs(execute,0)
+                   for arm in ('graph','vanilla'))
+        print('PASS paired native and graph fresh, warm, addition and retraction')
+    from evaluation.logic_pairs import summarize
+    totals = summarize([{'vanilla':{'status':'abstention'},'graph':{'status':'ok'}},
+                        {'vanilla':{'status':'timeout'},'graph':{'status':'timeout'}}])
+    assert totals['vanilla']=={'abstention':1,'timeout':1}
+    assert totals['graph']=={'ok':1,'timeout':1}
+    assert sum(r['count'] for r in coverage()['public'].values()) == 243
