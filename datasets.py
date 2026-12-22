@@ -9,16 +9,20 @@ from evaluation.catalog import acquire, download, registry, ROOT
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('fetch','verify','split'))
+    parser.add_argument('action',choices=('fetch','verify','split','profile'))
     parser.add_argument('--cache',type=Path,default=ROOT/'.datasets')
     parser.add_argument('--output',type=Path,default=ROOT/'benchmarks')
     args = parser.parse_args()
     for row in registry():
         path = acquire(row,args.cache,download if args.action=='fetch' else None)
         print('verified',path.name,flush=True)
-    if args.action=='split':
+    if args.action in ('split','profile'):
         from evaluation.splits import inventory,write
-        write(args.output,'splits.json',inventory(registry(),args.cache))
+        manifest=inventory(registry(),args.cache)
+        write(args.output,'splits.json',manifest)
+        if args.action=='profile':
+            from evaluation.structure import profiles
+            write(args.output,'profiles.json',profiles(args.cache,manifest))
 
 
 if __name__=='__main__':
