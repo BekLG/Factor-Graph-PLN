@@ -90,3 +90,26 @@ Run `python3 -B run.py ranking results/budgets-repeat --dataset /tmp/conceptnet.
 At cap 128, native strength and BP probability use a 0.5 threshold. Coverage counts answers among the 36 judged cases. Unknowns are omitted and missed positives reduce recall. Rank only answered, judged candidates by score rounded to eight decimals. Average first-positive rank metrics over uniform tie permutations, scoring zero when no positive was returned. Hits@3 measures positive coverage here because there are only three judged candidates per source.
 
 BP accepted all 12 hard negatives and native accepted 11. Both missed all 12 easy negatives at retrieval, which is abstention rather than successful negative reasoning. This targeted ambiguity probe is too small and deliberately adversarial to estimate population accuracy.
+
+### Depth, multiple paths and conflicting evidence
+
+Run `python3 -B run.py paths results/budgets-repeat --dataset /tmp/conceptnet.metta`. This controlled experiment gives both mappings the same known support, bypassing retrieval. For each depth we enumerate up to two distinct simple paths per simultaneously hidden positive, in source file order. We randomly select up to 30 eligible pairs with seed 1977 plus depth. The two-path condition adds the second path to the first, including shared edges only once. The 144 depth-specific queries can repeat across depths.
+
+| Depth | Queries | Pairs sharing edges | Mean clean Jeffreys score, one path | Two paths |
+|---:|---:|---:|---:|---:|
+| 2 | 30 | 0 | .914 | .991 |
+| 3 | 24 | 14 | .873 | .976 |
+| 4 | 30 | 18 | .840 | .959 |
+| 5 | 30 | 18 | .803 | .950 |
+| 8 | 30 | 28 | .713 | .884 |
+
+Both arms use STV.compile and the same BP settings and deadline as the budget sweep. Plugin uses the revised strength directly. Jeffreys blends it with 0.5 using confidence. Plugin gave a mean clean score of 1 at every depth. Repeating the final premise of the first path with its original stamp changed neither solver's score in any of the 288 cases. Adding an opposite report with a distinct stamp and equal confidence lowered average scores to .688 and .583 respectively. Of the Plugin scores, 180 were within 1e-8 of 0.5. The [summary](results/budgets/paths.csv) retains both the original threshold and a post hoc tie band for this sensitivity.
+
+| Probability of flipping each unique strength to zero | Plugin hits / 288 | Jeffreys hits / 288 |
+|---:|---:|---:|
+| 5% | 252 | 224 |
+| 10% | 201 | 152 |
+| 20% | 135 | 86 |
+| 30% | 84 | 47 |
+
+The same random uniforms determine flips across mappings and corruption rates. Hits require convergence and score ≥ 0.5. Over 2,016 cases each, Plugin reached the iteration limit 22 times and Jeffreys twice. There were no deadline misses. Plugin retained more positives under corruption, but this positive-only stress test cannot detect overprediction. Depth groups also differ in composition. The [raw records](results/budgets/paths.json.gz) retain links, stamps, scores and timing for all 4,032 runs.

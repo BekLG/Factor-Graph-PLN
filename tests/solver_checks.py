@@ -1,3 +1,4 @@
+import eval_paths
 import eval_ranking
 import eval_budgets
 import eval_conceptnet
@@ -67,5 +68,6 @@ def run(execute):
     eval_conceptnet.run(execute)
     eval_budgets.run(execute)
     eval_ranking.run(execute)
+    eval_paths.run(execute)
     eval_stv.run(execute)
     test_stv.run(execute)
