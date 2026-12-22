@@ -1,0 +1,4 @@
+numpy==2.4.6
+problog==2.3.0
+pyAgrum==3.5.1
+pygms==0.4.1

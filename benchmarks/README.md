@@ -39,3 +39,44 @@ Run `python3 datasets.py split` after verification. Use `--output PATH` to regen
 | PIGS | 441 | 806 | 152 | 12 |
 | LINK | 724 | 1,738 | 412 | 19 |
 | MUNIN | 1,041 | 1,843 | 357 | 8 |
+
+## Common factor graph importers
+
+After fetching the sources, run `python3 datasets.py import --split development` to validate the development set. Omit the split to stream every included model through the importer. This step uses the standard library and does no inference.
+
+```python
+from fgscale.importers import uai
+
+model = uai("MARKOV 2 2 3 1 2 1 0 6 1 2 3 4 5 6", "example", "1 0 1")
+assert model.factors[0].scope == ("1", "0")
+assert model.project("dense")[0][2] == [[1, 2], [3, 4], [5, 6]]
+```
+
+Each model retains its source ID, ordered state labels, factor identifiers, scopes, zero-based evidence and query names. The final axis varies fastest. Conditional tables put the child last and must sum to one per row within 10⁻⁶. The importer retains source weights, including zeros and unnormalized Markov potentials. A positive weight that underflows to zero fails validation.
+
+- `bif(text, source)` reads discrete networks with unquoted labels and explicit parent rows or child-fastest tables. Labeled rows can arrive out of order.
+- `uai(text, source, evidence="0")` reads dense MARKOV and BAYES inputs with a single evidence assignment.
+- `logic(text, source)` supports finite positive, function-free probabilistic facts and rules such as Friends and Smokers. Use lowercase predicate names, constants or uppercase rule variables, conjunctions and ground queries with optional `_` wildcards. Each ground probabilistic clause has one shared switch. Recursion starts from false and unrolls to the least fixed point. Negation, annotated disjunctions and built-ins are outside this subset. Grounding enumerates substitutions and is intended for small programs.
+
+Use `model.project()` for PeTTa records. It retains dense or sparse storage by default. Pass `"dense"` or `"sparse"` to force a layout for source tables. Missing sparse entries have zero weight. Projection adds unary evidence and unit factors for isolated variables. Use `model.symbols` to translate dataset identifiers to safe solver names. Import does not assign STV confidence or evidence stamps to external potentials.
+
+### Independent checks
+
+The optional comparison uses Python 3.11 and writes [import-check.json](import-check.json). Use `--output PATH` for a separate results directory.
+
+```sh
+python3.11 -m venv .venv/import-check
+.venv/import-check/bin/python -m pip install -r benchmarks/requirements-import.txt
+.venv/import-check/bin/python datasets.py compare
+```
+
+| Source | Reference | Included entries | Values checked | Maximum absolute difference |
+|---|---|---:|---:|---:|
+| BIF | pyAgrum | 8 | 135,614 | 0 |
+| UAI MAR | pyGMs | 208 | 4,863,775 | 0 |
+| UAI PR | pyGMs | 317 | 12,207,010 | 0 |
+| Friends and Smokers | ProbLog | 1 | 28 queries | 1.11 × 10⁻¹⁶ |
+
+For BIF we compare ordered state labels and reindex reference tensors by variable name. Structural zeros must agree exactly and the absolute tolerance is 10⁻⁶. For UAI we compare evidence assignments and require exact equality after aligning scope axes. We selected pyGMs because pyAgrum 3.5.1 returned a different assignment of weights for factor 10 (zero-based) of tuning MAR Pedigree_11. The file declares scope (9, 8, 10). For states (0, 0, 1) the file and pyGMs give zero, while the pyAgrum tensor indexed by name gives 0.5.
+
+For the development logic fixture we enumerate upstream switch assignments independently for each compiled query and compare against ProbLog with absolute tolerance 10⁻¹². These checks measure import fidelity. They include no held-out inference or solver accuracy measurements.

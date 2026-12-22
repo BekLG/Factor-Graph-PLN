@@ -97,3 +97,20 @@ def run(execute):
     with check.assertRaises(ValueError):
         logic('a. query(a). query(absent).','unknown query')
     print('PASS large tiny-weight graph and missing query rejection')
+    from evaluation.import_check import align
+    # Foreign axes [B,A] must become [A,B] before comparison.
+    assert list(align(('A','B'),(2,3),('B','A'),[1,4,2,5,3,6]))==[1,2,3,4,5,6]
+    with check.assertRaises(ValueError):
+        list(align(('A','B'),(2,3),('B','C'),[1,4,2,5,3,6]))
+    from evaluation.import_check import compare_uai
+    from types import SimpleNamespace
+    pedigree=uai('MARKOV 3 2 2 2 1 3 1 0 2 8 1 0 .5 .5 .5 .5 .1 .9','pedigree')
+    class Table:
+        shape=(2,2,2)
+        def ravel(self):
+            return [1,0,.5,.5,.5,.5,.1,.9]
+    ref=SimpleNamespace(vars=(0,1,2),table=Table())
+    assert compare_uai(pedigree,[ref])==(8,0)
+    ref.vars=(2,0,1)
+    with check.assertRaises(ValueError):
+        compare_uai(pedigree,[ref])

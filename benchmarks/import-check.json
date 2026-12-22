@@ -1,0 +1,3214 @@
+{
+  "versions": {
+    "pyagrum": "3.5.1",
+    "problog": "2.3.0",
+    "numpy": "2.4.6",
+    "pygms": "0.4.1"
+  },
+  "rows": [
+    {
+      "id": "asia.bif.gz",
+      "task": "BIF",
+      "checked": 36,
+      "error": 0.0
+    },
+    {
+      "id": "alarm.bif.gz",
+      "task": "BIF",
+      "checked": 752,
+      "error": 0.0
+    },
+    {
+      "id": "insurance.bif.gz",
+      "task": "BIF",
+      "checked": 1419,
+      "error": 0.0
+    },
+    {
+      "id": "hailfinder.bif.gz",
+      "task": "BIF",
+      "checked": 3741,
+      "error": 0.0
+    },
+    {
+      "id": "andes.bif.gz",
+      "task": "BIF",
+      "checked": 2314,
+      "error": 0.0
+    },
+    {
+      "id": "pigs.bif.gz",
+      "task": "BIF",
+      "checked": 8427,
+      "error": 0.0
+    },
+    {
+      "id": "link.bif.gz",
+      "task": "BIF",
+      "checked": 20502,
+      "error": 0.0
+    },
+    {
+      "id": "munin.bif.gz",
+      "task": "BIF",
+      "checked": 98423,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Alchemy_11.uai",
+      "task": "MAR",
+      "checked": 4080,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/CSP_11.uai",
+      "task": "MAR",
+      "checked": 3306,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/CSP_12.uai",
+      "task": "MAR",
+      "checked": 2572,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/CSP_13.uai",
+      "task": "MAR",
+      "checked": 4538,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_11.uai",
+      "task": "MAR",
+      "checked": 1680,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_12.uai",
+      "task": "MAR",
+      "checked": 1848,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_13.uai",
+      "task": "MAR",
+      "checked": 2024,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_14.uai",
+      "task": "MAR",
+      "checked": 1680,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_15.uai",
+      "task": "MAR",
+      "checked": 1848,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/DBN_16.uai",
+      "task": "MAR",
+      "checked": 2024,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_11.uai",
+      "task": "MAR",
+      "checked": 1000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_12.uai",
+      "task": "MAR",
+      "checked": 920,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_13.uai",
+      "task": "MAR",
+      "checked": 1000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_14.uai",
+      "task": "MAR",
+      "checked": 1000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_15.uai",
+      "task": "MAR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_16.uai",
+      "task": "MAR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_17.uai",
+      "task": "MAR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Grids_18.uai",
+      "task": "MAR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_11.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_12.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_13.uai",
+      "task": "MAR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_14.uai",
+      "task": "MAR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_15.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_16.uai",
+      "task": "MAR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_17.uai",
+      "task": "MAR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_18.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_19.uai",
+      "task": "MAR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_20.uai",
+      "task": "MAR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_21.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_22.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_23.uai",
+      "task": "MAR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_24.uai",
+      "task": "MAR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_25.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_26.uai",
+      "task": "MAR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_27.uai",
+      "task": "MAR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_28.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_29.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_30.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_31.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_32.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_33.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_34.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_35.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_36.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_37.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_38.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_39.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_40.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_41.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_42.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_43.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_44.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_45.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_46.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_47.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_48.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_49.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_50.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_51.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_52.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_53.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_54.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_55.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_56.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_57.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_58.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_59.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_60.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_61.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_62.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_63.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_64.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_65.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_66.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_67.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_68.uai",
+      "task": "MAR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_69.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_70.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_71.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_72.uai",
+      "task": "MAR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_73.uai",
+      "task": "MAR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_74.uai",
+      "task": "MAR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/ObjectDetection_75.uai",
+      "task": "MAR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Pedigree_11.uai",
+      "task": "MAR",
+      "checked": 3152,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Pedigree_12.uai",
+      "task": "MAR",
+      "checked": 3152,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Pedigree_13.uai",
+      "task": "MAR",
+      "checked": 3152,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_11.uai",
+      "task": "MAR",
+      "checked": 2594,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_12.uai",
+      "task": "MAR",
+      "checked": 2946,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_13.uai",
+      "task": "MAR",
+      "checked": 4736,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_14.uai",
+      "task": "MAR",
+      "checked": 2434,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_15.uai",
+      "task": "MAR",
+      "checked": 2108,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_16.uai",
+      "task": "MAR",
+      "checked": 3672,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_17.uai",
+      "task": "MAR",
+      "checked": 4820,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_18.uai",
+      "task": "MAR",
+      "checked": 2228,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_19.uai",
+      "task": "MAR",
+      "checked": 3458,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_20.uai",
+      "task": "MAR",
+      "checked": 3000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_21.uai",
+      "task": "MAR",
+      "checked": 2584,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_22.uai",
+      "task": "MAR",
+      "checked": 2102,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_23.uai",
+      "task": "MAR",
+      "checked": 3556,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_24.uai",
+      "task": "MAR",
+      "checked": 1008,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_25.uai",
+      "task": "MAR",
+      "checked": 5360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_26.uai",
+      "task": "MAR",
+      "checked": 3080,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_27.uai",
+      "task": "MAR",
+      "checked": 2234,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_28.uai",
+      "task": "MAR",
+      "checked": 2494,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_29.uai",
+      "task": "MAR",
+      "checked": 2196,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_30.uai",
+      "task": "MAR",
+      "checked": 1596,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_31.uai",
+      "task": "MAR",
+      "checked": 2550,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_32.uai",
+      "task": "MAR",
+      "checked": 2634,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_33.uai",
+      "task": "MAR",
+      "checked": 1906,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_34.uai",
+      "task": "MAR",
+      "checked": 2276,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_35.uai",
+      "task": "MAR",
+      "checked": 2558,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_36.uai",
+      "task": "MAR",
+      "checked": 2558,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_37.uai",
+      "task": "MAR",
+      "checked": 5470,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Promedus_38.uai",
+      "task": "MAR",
+      "checked": 3806,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_11.uai",
+      "task": "MAR",
+      "checked": 2924,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_12.uai",
+      "task": "MAR",
+      "checked": 2946,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_13.uai",
+      "task": "MAR",
+      "checked": 3058,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_14.uai",
+      "task": "MAR",
+      "checked": 2928,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_15.uai",
+      "task": "MAR",
+      "checked": 2988,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-MAR.zip/MAR/Segmentation_16.uai",
+      "task": "MAR",
+      "checked": 2994,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Alchemy_11.uai",
+      "task": "PR",
+      "checked": 4080,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/CSP_11.uai",
+      "task": "PR",
+      "checked": 3306,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/CSP_12.uai",
+      "task": "PR",
+      "checked": 2572,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/CSP_13.uai",
+      "task": "PR",
+      "checked": 4538,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_11.uai",
+      "task": "PR",
+      "checked": 1680,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_12.uai",
+      "task": "PR",
+      "checked": 1848,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_13.uai",
+      "task": "PR",
+      "checked": 2024,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_14.uai",
+      "task": "PR",
+      "checked": 1680,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_15.uai",
+      "task": "PR",
+      "checked": 1848,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/DBN_16.uai",
+      "task": "PR",
+      "checked": 2024,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_11.uai",
+      "task": "PR",
+      "checked": 1000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_12.uai",
+      "task": "PR",
+      "checked": 920,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_13.uai",
+      "task": "PR",
+      "checked": 1000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_14.uai",
+      "task": "PR",
+      "checked": 1000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_15.uai",
+      "task": "PR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_16.uai",
+      "task": "PR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_17.uai",
+      "task": "PR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Grids_18.uai",
+      "task": "PR",
+      "checked": 3840,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_11.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_12.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_13.uai",
+      "task": "PR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_14.uai",
+      "task": "PR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_15.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_16.uai",
+      "task": "PR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_17.uai",
+      "task": "PR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_18.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_19.uai",
+      "task": "PR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_20.uai",
+      "task": "PR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_21.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_22.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_23.uai",
+      "task": "PR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_24.uai",
+      "task": "PR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_25.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_26.uai",
+      "task": "PR",
+      "checked": 43200,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_27.uai",
+      "task": "PR",
+      "checked": 67410,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_28.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_29.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_30.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_31.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_32.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_33.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_34.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_35.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_36.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_37.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_38.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_39.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_40.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_41.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_42.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_43.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_44.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_45.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_46.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_47.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_48.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_49.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_50.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_51.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_52.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_53.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_54.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_55.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_56.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_57.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_58.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_59.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_60.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_61.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_62.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_63.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_64.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_65.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_66.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_67.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_68.uai",
+      "task": "PR",
+      "checked": 35520,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_69.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_70.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_71.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_72.uai",
+      "task": "PR",
+      "checked": 39360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_73.uai",
+      "task": "PR",
+      "checked": 60795,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_74.uai",
+      "task": "PR",
+      "checked": 18810,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/ObjectDetection_75.uai",
+      "task": "PR",
+      "checked": 20625,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Pedigree_11.uai",
+      "task": "PR",
+      "checked": 3152,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Pedigree_12.uai",
+      "task": "PR",
+      "checked": 3152,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Pedigree_13.uai",
+      "task": "PR",
+      "checked": 3152,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_11.uai",
+      "task": "PR",
+      "checked": 2594,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_12.uai",
+      "task": "PR",
+      "checked": 2946,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_13.uai",
+      "task": "PR",
+      "checked": 4736,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_14.uai",
+      "task": "PR",
+      "checked": 2434,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_15.uai",
+      "task": "PR",
+      "checked": 2108,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_16.uai",
+      "task": "PR",
+      "checked": 3672,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_17.uai",
+      "task": "PR",
+      "checked": 4820,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_18.uai",
+      "task": "PR",
+      "checked": 2228,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_19.uai",
+      "task": "PR",
+      "checked": 3458,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_20.uai",
+      "task": "PR",
+      "checked": 3000,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_21.uai",
+      "task": "PR",
+      "checked": 2584,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_22.uai",
+      "task": "PR",
+      "checked": 2102,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_23.uai",
+      "task": "PR",
+      "checked": 3556,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_24.uai",
+      "task": "PR",
+      "checked": 1008,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_25.uai",
+      "task": "PR",
+      "checked": 5360,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_26.uai",
+      "task": "PR",
+      "checked": 3080,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_27.uai",
+      "task": "PR",
+      "checked": 2234,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_28.uai",
+      "task": "PR",
+      "checked": 2494,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_29.uai",
+      "task": "PR",
+      "checked": 2196,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_30.uai",
+      "task": "PR",
+      "checked": 1596,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_31.uai",
+      "task": "PR",
+      "checked": 2550,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_32.uai",
+      "task": "PR",
+      "checked": 2634,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_33.uai",
+      "task": "PR",
+      "checked": 1906,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_34.uai",
+      "task": "PR",
+      "checked": 2276,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_35.uai",
+      "task": "PR",
+      "checked": 2558,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_36.uai",
+      "task": "PR",
+      "checked": 2558,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_37.uai",
+      "task": "PR",
+      "checked": 5470,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Promedus_38.uai",
+      "task": "PR",
+      "checked": 3806,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_11.uai",
+      "task": "PR",
+      "checked": 2924,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_12.uai",
+      "task": "PR",
+      "checked": 2946,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_13.uai",
+      "task": "PR",
+      "checked": 3058,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_14.uai",
+      "task": "PR",
+      "checked": 2928,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_15.uai",
+      "task": "PR",
+      "checked": 2988,
+      "error": 0.0
+    },
+    {
+      "id": "Tuning-PR.zip/PR/Segmentation_16.uai",
+      "task": "PR",
+      "checked": 2994,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1aie.uai",
+      "task": "MAR",
+      "checked": 74745,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1bxv.uai",
+      "task": "MAR",
+      "checked": 61452,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1g6x.uai",
+      "task": "MAR",
+      "checked": 73107,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1jer.uai",
+      "task": "MAR",
+      "checked": 65681,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1npl.uai",
+      "task": "MAR",
+      "checked": 93707,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1qt9.uai",
+      "task": "MAR",
+      "checked": 58347,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/1rfs.uai",
+      "task": "MAR",
+      "checked": 95026,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/2rta.uai",
+      "task": "MAR",
+      "checked": 60887,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_12.uai",
+      "task": "MAR",
+      "checked": 2346,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_13.uai",
+      "task": "MAR",
+      "checked": 2520,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_15.uai",
+      "task": "MAR",
+      "checked": 2812,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/BN_31.uai",
+      "task": "MAR",
+      "checked": 8978,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_01-0009.uai",
+      "task": "MAR",
+      "checked": 40070,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_02-0009.uai",
+      "task": "MAR",
+      "checked": 44444,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_03-0009.uai",
+      "task": "MAR",
+      "checked": 48758,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_10_03-0010.uai",
+      "task": "MAR",
+      "checked": 48758,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_15_01-0008.uai",
+      "task": "MAR",
+      "checked": 116048,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_15_02-0008.uai",
+      "task": "MAR",
+      "checked": 124298,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_15_03-0010.uai",
+      "task": "MAR",
+      "checked": 132436,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/blockmap_20_01-0009.uai",
+      "task": "MAR",
+      "checked": 278138,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/bwt3ac.wcsp.uai",
+      "task": "MAR",
+      "checked": 9478,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/fs-07.uai",
+      "task": "MAR",
+      "checked": 7798,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0000.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0001.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0002.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0003.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0007.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0008.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0010.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0012.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0013.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0014.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_04-0015.uai",
+      "task": "MAR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_05-0001.uai",
+      "task": "MAR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_05-0003.uai",
+      "task": "MAR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_03_08_05-0009.uai",
+      "task": "MAR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0000.uai",
+      "task": "MAR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0011.uai",
+      "task": "MAR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0012.uai",
+      "task": "MAR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0013.uai",
+      "task": "MAR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0014.uai",
+      "task": "MAR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_03-0015.uai",
+      "task": "MAR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0001.uai",
+      "task": "MAR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0002.uai",
+      "task": "MAR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0003.uai",
+      "task": "MAR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0004.uai",
+      "task": "MAR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_04_08_04-0005.uai",
+      "task": "MAR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0001.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0002.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0003.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0004.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0009.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0011.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0012.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0013.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_05_08_03-0015.uai",
+      "task": "MAR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0002.uai",
+      "task": "MAR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0003.uai",
+      "task": "MAR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0005.uai",
+      "task": "MAR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_06_08_03-0009.uai",
+      "task": "MAR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_10_08_03-0008.uai",
+      "task": "MAR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/mastermind_10_08_03-0009.uai",
+      "task": "MAR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/myciel5g_3.wcsp.uai",
+      "task": "MAR",
+      "checked": 2124,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_102.fg.uai",
+      "task": "MAR",
+      "checked": 4608,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_106.fg.uai",
+      "task": "MAR",
+      "checked": 3910,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_107.fg.uai",
+      "task": "MAR",
+      "checked": 3612,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_12.fg.uai",
+      "task": "MAR",
+      "checked": 2786,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_128.fg.uai",
+      "task": "MAR",
+      "checked": 3764,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_132.fg.uai",
+      "task": "MAR",
+      "checked": 4058,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_138.fg.uai",
+      "task": "MAR",
+      "checked": 3994,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_140.fg.uai",
+      "task": "MAR",
+      "checked": 7146,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_149.fg.uai",
+      "task": "MAR",
+      "checked": 3570,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_15.fg.uai",
+      "task": "MAR",
+      "checked": 3650,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_150.fg.uai",
+      "task": "MAR",
+      "checked": 5096,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_153.fg.uai",
+      "task": "MAR",
+      "checked": 4036,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_155.fg.uai",
+      "task": "MAR",
+      "checked": 3074,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_161.fg.uai",
+      "task": "MAR",
+      "checked": 4514,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_186.fg.uai",
+      "task": "MAR",
+      "checked": 5736,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_188.fg.uai",
+      "task": "MAR",
+      "checked": 5606,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_198.fg.uai",
+      "task": "MAR",
+      "checked": 3744,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_209.fg.uai",
+      "task": "MAR",
+      "checked": 4744,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_242.fg.uai",
+      "task": "MAR",
+      "checked": 3676,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_4.fg.uai",
+      "task": "MAR",
+      "checked": 3980,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_53.fg.uai",
+      "task": "MAR",
+      "checked": 4244,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_61.fg.uai",
+      "task": "MAR",
+      "checked": 5580,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_64.fg.uai",
+      "task": "MAR",
+      "checked": 2720,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/or_chain_90.fg.uai",
+      "task": "MAR",
+      "checked": 3014,
+      "error": 0.0
+    },
+    {
+      "id": "Final-MAR.zip/MAR/queen5_5_3.wcsp.uai",
+      "task": "MAR",
+      "checked": 1440,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1a7w.uai",
+      "task": "PR",
+      "checked": 149644,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1aie.uai",
+      "task": "PR",
+      "checked": 74745,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1b2v.uai",
+      "task": "PR",
+      "checked": 23844,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1bxv.uai",
+      "task": "PR",
+      "checked": 61452,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1cpq.uai",
+      "task": "PR",
+      "checked": 114528,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1ctj.uai",
+      "task": "PR",
+      "checked": 59824,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1cxy.uai",
+      "task": "PR",
+      "checked": 55232,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1f94.uai",
+      "task": "PR",
+      "checked": 87906,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1fas.uai",
+      "task": "PR",
+      "checked": 144844,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1g6x.uai",
+      "task": "PR",
+      "checked": 73107,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1jer.uai",
+      "task": "PR",
+      "checked": 65681,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1kp6.uai",
+      "task": "PR",
+      "checked": 54435,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1nkd.uai",
+      "task": "PR",
+      "checked": 98478,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1npl.uai",
+      "task": "PR",
+      "checked": 93707,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1qt9.uai",
+      "task": "PR",
+      "checked": 58347,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1rfs.uai",
+      "task": "PR",
+      "checked": 95026,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1svy.uai",
+      "task": "PR",
+      "checked": 114631,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/1vfy.uai",
+      "task": "PR",
+      "checked": 70779,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/2rta.uai",
+      "task": "PR",
+      "checked": 60887,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_12.uai",
+      "task": "PR",
+      "checked": 2346,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_13.uai",
+      "task": "PR",
+      "checked": 2520,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_15.uai",
+      "task": "PR",
+      "checked": 2812,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_31.uai",
+      "task": "PR",
+      "checked": 8978,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/BN_74.uai",
+      "task": "PR",
+      "checked": 195734,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_01-0006.uai",
+      "task": "PR",
+      "checked": 40070,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_01-0009.uai",
+      "task": "PR",
+      "checked": 40070,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_02-0009.uai",
+      "task": "PR",
+      "checked": 44444,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_03-0009.uai",
+      "task": "PR",
+      "checked": 48758,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_10_03-0010.uai",
+      "task": "PR",
+      "checked": 48758,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_01-0008.uai",
+      "task": "PR",
+      "checked": 116048,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_02-0008.uai",
+      "task": "PR",
+      "checked": 124298,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_03-0008.uai",
+      "task": "PR",
+      "checked": 132436,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_15_03-0010.uai",
+      "task": "PR",
+      "checked": 132436,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_20_01-0009.uai",
+      "task": "PR",
+      "checked": 278138,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_20_02-0009.uai",
+      "task": "PR",
+      "checked": 292760,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_20_03-0010.uai",
+      "task": "PR",
+      "checked": 307220,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_22_01-0006.uai",
+      "task": "PR",
+      "checked": 386842,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/blockmap_22_03-0009.uai",
+      "task": "PR",
+      "checked": 423452,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/bwt3ac.wcsp.uai",
+      "task": "PR",
+      "checked": 9478,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/fs-07.uai",
+      "task": "PR",
+      "checked": 7798,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0000.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0001.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0002.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0003.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0007.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0008.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0010.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0011.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0012.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0013.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0014.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_04-0015.uai",
+      "task": "PR",
+      "checked": 16008,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0000.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0001.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0003.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0004.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0008.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0009.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0011.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0012.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0013.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0014.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_03_08_05-0015.uai",
+      "task": "PR",
+      "checked": 26186,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0000.uai",
+      "task": "PR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0011.uai",
+      "task": "PR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0012.uai",
+      "task": "PR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0013.uai",
+      "task": "PR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0014.uai",
+      "task": "PR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_03-0015.uai",
+      "task": "PR",
+      "checked": 9802,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0000.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0001.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0002.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0003.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0004.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0005.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0011.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0012.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0013.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0014.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_04_08_04-0015.uai",
+      "task": "PR",
+      "checked": 18488,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0000.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0001.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0002.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0003.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0004.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0009.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0011.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0012.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0013.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0014.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_05_08_03-0015.uai",
+      "task": "PR",
+      "checked": 11278,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0000.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0001.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0002.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0003.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0005.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0009.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0011.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0012.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0014.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_06_08_03-0015.uai",
+      "task": "PR",
+      "checked": 12754,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0001.uai",
+      "task": "PR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0003.uai",
+      "task": "PR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0004.uai",
+      "task": "PR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0008.uai",
+      "task": "PR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0009.uai",
+      "task": "PR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/mastermind_10_08_03-0010.uai",
+      "task": "PR",
+      "checked": 18658,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/myciel5g_3.wcsp.uai",
+      "task": "PR",
+      "checked": 2124,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/myciel5g_4.wcsp.uai",
+      "task": "PR",
+      "checked": 3776,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_1.fg.uai",
+      "task": "PR",
+      "checked": 3882,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_102.fg.uai",
+      "task": "PR",
+      "checked": 4608,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_106.fg.uai",
+      "task": "PR",
+      "checked": 3910,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_107.fg.uai",
+      "task": "PR",
+      "checked": 3612,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_12.fg.uai",
+      "task": "PR",
+      "checked": 2786,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_128.fg.uai",
+      "task": "PR",
+      "checked": 3764,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_132.fg.uai",
+      "task": "PR",
+      "checked": 4058,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_138.fg.uai",
+      "task": "PR",
+      "checked": 3994,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_140.fg.uai",
+      "task": "PR",
+      "checked": 7146,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_149.fg.uai",
+      "task": "PR",
+      "checked": 3570,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_15.fg.uai",
+      "task": "PR",
+      "checked": 3650,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_150.fg.uai",
+      "task": "PR",
+      "checked": 5096,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_153.fg.uai",
+      "task": "PR",
+      "checked": 4036,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_155.fg.uai",
+      "task": "PR",
+      "checked": 3074,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_161.fg.uai",
+      "task": "PR",
+      "checked": 4514,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_186.fg.uai",
+      "task": "PR",
+      "checked": 5736,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_188.fg.uai",
+      "task": "PR",
+      "checked": 5606,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_198.fg.uai",
+      "task": "PR",
+      "checked": 3744,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_209.fg.uai",
+      "task": "PR",
+      "checked": 4744,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_242.fg.uai",
+      "task": "PR",
+      "checked": 3676,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_4.fg.uai",
+      "task": "PR",
+      "checked": 3980,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_53.fg.uai",
+      "task": "PR",
+      "checked": 4244,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_61.fg.uai",
+      "task": "PR",
+      "checked": 5580,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_64.fg.uai",
+      "task": "PR",
+      "checked": 2720,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/or_chain_90.fg.uai",
+      "task": "PR",
+      "checked": 3014,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/pedigree51.uai",
+      "task": "PR",
+      "checked": 10622,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/queen5_5_3.wcsp.uai",
+      "task": "PR",
+      "checked": 1440,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/queen5_5_4.wcsp.uai",
+      "task": "PR",
+      "checked": 2560,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_0_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_0_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_0_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_1_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_1_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_1_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_2_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_2_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_2_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_3_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_3_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_3_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_4_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_4_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_4_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_5_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_5_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_5_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_6_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_6_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_6_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_7_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_7_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_7_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_8_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_8_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_8_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_9_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_9_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus2_20_40_9_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_0_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_0_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_0_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_1_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_1_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_1_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_2_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_2_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_2_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_3_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_3_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_3_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_4_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_4_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_4_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_5_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_5_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_5_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_6_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_6_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_6_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_7_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_7_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_7_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_8_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_8_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_8_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_9_1.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_9_2.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "Final-PR.zip/PR/rus_20_40_9_3.uai",
+      "task": "PR",
+      "checked": 67660,
+      "error": 0.0
+    },
+    {
+      "id": "02_more.html",
+      "task": "ProbLog",
+      "checked": 28,
+      "error": 1.1102230246251565e-16
+    }
+  ]
+}
