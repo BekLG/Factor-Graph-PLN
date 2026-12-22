@@ -61,3 +61,39 @@ def run(execute):
               (SparseFactor('s',('a','b'),(((2,3),4.),)),))
     assert big.project()[0][2]==[[[2,3],4.]]
     print('PASS sparse projection, evidence and three-state factors')
+    for invalid in ('MARKOV 1 2 1 1 0 1 1', 'MARKOV 1 2 1 1 0 2 -1 1',
+                    'MARKOV 1 2 1 1 0 2 nan 0', 'BAYES 1 2 1 1 0 2 .7 .2',
+                    'BAYES 2 2 2 2 2 1 0 2 0 1 4 1 0 0 1 4 1 0 0 1',
+                    'MARKOV 1 2 1 1 0 2 1e-500 1'):
+        with check.assertRaises(ValueError):
+            uai(invalid,'bad')
+    for obs in ('1 1 0','1 0 -1','1 0 2','2 0 0 0 1'):
+        with check.assertRaises(ValueError):
+            uai('MARKOV 1 2 1 1 0 2 1 1','invalid evidence',obs)
+    with check.assertRaises(ValueError):
+        Model('child first',(a,b),(Factor('bad',('weather','color'),(1.,0.,0.)*2,'weather'),))
+    for coordinates in [(((0,),1.),((0,),1.)), (((-1,),1.),), (((2,),1.),), (((),1.),)]:
+        with check.assertRaises(ValueError):
+            Model('bad',(a,),(SparseFactor('s',('weather',),coordinates),))
+    with check.assertRaises(ValueError):
+        bif(wet.replace('.4,.6','.2,.6'),'not normalized')
+    assert bif(wet.replace('.4,.6','.4000001,.6'),'rounding').factors[-1].values[0]==.4000001
+    # Hard evidence can contradict the model. Preserve zero mass and report it.
+    from audit import enumerate_joint
+    impossible=uai('MARKOV 1 2 1 1 0 2 2 0','zero','1 0 1')
+    assert enumerate_joint(impossible.project())==(0,None)
+    assert impossible.project()[0][2]==[2,0]
+    # Reversed scopes and parent order have different semantics on unequal axes.
+    ternary=uai('MARKOV 2 2 3 1 2 1 0 6 1 2 3 4 5 6','axis')
+    assert ternary.project()[0][2]==[[1,2],[3,4],[5,6]]
+    tiny=uai('MARKOV 1 2 1 1 0 2 1e-250 2e-250','tiny')
+    assert tiny.factors[0].values==(1e-250,2e-250)
+    print('PASS dimensions, CPT direction, probability checks and zero mass')
+    size=1000
+    generated=Model('tiny weights', [Variable(str(i),('0','1')) for i in range(size)],
+                    [Factor(str(i),(str(i),),(1e-250,2e-250)) for i in range(size)])
+    assert all(abs(p[1]-2/3)<1e-12 for _,_,p in
+               LogGraph(generated.project('sparse')).solve(rate=1)[-1])
+    with check.assertRaises(ValueError):
+        logic('a. query(a). query(absent).','unknown query')
+    print('PASS large tiny-weight graph and missing query rejection')

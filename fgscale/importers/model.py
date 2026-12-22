@@ -63,6 +63,8 @@ class Model:
             raise ValueError('unknown variable in scope')
         if any(x not in self.domains for x in self.queries):
             raise ValueError('unknown query')
+        from .validation import validate
+        validate(self)
 
     @cached_property
     def domains(self):

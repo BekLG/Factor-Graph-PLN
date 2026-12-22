@@ -1,6 +1,7 @@
 """Finite positive, function-free ProbLog subset with shared Boolean choices."""
 import re
 from itertools import product
+from .validation import weight
 from .model import Factor, Model, Variable
 
 
@@ -31,7 +32,7 @@ def _parse(text):
             queries.append(_atom(clause[6:-1]))
             continue
         probability,sep,rule = clause.rpartition('::')
-        p = float(probability) if sep else 1.
+        p = weight(probability) if sep else 1.
         if not 0<=p<=1:
             raise ValueError('invalid probability')
         head,sep,tail = rule.partition(':-')
@@ -104,11 +105,12 @@ def logic(text, source):
             emit(h,(v,),(1,0,0,1))
     targets = []
     for pred,args in queries:
+        start = len(targets)
         for h in heads:
             name,actual = _atom(h)
             if name==pred and len(args)==len(actual) and all(
                     a=='_' or a==b for a,b in zip(args,actual)):
                 targets.append(h)
-    if queries and not targets:
-        raise ValueError('no grounded query')
+        if len(targets) == start:
+            raise ValueError(f'no grounded query for {pred}')
     return Model(source,variables,factors,queries=targets)

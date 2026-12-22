@@ -1,6 +1,7 @@
 """Discrete BIF and UAI model readers. Never evaluate source expressions."""
 import re
 from itertools import product
+from .validation import weight
 from .model import Factor, Model, Variable
 
 
@@ -40,7 +41,7 @@ def bif(text, source):
         lines = body.strip()[:-1].split(';')
         flat = re.fullmatch(r'\s*table\s+([^;]+)', lines[0])
         if flat and len(lines)==1:
-            values = tuple(map(float, _names(flat[1])))
+            values = tuple(map(weight, _names(flat[1])))
         else:
             rows = {}
             for line in lines:
@@ -48,7 +49,7 @@ def bif(text, source):
                 if not match:
                     raise ValueError(f'bad conditional row for {child}')
                 key = _names(match[1])
-                row = tuple(map(float,_names(match[2])))
+                row = tuple(map(weight,_names(match[2])))
                 if key in rows or len(row)!=len(domains[child]):
                     raise ValueError(f'duplicate or malformed row for {child}')
                 rows[key] = row
@@ -90,7 +91,7 @@ def uai(text, source, evidence='0'):
             size = int(next(tokens))
             if size < 1:
                 raise ValueError('empty UAI table')
-            factors.append(Factor(str(i),scope,[float(next(tokens)) for _ in range(size)],
+            factors.append(Factor(str(i),scope,[weight(next(tokens)) for _ in range(size)],
                                   scope[-1] if kind=='BAYES' else None))
         if next(tokens,None) is not None:
             raise ValueError('trailing UAI tokens')
