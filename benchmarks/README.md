@@ -181,3 +181,7 @@ See [Probabilistic logic and native PLN controls](LOGIC.md) for the frozen frien
 ## Second-order uncertainty
 
 See [the uncertainty controls](UNCERTAINTY.md) for the matched scalar and posterior calculations, evidence provenance, variance checks, credible intervals and predictive calibration.
+
+## Real-world temporal benchmarks
+
+The [Occupancy development report](OCCUPANCY.md) covers official and chronological splits, timestamp alignment, matched sensor cutoffs, pilot forecasts and reliability plots.

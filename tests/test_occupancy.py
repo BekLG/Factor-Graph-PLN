@@ -11,6 +11,7 @@ def run(execute):
     t = datetime(2015,2,2,1,0)
     def row(seconds, value=1., label=0):
         return Frame(t+timedelta(seconds=seconds),(value,)*5,label)
+    score_checks(check,row)
     sample = [row(0),row(59),row(120),row(240)]
     assert [len(x) for x in sequences(sample)] == [2,1,1]
     assert [len(x) for x in sequences(clean(sample,True))] == [3,1]
@@ -92,3 +93,50 @@ def run(execute):
         assert a+b == parts['official']['datatraining.txt']
         assert chrono == (parts['chronological']['development'],parts['chronological']['validation'])
         assert all(f.time.date().day<15 for f in chrono[1])
+        if execute:
+            check_filter(execute,chrono,check)
+
+
+def score_checks(check,row):
+    from evaluation.occupancy_scores import score
+    from math import log
+    result = score([row(0),row(60,1.,1),row(120)],[(0,0),(1,1),(2,2)],
+                   {'first':[.25,.75,.9],'second':[.1,.8,None]})
+    assert result['eligible']==3 and result['common']==2
+    assert result['positives']==1 and result['negatives']==1
+    a,b = result['methods'].values()
+    check.assertAlmostEqual(a['brier'],.0625)
+    check.assertAlmostEqual(a['nll'],-log(.75))
+    check.assertAlmostEqual(a['ece'],.25)
+    check.assertAlmostEqual(a['predictive_variance'],.1875)
+    check.assertAlmostEqual(b['missing_rate'],1/3)
+    assert sum(v['count'] for v in a['bins'])==2
+    assert score([row(0)],[(0,0)],{'m':[None]})['methods']['m']['brier'] is None
+    assert score([row(0)],[(0,0)],{'m':[1.]})['methods']['m']['nll']>27
+    with check.assertRaises(ValueError):
+        score([row(0)],[(0,0)],{'m':[1.1]})
+    print('PASS common-origin Brier, log loss, calibration and predictive variance')
+
+
+def check_filter(execute,chrono,check):
+    """Independently construct native likelihood steps for a real validation prefix."""
+    from math import prod
+    from evaluation.occupancy_models import fit,filters
+    from test_elimination import evaluate
+    train,validation = chrono
+    m = fit(train)
+    observations = validation[:32]
+    onset,persistence = m['transition']
+    steps = []
+    for i,frame in enumerate(observations):
+        bins = [sum(x>cut for cut in cuts) for x,cuts in zip(frame.sensors,m['cuts'])]
+        a,b = [prod(table[s][k] for table,k in zip(m['emissions'],bins)) for s in (0,1)]
+        # An identity transition initializes the first frame at prevalence.
+        steps.append(f'(Step {persistence if i else 1} {onset if i else 0} {a:.24f} {b:.24f})')
+    for h in (0,5,15):
+        rollout = steps+[f'(Step {persistence} {onset} 1 1)']*h
+        expr = f"(FG.filter {m['prevalence']} ({' '.join(rollout)}))"
+        actual, = evaluate(execute,expr)
+        expected = filters(m,observations,[r.sensors for r in observations],h,0)[1][-1]
+        check.assertAlmostEqual(actual,expected,places=11)
+    print('PASS PeTTa real validation prefix at 0, 5 and 15 minutes')

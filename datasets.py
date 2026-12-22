@@ -18,7 +18,8 @@ def main():
         if args.split=='held-out':
             parser.error('occupancy pilot is development only')
         from evaluation.occupancy_pilot import pilot
-        pilot(args.cache,args.output)
+        from evaluation.occupancy_scores import report
+        report(pilot(args.cache,args.output),args.output)
         return
     if args.action=='occupancy':
         if args.split:
