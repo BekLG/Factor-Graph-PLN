@@ -1,3 +1,4 @@
+import test_uncertainty
 import test_logic
 import test_oracles
 import test_uai_inventory
@@ -88,6 +89,7 @@ def run(execute):
     test_uai.run()
     test_oracles.run()
     test_logic.run(execute)
+    test_uncertainty.run(execute)
     test_uai_inventory.run()
     eval_stv.run(execute)
     test_stv.run(execute)
