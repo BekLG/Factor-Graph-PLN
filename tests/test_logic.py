@@ -47,3 +47,17 @@ def run(execute):
             for atom, p in actual.items():
                 check.assertAlmostEqual(p,expected[name][atom],places=12)
         print('PASS shared choices, duplicate proofs and recursive worlds')
+    from evaluation.native_controls import native_run, classify
+    assert classify([], False) == 'retrieval-miss'
+    assert classify([], True) == 'inference-failure'
+    if execute:
+        observed = native_run(execute,False)
+        assert observed['chain']['answer'] == [['stv',.35184,.046116],[1,2,3]]
+        assert observed['diamond']['answer'] == observed['cycle']['answer'] == observed['chain']['answer']
+        assert observed['duplicate']['answer'] == [['stv',.488,.18],[1,2]]
+        assert observed['distinct']['answer'] == [['stv',.488,.24],[1,2,7]]
+        assert observed['overlap']['status'] == 'ineligible'
+        assert observed['unsupported']['status'] == observed['retract']['status'] == 'unsupported'
+        assert observed['filtered']['status'] == 'retrieval-miss'
+        assert observed['exhausted']['status'] == 'inference-failure'
+        print('PASS native STVs, repeated IDs, overlap and missing proofs')
