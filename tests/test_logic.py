@@ -27,3 +27,13 @@ def run(execute):
             assert len(edges)==len(r['edges']) and all(x!=y for x,y in edges)
             assert all((x, x%n+1) in edges for x in range(1,n+1))
     print('PASS public and derived logic fixtures')
+    from evaluation.premises import Premise, controls
+    with check.assertRaises(TypeError):
+        Premise(('A',), .6, stamp=1)
+    for atom, confidence in [(('A',),None),(('A',),1.1),(('A)',),.4)]:
+        with check.assertRaises(ValueError):
+            Premise(atom,.6,confidence,1)
+    fixtures = controls()
+    assert fixtures['chain'][0][0].sentence() == '(Sentence (A (stv 0.6 0.5)) (1))'
+    assert fixtures['retract'][0][0].terms == ('A','B')
+    print('PASS explicit native STVs and premise identities')
