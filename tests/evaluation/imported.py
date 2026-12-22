@@ -7,11 +7,13 @@ from fgscale.importers import bif, logic, uai
 from .catalog import acquire, fixture, registry, ROOT
 
 
-def models(cache, split=None):
+def models(cache, split=None, task=None):
     files = {r['file']:r for r in registry()}
     checked = {}
     entries = json.loads((ROOT/'benchmarks/splits.json').read_text())['models']
     for row in entries:
+        if task and row["task"] != task:
+            continue
         if row['status']!='include' or (split and row['split']!=split):
             continue
         name = row['file']

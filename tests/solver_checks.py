@@ -1,3 +1,4 @@
+import test_bayes
 import test_imports
 import eval_structure
 import eval_splits
@@ -79,5 +80,6 @@ def run(execute):
     eval_splits.run(execute)
     eval_structure.run(execute)
     test_imports.run(execute)
+    test_bayes.run()
     eval_stv.run(execute)
     test_stv.run(execute)
