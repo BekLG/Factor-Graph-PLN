@@ -18,7 +18,8 @@ def plan(model, limit):
         scope = set(factor.scope) - observed.keys()
         for x in scope:
             adj[x].update(scope - {x})
-    queue = [(len(v),int(x),x) for x,v in adj.items()]
+    ids = {x:i for i,x in enumerate(model.domains)}
+    queue = [(len(v),ids[x],x) for x,v in adj.items()]
     heapify(queue)
     order = []
     cells = 0
@@ -34,7 +35,7 @@ def plan(model, limit):
         for y in neighbors:
             adj[y].remove(x)
             adj[y].update(neighbors - {y})
-            heappush(queue, (len(adj[y]),int(y),y))
+            heappush(queue, (len(adj[y]),ids[y],y))
     return order
 
 

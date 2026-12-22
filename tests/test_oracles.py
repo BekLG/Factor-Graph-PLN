@@ -44,3 +44,27 @@ def run():
                 assert ans['ln_z'] is None
         assert external(engine, impossible)['status'] == 'unknown'
         print('PASS independent',engine,'asymmetric table and evidence')
+    from evaluation.overlap import compare
+    a = dict(source='a', version='1', precision='float64', status='exact',
+             rows={'x':[0.,.5,.5]}, ln_z=0.)
+    b = dict(a,source='b',rows={'x':[1e-8,.5-5e-9,.5-5e-9]},ln_z=1e-6)
+    c = dict(a,source='c',rows={'x':[.2,.4,.4]},ln_z=None)
+    report = compare([a,b,c])
+    assert len(report) == 3 and report[0]['disagree'] == []
+    assert report[1]['disagree'] == ['MAR'] and report[1]['variable'] == 'x'
+    assert report[1]['ln_z_error'] is None
+    assert compare([a,dict(b,ln_z=-1.01e-6)])[0]['disagree'] == ['PR']
+    assert compare([a,dict(b,status='unknown')]) == []
+    assert compare([a,dict(b,rows={})])[0]['disagree'] == ['MAR']
+    print('PASS pairwise reference tolerances and incomplete output')
+    from evaluation.oracle_run import collect
+    with check.assertRaises(ValueError):
+        collect({'split':'held-out','task':'MAR','status':'include'},free)
+    try:
+        import numpy
+    except ImportError:
+        return
+    from evaluation.uai_tuning import solve
+    from fgscale.importers import bif
+    named = bif('variable A { type discrete [2] { y, n }; } probability (A) { table .3,.7; }', 'named')
+    check.assertAlmostEqual(solve(named)[1]['A'][0], .3)

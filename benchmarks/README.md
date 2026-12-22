@@ -132,3 +132,23 @@ Use `evaluation.uai_io.Request.load(row, archive)` with an inventory row and an 
 The numerical check conditions on evidence, plans minimum-degree elimination with numeric ID tie breaking and stops if the sum of planned dense table sizes exceeds 4,000,000 entries. This local preparation limit bounds stored clique entries. It does not measure process memory or establish that other methods are infeasible. Budget cases remain in the inventory without a numerical reference from this check.
 
 For feasible tuning models, log-space elimination computes log Z and reconstructs marginals from conditional tables. All 7,317 MAR distributions passed normalization, evidence and file round-trip checks. Of these, 7,257 were unobserved. A separate pyGMs parse and elimination checked log Z and the last remaining variable's distribution for each model. The maximum absolute differences were 4.55 × 10⁻¹³ for natural log Z and 3.79 × 10⁻¹⁴ for a state probability. MAR and PR share the same 17 checked model/evidence pairs. These numbers describe adapter validation only. Independent checks of every marginal and held-out solver comparisons remain separate work.
+
+## Independent development references
+
+Use the Python 3.11 environment above with a C++14 compiler and GMP (including its C++ headers and library). Set `GMP_PREFIX` if GMP is installed outside `/opt/homebrew`, for example `/usr` on Linux. The build uses the Boost headers in the isolated environment. It supplies a compatibility header for the older TR1 map name used by this libDAI revision.
+
+```sh
+.venv/import-check/bin/python -m pip install -r benchmarks/requirements-reference.txt
+git clone https://github.com/dbtsai/libDAI.git .venv/libdai-source
+git -C .venv/libdai-source checkout --detach 6df66a8ce7eb6f669bae933ab6ec35bbba56182f
+sh tests/build_libdai.sh
+.venv/import-check/bin/python datasets.py references
+```
+
+The command reads only development inputs. It uses unobserved ASIA and ALARM and every included 2014 tuning entry with its distributed evidence. Matching model and evidence hashes share a computation across MAR and PR. [Coverage and discrepancies](references.json) lists the input IDs, method versions, conversion paths, precision, failed attempts and pairwise errors. [Answer vectors](reference-answers.json.gz) are indexed by the first matching input ID. No 2022 final network is solved.
+
+- The audit enumerator multiplies exact decimal fractions of projected weights for joints with at most 1,000,000 assignments. It converts marginal ratios and the log normalizer to float64.
+- The local NumPy elimination check uses the UAI tuning budget and log-space tables. Source declaration order breaks ties, including on BIF names.
+- A separate pgmpy worker constructs a discrete Markov network and queries individual marginals with VariableElimination. It supplies no partition value. The development pilot limits repeated queries to networks with at most 100 variables that pass the local dense plan.
+- A separate libDAI executable reverses the input axes to match its first-coordinate-fastest convention and runs sum-product junction tree calibration. Its planning estimate is capped at 512 MiB. This pilot limit controls the planning estimate only. Each external process has a 30-minute timeout. A rejected plan or numerical failure leaves that source unavailable.
+- Both external adapters add evidence as unary indicator factors, preserve isolated variables with unit factors and handle positive scalar factors outside the graph. A failed normalization cannot by itself prove that evidence is impossible.
