@@ -77,7 +77,7 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv','inbox','conceptnet'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv','inbox','conceptnet','budgets'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
@@ -102,7 +102,7 @@ def main():
         shutil.copytree(PLN,home/'repos/PLN')
         if args.mode in ('upstream','test'):
             upstream(home,args.compat_direct)
-        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv','inbox','conceptnet'):
+        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv','inbox','conceptnet','budgets'):
             sys.path.insert(0,str(ROOT/'tests'))
             if args.mode == 'benchmark':
                 import benchmark as checks
@@ -110,9 +110,13 @@ def main():
                 import checks
             def probe(name, source, extended):
                 return evaluate(home, name, NATIVE+'\n'+(EXT if extended else '')+'\n'+source)
-            if args.mode == 'conceptnet':
+            if args.mode in ('conceptnet','budgets'):
                 if not args.dataset:
-                    parser.error('conceptnet requires --dataset')
+                    parser.error('requires --dataset')
+                if args.mode == 'budgets':
+                    from evaluation.budgets import sweep
+                    sweep(probe, args.dataset, args.file or ROOT/'results'/'budgets')
+                    return
                 from evaluation.conceptnet import collect
                 collect(probe, args.dataset, args.file or ROOT/'results'/'conceptnet')
                 return

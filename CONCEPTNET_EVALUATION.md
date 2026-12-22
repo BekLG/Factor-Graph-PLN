@@ -61,3 +61,19 @@ python3 -Bu run.py conceptnet results/conceptnet-repeat --dataset /tmp/conceptne
 ```
 
 The [runner](tests/evaluation/conceptnet.py) verifies the input digest, writes each completed stage and flushes its summary before proceeding. The final controls archive contains retrieval counts and per-update timings. The source file stays outside the repository.
+
+## Section 11.1 · Full-index retrieval budgets
+
+Run `python3 -Bu run.py budgets results/budgets-repeat --dataset /tmp/conceptnet.metta` on the same verified input. Each cap gets an independent pass over the same 1,200 positives. We kept the eight-link experiment's mapping, solver settings and shared 100 ms post-run threshold. The [summary](results/budgets/summary.csv) separates retrieval misses, empty proofs, threshold rejections, deadline misses, convergence limits and execution errors. A failed paired batch is bisected to isolate failed requests.
+
+| Cap | Max links used | Retrieval misses | Native abstentions | PLN hits | BP hits | Median PLN / BP ms |
+|---:|---:|---:|---:|---:|---:|---:|
+| 16 | 16 | 102 | 7 | 1,091 | 1,098 | 0.74 / 2.92 |
+| 32 | 32 | 24 | 16 | 1,160 | 1,176 | 0.79 / 3.32 |
+| 64 | 64 | 0 | 30 | 1,170 | 1,200 | 0.77 / 3.37 |
+| 128 | 95 | 0 | 31 | 1,169 | 1,200 | 0.79 / 3.38 |
+| 256 | 95 | 0 | 31 | 1,169 | 1,200 | 0.79 / 3.42 |
+| 512 | 95 | 0 | 31 | 1,169 | 1,200 | 0.78 / 3.41 |
+| 1,024 | 95 | 0 | 31 | 1,169 | 1,200 | 0.78 / 3.24 |
+
+Neither method exceeded the deadline or produced an execution error. All retrieved BP estimates converged above the threshold. The largest two-hop neighborhood contains 95 usable links. Raising the cap above 128 repeats the same graphs. Native search retains the fixed 12-step agenda even as the premise list grows. These are descriptive positive recall results and the original eight-link control remains unchanged.

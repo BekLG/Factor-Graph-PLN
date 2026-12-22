@@ -1,3 +1,4 @@
+import eval_budgets
 import eval_conceptnet
 import eval_ablation
 import eval_stv
@@ -63,5 +64,6 @@ def run(execute):
     eval_forecast.run(execute)
     eval_ablation.run(execute)
     eval_conceptnet.run(execute)
+    eval_budgets.run(execute)
     eval_stv.run(execute)
     test_stv.run(execute)
