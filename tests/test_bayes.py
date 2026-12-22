@@ -48,3 +48,49 @@ def run():
                 validate_network(row, tiny)
         assert actual == held
     print('PASS held-out BIF roster and split isolation')
+    from evaluation.bif_requests import requests, generate
+    import json
+    path = ROOT / 'benchmarks/bif.jsonl'
+    rows = [json.loads(line) for line in path.read_text().splitlines()]
+    assert len(rows) == 240
+    assert len({(r['id'], r['replicate']) for r in rows}) == 240
+    for r in rows:
+        n = len(r['order'])
+        assert sorted(r['order']) == list(range(n))
+        assert len(r['states']) == n
+        assert r['counts'] == sorted({0,n//10,3*n//10})
+    if (CACHE/'asia.bif.gz').exists() and (CACHE/'alarm.bif.gz').exists():
+        for row, model in networks(CACHE, 'development'):
+            frozen = [r for r in rows if r['id'] == model.source]
+            try:
+                import numpy
+            except ImportError:
+                pass  # Replay needs no third-party packages.
+            else:
+                assert list(generate(row, model)) == frozen
+            for r in frozen:
+                assert all(0 <= v < len(x.states) for x,v in zip(model.variables, r['states']))
+                if model.source == 'asia.bif.gz':
+                    s = dict(zip(model.domains, r['states']))
+                    assert s['either'] == min(s['tub'], s['lung'])
+                previous = ()
+                for k in r['counts']:
+                    for mode in ('single','all'):
+                        steps = requests(model, r, k, mode)
+                        base, warm, add, retract = steps
+                        assert [x.phase for x in steps] == ['fresh','warm','add','retract']
+                        assert base.problem == warm.problem == retract.problem
+                        obs, targets = base.problem
+                        assert obs[:len(previous)] == previous and len(obs) == k
+                        assert add.evidence[:-1] == obs
+                        updated = add.evidence[-1][0]
+                        assert updated == model.variables[r['order'][k]].name
+                        last = model.variables[r['order'][-1]].name
+                        assert last in targets and last != updated
+                        expected = tuple(x for x in model.domains if x not in dict(obs))
+                        assert targets == ((last,) if mode == 'single' else expected)
+                        assert add.targets == tuple(x for x in targets if x != updated)
+                        assert add.fresh().problem == add.problem
+                        assert retract.fresh().problem == base.problem
+                    previous = obs
+    print('PASS BIF seeded evidence, paired targets, additions and retractions')
