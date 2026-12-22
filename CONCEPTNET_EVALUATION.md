@@ -77,3 +77,16 @@ Run `python3 -Bu run.py budgets results/budgets-repeat --dataset /tmp/conceptnet
 | 1,024 | 95 | 0 | 31 | 1,169 | 1,200 | 0.78 / 3.24 |
 
 Neither method exceeded the deadline or produced an execution error. All retrieved BP estimates converged above the threshold. The largest two-hop neighborhood contains 95 usable links. Raising the cap above 128 repeats the same graphs. Native search retains the fixed 12-step agenda even as the premise list grows. These are descriptive positive recall results and the original eight-link control remains unchanged.
+
+### Sense-specific ranking challenge
+
+Run `python3 -B run.py ranking results/budgets-repeat --dataset /tmp/conceptnet.metta`. The [48 query records](results/budgets/ranking.json) contain the intended sense and label for each hand-selected candidate. Each of 12 sources has a positive verified against the simultaneous holdout, an incompatible class, a reachable hard negative and an unjudged candidate. The negatives are explicit sense-specific category judgments, not missing links assumed false. For example, a salmon in the fish sense is not a color. None of the hard negatives has a direct edge, yet all have a misleading two-hop path. These labels have no independent annotator review. The solvers see only the original ambiguous concept IDs.
+
+| Method | Precision | Recall | F1 | Coverage | MRR | Hits@1 | Hits@3 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Native | .500 | .917 | .647 | .611 | .708 | .500 | .917 |
+| BP | .500 | 1.000 | .667 | .667 | .854 | .708 | 1.000 |
+
+At cap 128, native strength and BP probability use a 0.5 threshold. Coverage counts answers among the 36 judged cases. Unknowns are omitted and missed positives reduce recall. Rank only answered, judged candidates by score rounded to eight decimals. Average first-positive rank metrics over uniform tie permutations, scoring zero when no positive was returned. Hits@3 measures positive coverage here because there are only three judged candidates per source.
+
+BP accepted all 12 hard negatives and native accepted 11. Both missed all 12 easy negatives at retrieval, which is abstention rather than successful negative reasoning. This targeted ambiguity probe is too small and deliberately adversarial to estimate population accuracy.
