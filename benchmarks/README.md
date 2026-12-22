@@ -185,3 +185,7 @@ See [the uncertainty controls](UNCERTAINTY.md) for the matched scalar and poster
 ## Real-world temporal benchmarks
 
 The [Occupancy development report](OCCUPANCY.md) covers official and chronological splits, timestamp alignment, matched sensor cutoffs, pilot forecasts and reliability plots.
+
+## Development validation
+
+See the [Section 11.2.9 reproduction report](VALIDATION.md) for the two clean builds, regression checks and remaining limitations before held-out scoring.

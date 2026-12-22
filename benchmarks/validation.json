@@ -1,0 +1,143 @@
+{
+  "artifacts": {
+    "bif.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "0708b2ebf0532c4686bfe72cf1ba27eb58e5134f3b3749e289bc219b36acb1c1"
+    },
+    "bif.jsonl": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "1b87bf3da572f78299066ee6c83c1c8ea1289f396b93cf7646c800262aa28d19"
+    },
+    "import-check.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "d75d183323afab930424c6a295ddfa6414405b689fdf3428728a239ed612072d"
+    },
+    "logic-pairs.json": {
+      "between": "timing-only",
+      "first": "timing-only",
+      "second": "timing-only"
+    },
+    "logic-replay.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "29a9901e359596e77b4990e37df26b646bb721d3f7c4835873b42a6c847c7a26"
+    },
+    "logic.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "a77bf48e74f1d64e8abb5570a0d86c5c649a67cd254f805bca0771d5239246d2"
+    },
+    "occupancy-models.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "720db62aa3b60912a5bd1af8a0477b78fba9f4629ed57953577832e4e4af5aef"
+    },
+    "occupancy-origins.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "37f37157d96e20ad7c6a56eb67e48f10ee2dbe623f50e50c668d79ff043f9adf"
+    },
+    "occupancy-reliability.png": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "666794474dde342ea4de725edd9bc3dce5eddbeb0aff5937c1c4b1941c615e32"
+    },
+    "occupancy-scores.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "0552a85123cceb0f7b8589403d5ef6a7b5e6874371068c8f32a2c6a68bacb9a3"
+    },
+    "occupancy-splits.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "f5a31ba34b7fda872f31186fa0ad76f1c407a0aff3d957c015b7220724cb41d1"
+    },
+    "profiles.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "d3371936d6ae32af46453f7ac2f27c683799906e57812246450a200c97b34dcd"
+    },
+    "reference-answers.json.gz": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "54c514d2efe5dfe02e5b55a52ec73af3d1aed844c4dce8d6cbe87046ccce79a6"
+    },
+    "reference-coverage.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "ac4d5c43f2bca5584ba497f7bbef9c54c376301997109fd8af24bde50f75e4b5"
+    },
+    "references.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "436baf79df838bef7c423a7a7124f74a339a5d057eba3f2c14cb91e808eee293"
+    },
+    "rings.jsonl": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "995b2528018685ef8e742c2a50c52052f82171c657105d89db6034c8df296dd8"
+    },
+    "splits.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "0c7d38f0bde40b0efa99f9ce35da0a2396d37a9d2a771ce5ca7b9cabdb286802"
+    },
+    "uai.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "20caebaed6ec6e607267167a7af17fa883d14d9dbe8a39109ba3928ef5506507"
+    },
+    "uncertainty-predictions.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "e6792348b0a662249c10e295bece9ffd0b5663e051cb9cf69b7e40f1b60e6353"
+    },
+    "uncertainty-reference.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "1d20de8583d53a933a9668294952257e2d6e9fc6ed467b59aad89fdae1a42dbb"
+    },
+    "uncertainty-scores.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "7c0b7277ccc23f11a7ed3ebfdca0a871748fff0d8fde7d97bfd108270b078ccf"
+    },
+    "uncertainty-trials.jsonl": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "bb4051bb459b0454fa5afec71d434c391c4a0d4fb7a90f028c58a5d42637817f"
+    },
+    "worlds.json": {
+      "between": "identical",
+      "first": "identical",
+      "second": "identical",
+      "sha256": "0ccceeb62988c465d7d2cc71246cfab31df477894461621a837eee3641be07b4"
+    }
+  },
+  "drift": [],
+  "runtime_replays_matched": 2
+}
