@@ -113,3 +113,19 @@ Both arms use STV.compile and the same BP settings and deadline as the budget sw
 | 30% | 84 | 47 |
 
 The same random uniforms determine flips across mappings and corruption rates. Hits require convergence and score ≥ 0.5. Over 2,016 cases each, Plugin reached the iteration limit 22 times and Jeffreys twice. There were no deadline misses. Plugin retained more positives under corruption, but this positive-only stress test cannot detect overprediction. Depth groups also differ in composition. The [raw records](results/budgets/paths.json.gz) retain links, stamps, scores and timing for all 4,032 runs.
+
+### Cached versus fresh solves after evidence and graph changes
+
+Run `python3 -B run.py changes results/budgets-repeat --dataset /tmp/conceptnet.metta`. At each cap of 8, 16, 32 and 64, sample 30 retrieved positives with at least one outgoing target link to a new node. Seed 1977 selects the samples. They can overlap across caps. Each sequence starts with a neutral target likelihood. Add a synthetic observation with likelihoods (0.1, 0.9), reverse the likelihoods, then retract it. Finally attach one real outgoing IsA link and its new leaf, then remove both. The cap limits initial retrieval, not the edit.
+
+Both arms run Python residual BP at tolerance 1e-9 and rate 0.8 with 150 updates per incidence. Start fresh from uniform messages or reuse the previous converged state. For topology changes, rebuild adjacency and copy messages only for unchanged factors with matching evidence IDs and axes. Alternate arm order. Timings include construction or cache adaptation and inference, excluding retrieval and initial cache setup.
+
+| Edit | Fresh median ms | Cached median ms | Fresh / cached median writes |
+|---|---:|---:|---:|
+| Add observation | 4.826 | 2.038 | 193.5 / 76.5 |
+| Revise observation | 4.685 | 2.276 | 212 / 100 |
+| Retract observation | 2.536 | 2.130 | 128.5 / 82 |
+| Attach leaf | 3.247 | 0.405 | 166 / 13 |
+| Remove leaf | 2.540 | 0.258 | 128.5 / 0 |
+
+All 600 pairs converged and the maximum absolute difference across any node was 3.73e-9 or less. A leaf with normalized conditional rows and no observation leaves its parent's marginal unchanged. This explains the low write counts and limits generalization to topology edits that introduce cycles. Agreement checks consistency with a cold solve, not accuracy against ground truth. See the [per-cap breakdown](results/budgets/changes.csv) and [paired records](results/budgets/changes.json.gz).
