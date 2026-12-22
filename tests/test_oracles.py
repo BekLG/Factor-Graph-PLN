@@ -1,0 +1,27 @@
+"""Section 11.2.5 independent reference regression cases."""
+from math import log
+from unittest import TestCase
+
+from fgscale.importers import Model, SparseFactor, uai
+
+
+def run():
+    from evaluation.rational import enumerate_model
+    check = TestCase()
+    data = 'MARKOV 2 2 3 1 2 1 0 6 1 2 3 4 5 6'
+    free = uai(data, 'tiny')
+    observed = uai(data, 'tiny', '1 0 1')
+    z, p = enumerate_model(observed)
+    check.assertAlmostEqual(z, log(12))
+    assert p == {'0':[0.,1.], '1':[1/6,1/3,.5]}
+    sparse = Model('s', free.variables, [SparseFactor('f', ('0',), [((1,),2)])])
+    z, p = enumerate_model(sparse)
+    assert p == {'0':[0.,1.], '1':[1/3]*3}
+    check.assertAlmostEqual(z, log(6))
+    impossible = Model('s', sparse.variables, sparse.factors, [('0',0)])
+    assert enumerate_model(impossible) == (float('-inf'), None)
+    tiny = uai('MARKOV 1 2 2 1 0 1 0 2 1e-250 0 2 1e-250 1', 'underflow')
+    check.assertAlmostEqual(enumerate_model(tiny)[0], 2*log(1e-250))
+    with check.assertRaises(ValueError):
+        enumerate_model(uai('MARKOV 21 '+'2 '*21+'0','large'))
+    print('PASS imported rational enumeration and assignment budget')
