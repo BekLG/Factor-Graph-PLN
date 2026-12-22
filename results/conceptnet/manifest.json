@@ -1,0 +1,147 @@
+{
+  "sha256": "907183e6f4634e0c6483f9bbffe14687c95d250393a392daf2625e3aafa1235c",
+  "seed": 1977,
+  "anchors": [
+    [
+      "skidder",
+      "person"
+    ],
+    [
+      "grouper",
+      "saltwater_fish"
+    ],
+    [
+      "wheat",
+      "cereal"
+    ],
+    [
+      "scoop",
+      "containerful"
+    ],
+    [
+      "spectacle",
+      "optical_instrument"
+    ],
+    [
+      "warning",
+      "informing"
+    ],
+    [
+      "cotton",
+      "plant"
+    ],
+    [
+      "hour",
+      "time_period"
+    ],
+    [
+      "pepsi",
+      "soft_drink"
+    ],
+    [
+      "blue_crab",
+      "crab"
+    ],
+    [
+      "pacer",
+      "horse"
+    ],
+    [
+      "gnocchi",
+      "pasta"
+    ],
+    [
+      "fingerprint",
+      "identification"
+    ],
+    [
+      "league",
+      "union"
+    ],
+    [
+      "mouth",
+      "orifice"
+    ],
+    [
+      "strickle",
+      "implement"
+    ],
+    [
+      "barrel",
+      "container"
+    ],
+    [
+      "red",
+      "color"
+    ],
+    [
+      "man",
+      "person"
+    ],
+    [
+      "action",
+      "mechanism"
+    ],
+    [
+      "president",
+      "leader"
+    ],
+    [
+      "brace",
+      "support"
+    ],
+    [
+      "day",
+      "time_period"
+    ],
+    [
+      "peach",
+      "fruit"
+    ],
+    [
+      "plane",
+      "machine"
+    ],
+    [
+      "ginger",
+      "flavorer"
+    ],
+    [
+      "simplicity",
+      "quality"
+    ],
+    [
+      "stroke",
+      "motion"
+    ],
+    [
+      "organ",
+      "musical_instrument"
+    ],
+    [
+      "peace",
+      "order"
+    ]
+  ],
+  "cap": 8,
+  "deadline_ms": 100,
+  "sizes": [
+    1000,
+    5000,
+    10000,
+    25000,
+    50000,
+    101295
+  ],
+  "held": 1415,
+  "goals": 1200,
+  "relations": {
+    "AtLocation": 5549,
+    "CapableOf": 2327,
+    "HasA": 563,
+    "IsA": 78263,
+    "MadeOf": 105,
+    "PartOf": 9250,
+    "UsedFor": 5238
+  }
+}
