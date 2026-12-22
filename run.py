@@ -77,14 +77,21 @@ def upstream(home,compat):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv','inbox','conceptnet'])
+    parser.add_argument('mode',choices=['demo','test','upstream','check','run','benchmark','profile','batch','scale','score','ablate','stv','inbox','conceptnet','budgets','ranking','paths','changes'])
     parser.add_argument('file',nargs='?',type=Path)
     parser.add_argument('--petta',type=Path,default=ROOT/'vendor/PeTTa')
     parser.add_argument('--compat-direct',action='store_true',
                         help='allow two Direct.metta signature fixes only on matching father/3 errors')
     parser.add_argument('--rev',help='inbox: git revision of the old src/bp.metta (default d464aa8)')
-    parser.add_argument('--dataset', type=Path, help='Pinned ConceptNet file for conceptnet mode')
+    parser.add_argument('--dataset', type=Path, help='Pinned ConceptNet input for benchmark modes')
     args=parser.parse_args()
+    if args.mode in ('conceptnet','budgets','ranking','paths','changes') and not args.dataset:
+        parser.error(f'{args.mode} requires --dataset')
+    if args.mode == 'changes':
+        sys.path.insert(0,str(ROOT/'tests'))
+        from evaluation.changes import changes
+        changes(args.dataset,args.file or ROOT/'results'/'budgets')
+        return
     if args.mode == 'ablate':
         sys.path.insert(0,str(ROOT/'tests'))
         from evaluation.ablation import report
@@ -102,7 +109,7 @@ def main():
         shutil.copytree(PLN,home/'repos/PLN')
         if args.mode in ('upstream','test'):
             upstream(home,args.compat_direct)
-        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv','inbox','conceptnet'):
+        if args.mode in ('check','test','benchmark','profile','batch','scale','score','stv','inbox','conceptnet','budgets','ranking','paths'):
             sys.path.insert(0,str(ROOT/'tests'))
             if args.mode == 'benchmark':
                 import benchmark as checks
@@ -110,9 +117,19 @@ def main():
                 import checks
             def probe(name, source, extended):
                 return evaluate(home, name, NATIVE+'\n'+(EXT if extended else '')+'\n'+source)
-            if args.mode == 'conceptnet':
-                if not args.dataset:
-                    parser.error('conceptnet requires --dataset')
+            if args.mode in ('conceptnet','budgets','ranking','paths'):
+                if args.mode == 'paths':
+                    from evaluation.paths import study
+                    study(probe, args.dataset, args.file or ROOT/'results'/'budgets')
+                    return
+                if args.mode == 'ranking':
+                    from evaluation.ranking import evaluate as rank_queries
+                    rank_queries(probe, args.dataset, args.file or ROOT/'results'/'budgets')
+                    return
+                if args.mode == 'budgets':
+                    from evaluation.budgets import sweep
+                    sweep(probe, args.dataset, args.file or ROOT/'results'/'budgets')
+                    return
                 from evaluation.conceptnet import collect
                 collect(probe, args.dataset, args.file or ROOT/'results'/'conceptnet')
                 return

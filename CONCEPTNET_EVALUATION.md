@@ -61,3 +61,71 @@ python3 -Bu run.py conceptnet results/conceptnet-repeat --dataset /tmp/conceptne
 ```
 
 The [runner](tests/evaluation/conceptnet.py) verifies the input digest, writes each completed stage and flushes its summary before proceeding. The final controls archive contains retrieval counts and per-update timings. The source file stays outside the repository.
+
+## Section 11.1 · Full-index retrieval budgets
+
+Run `python3 -Bu run.py budgets results/budgets-repeat --dataset /tmp/conceptnet.metta` on the same verified input. Each cap gets an independent pass over the same 1,200 positives. We kept the eight-link experiment's mapping, solver settings and shared 100 ms post-run threshold. The [summary](results/budgets/summary.csv) separates retrieval misses, empty proofs, threshold rejections, deadline misses, convergence limits and execution errors. A failed paired batch is bisected to isolate failed requests.
+
+| Cap | Max links used | Retrieval misses | Native abstentions | PLN hits | BP hits | Median PLN / BP ms |
+|---:|---:|---:|---:|---:|---:|---:|
+| 16 | 16 | 102 | 7 | 1,091 | 1,098 | 0.74 / 2.92 |
+| 32 | 32 | 24 | 16 | 1,160 | 1,176 | 0.79 / 3.32 |
+| 64 | 64 | 0 | 30 | 1,170 | 1,200 | 0.77 / 3.37 |
+| 128 | 95 | 0 | 31 | 1,169 | 1,200 | 0.79 / 3.38 |
+| 256 | 95 | 0 | 31 | 1,169 | 1,200 | 0.79 / 3.42 |
+| 512 | 95 | 0 | 31 | 1,169 | 1,200 | 0.78 / 3.41 |
+| 1,024 | 95 | 0 | 31 | 1,169 | 1,200 | 0.78 / 3.24 |
+
+Neither method exceeded the deadline or produced an execution error. All retrieved BP estimates converged above the threshold. The largest two-hop neighborhood contains 95 usable links. Raising the cap above 128 repeats the same graphs. Native search retains the fixed 12-step agenda even as the premise list grows. These are descriptive positive recall results and the original eight-link control remains unchanged.
+
+### Sense-specific ranking challenge
+
+Run `python3 -B run.py ranking results/budgets-repeat --dataset /tmp/conceptnet.metta`. The [48 query records](results/budgets/ranking.json) contain the intended sense and label for each hand-selected candidate. Each of 12 sources has a positive verified against the simultaneous holdout, an incompatible class, a reachable hard negative and an unjudged candidate. The negatives are explicit sense-specific category judgments, not missing links assumed false. For example, a salmon in the fish sense is not a color. None of the hard negatives has a direct edge, yet all have a misleading two-hop path. These labels have no independent annotator review. The solvers see only the original ambiguous concept IDs.
+
+| Method | Precision | Recall | F1 | Coverage | MRR | Hits@1 | Hits@3 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Native | .500 | .917 | .647 | .611 | .708 | .500 | .917 |
+| BP | .500 | 1.000 | .667 | .667 | .854 | .708 | 1.000 |
+
+At cap 128, native strength and BP probability use a 0.5 threshold. Coverage counts answers among the 36 judged cases. Unknowns are omitted and missed positives reduce recall. Rank only answered, judged candidates by score rounded to eight decimals. Average first-positive rank metrics over uniform tie permutations, scoring zero when no positive was returned. Hits@3 measures positive coverage here because there are only three judged candidates per source.
+
+BP accepted all 12 hard negatives and native accepted 11. Both missed all 12 easy negatives at retrieval, which is abstention rather than successful negative reasoning. This targeted ambiguity probe is too small and deliberately adversarial to estimate population accuracy.
+
+### Depth, multiple paths and conflicting evidence
+
+Run `python3 -B run.py paths results/budgets-repeat --dataset /tmp/conceptnet.metta`. This controlled experiment gives both mappings the same known support, bypassing retrieval. For each depth we enumerate up to two distinct simple paths per simultaneously hidden positive, in source file order. We randomly select up to 30 eligible pairs with seed 1977 plus depth. The two-path condition adds the second path to the first, including shared edges only once. The 144 depth-specific queries can repeat across depths.
+
+| Depth | Queries | Pairs sharing edges | Mean clean Jeffreys score, one path | Two paths |
+|---:|---:|---:|---:|---:|
+| 2 | 30 | 0 | .914 | .991 |
+| 3 | 24 | 14 | .873 | .976 |
+| 4 | 30 | 18 | .840 | .959 |
+| 5 | 30 | 18 | .803 | .950 |
+| 8 | 30 | 28 | .713 | .884 |
+
+Both arms use STV.compile and the same BP settings and deadline as the budget sweep. Plugin uses the revised strength directly. Jeffreys blends it with 0.5 using confidence. Plugin gave a mean clean score of 1 at every depth. Repeating the final premise of the first path with its original stamp changed neither solver's score in any of the 288 cases. Adding an opposite report with a distinct stamp and equal confidence lowered average scores to .688 and .583 respectively. Of the Plugin scores, 180 were within 1e-8 of 0.5. The [summary](results/budgets/paths.csv) retains both the original threshold and a post hoc tie band for this sensitivity.
+
+| Probability of flipping each unique strength to zero | Plugin hits / 288 | Jeffreys hits / 288 |
+|---:|---:|---:|
+| 5% | 252 | 224 |
+| 10% | 201 | 152 |
+| 20% | 135 | 86 |
+| 30% | 84 | 47 |
+
+The same random uniforms determine flips across mappings and corruption rates. Hits require convergence and score ≥ 0.5. Over 2,016 cases each, Plugin reached the iteration limit 22 times and Jeffreys twice. There were no deadline misses. Plugin retained more positives under corruption, but this positive-only stress test cannot detect overprediction. Depth groups also differ in composition. The [raw records](results/budgets/paths.json.gz) retain links, stamps, scores and timing for all 4,032 runs.
+
+### Cached versus fresh solves after evidence and graph changes
+
+Run `python3 -B run.py changes results/budgets-repeat --dataset /tmp/conceptnet.metta`. At each cap of 8, 16, 32 and 64, sample 30 retrieved positives with at least one outgoing target link to a new node. Seed 1977 selects the samples. They can overlap across caps. Each sequence starts with a neutral target likelihood. Add a synthetic observation with likelihoods (0.1, 0.9), reverse the likelihoods, then retract it. Finally attach one real outgoing IsA link and its new leaf, then remove both. The cap limits initial retrieval, not the edit.
+
+Both arms run Python residual BP at tolerance 1e-9 and rate 0.8 with 150 updates per incidence. Start fresh from uniform messages or reuse the previous converged state. For topology changes, rebuild adjacency and copy messages only for unchanged factors with matching evidence IDs and axes. Alternate arm order. Timings include construction or cache adaptation and inference, excluding retrieval and initial cache setup.
+
+| Edit | Fresh median ms | Cached median ms | Fresh / cached median writes |
+|---|---:|---:|---:|
+| Add observation | 4.826 | 2.038 | 193.5 / 76.5 |
+| Revise observation | 4.685 | 2.276 | 212 / 100 |
+| Retract observation | 2.536 | 2.130 | 128.5 / 82 |
+| Attach leaf | 3.247 | 0.405 | 166 / 13 |
+| Remove leaf | 2.540 | 0.258 | 128.5 / 0 |
+
+All 600 pairs converged and the maximum absolute difference across any node was 3.73e-9 or less. A leaf with normalized conditional rows and no observation leaves its parent's marginal unchanged. This explains the low write counts and limits generalization to topology edits that introduce cycles. Agreement checks consistency with a cold solve, not accuracy against ground truth. See the [per-cap breakdown](results/budgets/changes.csv) and [paired records](results/budgets/changes.json.gz).
