@@ -9,11 +9,17 @@ from evaluation.catalog import acquire, download, registry, ROOT
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('fetch','verify','split','profile','import','compare','bif','uai','references','logic','uncertainty','occupancy'))
+    parser.add_argument('action',choices=('fetch','verify','split','profile','import','compare','bif','uai','references','logic','uncertainty','occupancy','occupancy-pilot'))
     parser.add_argument('--cache',type=Path,default=ROOT/'.datasets')
     parser.add_argument('--output',type=Path,default=ROOT/'benchmarks')
     parser.add_argument('--split',choices=('development','held-out'))
     args = parser.parse_args()
+    if args.action=='occupancy-pilot':
+        if args.split=='held-out':
+            parser.error('occupancy pilot is development only')
+        from evaluation.occupancy_pilot import pilot
+        pilot(args.cache,args.output)
+        return
     if args.action=='occupancy':
         if args.split:
             parser.error('occupancy audits both protocols together without held-out scoring')

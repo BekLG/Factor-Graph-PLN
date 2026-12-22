@@ -51,3 +51,44 @@ def run(execute):
         assert values==observe([row(i*60,float(i),1-i%2) for i in range(18)],mode,(1.,)*5,123)
     assert any(None in v for v in observe(stream,'missing',None,123))
     print('PASS exact horizons and delayed, noisy and missing sensor cutoffs')
+    from evaluation.occupancy_models import fit, filters, advance, regression, predict
+    train = [row(0,0),row(60,0),row(120,1,1),row(180,1,1)]
+    model = fit(train)
+    assert model['prevalence']==.5
+    assert model['transition']==[.5,2/3]
+    assert model['cuts'][0]==[0.]
+    assert model['emissions'][0]==[[.75,.25],[.25,.75]]
+    masked = (None,)*5
+    values = [(1.,None,None,None,None),masked,masked]
+    frames = [row(0),row(60),row(240)]
+    plain,filtered = filters(model,frames,values,0,0)
+    assert plain==[.75,.5,.5]
+    assert filtered==[.75,.625,.5]
+    check.assertAlmostEqual(advance(model,.75,2),.5+.625/6)
+    delayed = filters(model,stream[:3],[masked,masked,values[0]],0,2)
+    check.assertAlmostEqual(delayed[1][-1],advance(model,.75,2))
+    if execute:
+        from test_elimination import evaluate
+        initial,next_step = evaluate(execute,'(FG.condition 0.5 (Pair 0.25 0.75))',
+            '(FG.filter 0.75 ((Step 0.6666666666666666 0.5 1 1)))')
+        assert [initial,next_step]==filtered[:2]
+    try:
+        import sklearn
+    except ImportError:
+        return
+    fit_logit = regression(model,train,observe(train,'clean',None,0),0,.1)
+    predictions = predict(model,fit_logit,frames,values,0,0)
+    assert predictions['logistic'][0]>.5
+    assert predictions['prevalence']==[.5]*3
+    assert predictions['filtered']==filtered and predictions['independent']==plain
+    assert predictions==predict(model,fit_logit,[row(0,2,1),row(60,2,1),row(240,2,1)],values,0,0)
+    print('PASS training-only likelihoods, logistic, gap reset and PeTTa filtering')
+    from evaluation.occupancy_pilot import select_c, partitions
+    assert select_c({10:.2,1:.2,.1:.3})==1
+    if (cache/'occupancy+detection.zip').exists():
+        official,chrono = partitions(parts)
+        a,b = official
+        assert a[-1].time.date()<b[0].time.date()
+        assert a+b == parts['official']['datatraining.txt']
+        assert chrono == (parts['chronological']['development'],parts['chronological']['validation'])
+        assert all(f.time.date().day<15 for f in chrono[1])
