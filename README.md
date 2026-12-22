@@ -108,6 +108,8 @@ The [inbox evaluation](INBOX_EVALUATION.md) times `BP.run` before and after the 
 
 The [ConceptNet evaluation](CONCEPTNET_EVALUATION.md) measures shared two-hop retrieval, native PLN and confidence-aware BP across six knowledge-base sizes from 1,000 to 101,295 statements.
 
+The optional [ConceptNet controls](CONCEPTNET_CONTROLS.md) compare vanilla PLN, two FG mappings and PeTTaChainer under paired search budgets, predicate filtering and STV perturbations. The [five-configuration comparison](CONCEPTNET_FINDINGS.md#at-a-glance) separates returned proofs from accepted answers. The [numerical audit](CONCEPTNET_FINDINGS.md#exact-decisions-and-approximation-error) checks loopy BP against exact model probabilities and flags undefined posteriors.
+
 The [standard benchmark protocol](docs/EXPERIMENTAL_SETUP.md) defines the proposed external evaluation on Bayesian networks, UAI competition tasks, probabilistic programs and real occupancy measurements.
 
 Use the [dataset inventory](benchmarks/README.md) to fetch and verify the pinned external datasets, reproduce the split audit and inspect structural profiles without running inference.
