@@ -39,3 +39,25 @@ def run(execute):
     with check.assertRaises(ValueError):
         logic('0.2::a; 0.8::b. query(a).','unsupported')
     print('PASS BIF labels, UAI scope order, evidence and positive logic syntax')
+    from fgscale.importers import SparseFactor
+    from fgscale.sparse import LogGraph
+    from test_elimination import evaluate
+    from audit import render
+    from validation import compare
+    # A,B binary, C ternary. Observing A=1 selects the last six coordinates.
+    m = uai('MARKOV 3 2 2 3 1 3 0 1 2 12 1 0 0 0 1 0 0 0 1 1 0 0',
+            'deterministic','1 0 1')
+    dense, sparse = m.project('dense'), m.project('sparse')
+    assert dense[0][2][1][0] == [0,0,1] and len(sparse[0][2])==4
+    for inputs in (dense,sparse):
+        beliefs=LogGraph(inputs).solve(rate=1)[-1]
+        compare(beliefs[-1][2],[.5,0,.5],'three-state marginal')
+    if execute:
+        result, = evaluate(execute, f'(Fast.batch {render([dense,sparse])} 150 0.000000000001 1.0)')
+        compare(result[0],result[1],'PeTTa dense/sparse parity')
+        compare(result[1][-1][-1][2],[.5,0,.5],'PeTTa evidence')
+    states=tuple(map(str,range(10000)))
+    big=Model('sparse',(Variable('a',states),Variable('b',states)),
+              (SparseFactor('s',('a','b'),(((2,3),4.),)),))
+    assert big.project()[0][2]==[[[2,3],4.]]
+    print('PASS sparse projection, evidence and three-state factors')

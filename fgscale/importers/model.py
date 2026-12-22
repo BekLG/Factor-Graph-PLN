@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from functools import cached_property
 from types import MappingProxyType
-from typing import Optional, Tuple
+from typing import Optional, Tuple, Union
 
 
 @dataclass(frozen=True)
@@ -30,10 +30,24 @@ class Factor:
 
 
 @dataclass(frozen=True)
+class SparseFactor:
+    source: str
+    scope: Tuple[str, ...]
+    entries: Tuple[Tuple[Tuple[int, ...], float], ...]
+    child: Optional[str] = None
+
+    def __post_init__(self):
+        object.__setattr__(self, 'scope', tuple(self.scope))
+        object.__setattr__(self, 'entries', tuple((tuple(key),v) for key,v in self.entries))
+        if not self.source or len(set(self.scope)) != len(self.scope):
+            raise ValueError(f'invalid sparse factor {self.source}')
+
+
+@dataclass(frozen=True)
 class Model:
     source: str
     variables: Tuple[Variable, ...]
-    factors: Tuple[Factor, ...]
+    factors: Tuple[Union[Factor, SparseFactor], ...]
     evidence: Tuple[Tuple[str, int], ...] = ()
     queries: Tuple[str, ...] = ()
 
@@ -56,3 +70,12 @@ class Model:
 
     def shape(self, factor):
         return tuple(len(self.domains[x]) for x in factor.scope)
+
+    @cached_property
+    def symbols(self):
+        # Never interpolate dataset labels into executable MeTTa.
+        return MappingProxyType({v.name:f'X{i}' for i,v in enumerate(self.variables)})
+
+    def project(self, layout='auto'):
+        from .projection import project
+        return project(self, layout)
