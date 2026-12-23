@@ -1,0 +1,64 @@
+series,x,y
+Retrieval,"PLN
+default",0.01620808431956296
+Retrieval,"PLN
+expanded",0.01765178400091827
+Retrieval,"FG
+Jeffreys",0.021447630424518138
+Retrieval,"FG
+Plugin",0.02261609906175484
+Retrieval,PeTTaChainer,0.026441603355730574
+Adaptation,"PLN
+default",0.019886004738509655
+Adaptation,"PLN
+expanded",0.022525307528364163
+Adaptation,"FG
+Jeffreys",0.07620247139129788
+Adaptation,"FG
+Plugin",0.02683111873921007
+Adaptation,PeTTaChainer,0.038291393915036075
+Build,"PLN
+default",0.00854929288228353
+Build,"PLN
+expanded",0.00804762045542399
+Build,"FG
+Jeffreys",0.5544998248418173
+Build,"FG
+Plugin",0.5404649178187052
+Build,PeTTaChainer,14.447860717773438
+Solve,"PLN
+default",1.2078563372294109
+Solve,"PLN
+expanded",2.160560687383016
+Solve,"FG
+Jeffreys",5.332804520924886
+Solve,"FG
+Plugin",5.458475748697917
+Solve,PeTTaChainer,14.451836943626404
+Extraction,"PLN
+default",0.0001823902130126953
+Extraction,"PLN
+expanded",0.00023583571116129556
+Extraction,"FG
+Jeffreys",0.02308507760365804
+Extraction,"FG
+Plugin",0.026290218035380047
+Extraction,PeTTaChainer,0.03572742144266764
+Validation,"PLN
+default",0.015877009524653356
+Validation,"PLN
+expanded",0.019044290044500183
+Validation,"FG
+Jeffreys",0.024028016293110948
+Validation,"FG
+Plugin",0.025761856231838465
+Validation,PeTTaChainer,0.06387617128590743
+Transport and reset,"PLN
+default",1.474583874999856
+Transport and reset,"PLN
+expanded",1.2911341142413826
+Transport and reset,"FG
+Jeffreys",2.494667615004195
+Transport and reset,"FG
+Plugin",2.6795408795199656
+Transport and reset,PeTTaChainer,6.456258844118569

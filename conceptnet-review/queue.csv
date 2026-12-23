@@ -1,0 +1,17 @@
+series,x,y
+"12 steps, original",10,1169
+"12 steps, reverse",10,1167
+"96 steps, original",10,1169
+"96 steps, reverse",10,1167
+"12 steps, original",32,1014
+"12 steps, reverse",32,1096
+"96 steps, original",32,1190
+"96 steps, reverse",32,1191
+"12 steps, original",64,999
+"12 steps, reverse",64,1103
+"96 steps, original",64,1190
+"96 steps, reverse",64,1192
+"12 steps, original",128,999
+"12 steps, reverse",128,1104
+"96 steps, original",128,1190
+"96 steps, reverse",128,1192
